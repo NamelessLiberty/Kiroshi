@@ -1,0 +1,26 @@
+volumes:
+  searxng_data:
+
+services:
+  searxng:
+    container_name: kiroshi-searxng
+    image: searxng/searxng:latest
+    ports:
+      - "8080:8080"
+    volumes:
+      - searxng_data:/etc/searxng
+    restart: unless-stopped
+
+  kiroshi:
+    container_name: kiroshi
+    build:
+      context: .
+      dockerfile: Dockerfile
+    env_file:
+      - .env.kiroshi
+    ports:
+      - "10006:10006"
+      - "11006:11006"
+    depends_on:
+      - searxng
+    restart: unless-stopped

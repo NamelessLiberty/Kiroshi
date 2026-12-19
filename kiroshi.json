@@ -1,0 +1,21 @@
+{
+  "name": "Kiroshi",
+  "version": "0.1.0",
+  "description": "Self hosted websearch stuff",
+  "infisical": {
+    "env": "dev",
+    "path": "/kiroshi",
+    "projectId": "386edf84-b9b2-4ca4-adfb-41dc7d8ad039"
+  },
+  "next": {
+    "enabled": true,
+    "port": 10006
+  },
+  "elysia": {
+    "enabled": true,
+    "port": 11006
+  },
+  "lib": {
+    "publish": false
+  }
+}
