@@ -18,6 +18,8 @@ services:
       dockerfile: Dockerfile
     env_file:
       - .env.kiroshi
+    volumes:
+      - ./kiroshi.json:/app/kiroshi.json
     ports:
       - "10006:10006"
       - "11006:11006"
