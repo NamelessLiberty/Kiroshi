@@ -1,0 +1,9 @@
+{
+  "kiroshi": {
+    "settings": {
+      "title": "Cài đặt Kiroshi",
+      "description": "Cấu hình tùy chọn cho Kiroshi.",
+      "empty": "Chưa cấu hình cài đặt riêng cho Kiroshi."
+    }
+  }
+}

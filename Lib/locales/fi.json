@@ -1,0 +1,9 @@
+{
+  "kiroshi": {
+    "settings": {
+      "title": "Sovelluksen Kiroshi asetukset",
+      "description": "Määritä sovelluksen Kiroshi asetukset.",
+      "empty": "Sovellukselle Kiroshi ei ole vielä määritetty omia asetuksia."
+    }
+  }
+}

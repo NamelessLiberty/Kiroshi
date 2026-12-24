@@ -1,0 +1,9 @@
+{
+  "kiroshi": {
+    "settings": {
+      "title": "Pengaturan Kiroshi",
+      "description": "Konfigurasikan preferensi untuk Kiroshi.",
+      "empty": "Belum ada pengaturan khusus Kiroshi yang dikonfigurasi."
+    }
+  }
+}

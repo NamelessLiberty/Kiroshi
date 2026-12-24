@@ -1,0 +1,9 @@
+{
+  "kiroshi": {
+    "settings": {
+      "title": "Kiroshi सेटिंग्स",
+      "description": "Kiroshi के लिए प्राथमिकताएं कॉन्फ़िगर करें।",
+      "empty": "अभी तक Kiroshi-विशिष्ट कोई सेटिंग कॉन्फ़िगर नहीं की गई है।"
+    }
+  }
+}

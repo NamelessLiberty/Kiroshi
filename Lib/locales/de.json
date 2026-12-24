@@ -1,0 +1,9 @@
+{
+  "kiroshi": {
+    "settings": {
+      "title": "Kiroshi-Einstellungen",
+      "description": "Einstellungen für Kiroshi konfigurieren.",
+      "empty": "Noch keine spezifischen Einstellungen für Kiroshi konfiguriert."
+    }
+  }
+}

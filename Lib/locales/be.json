@@ -1,0 +1,9 @@
+{
+  "kiroshi": {
+    "settings": {
+      "title": "Налады Kiroshi",
+      "description": "Наладзьце параметры для Kiroshi.",
+      "empty": "Спецыяльныя налады для Kiroshi яшчэ не сканфігураваны."
+    }
+  }
+}

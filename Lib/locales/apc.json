@@ -1,0 +1,9 @@
+{
+  "kiroshi": {
+    "settings": {
+      "title": "إعدادات Kiroshi",
+      "description": "اضبط تفضيلات Kiroshi.",
+      "empty": "ما في إعدادات خاصة بـ Kiroshi مضبوطة لهلأ."
+    }
+  }
+}

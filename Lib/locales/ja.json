@@ -1,0 +1,9 @@
+{
+  "kiroshi": {
+    "settings": {
+      "title": "Kiroshi の設定",
+      "description": "Kiroshi の環境設定を構成します。",
+      "empty": "Kiroshi 固有の設定はまだ構成されていません。"
+    }
+  }
+}

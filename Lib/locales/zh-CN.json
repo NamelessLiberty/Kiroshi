@@ -1,0 +1,9 @@
+{
+  "kiroshi": {
+    "settings": {
+      "title": "Kiroshi 设置",
+      "description": "配置 Kiroshi 的偏好设置。",
+      "empty": "尚未配置 Kiroshi 的专属设置。"
+    }
+  }
+}

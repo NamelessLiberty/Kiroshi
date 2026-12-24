@@ -1,0 +1,9 @@
+{
+  "kiroshi": {
+    "settings": {
+      "title": "Kiroshi Ayarları",
+      "description": "Kiroshi için tercihleri yapılandırın.",
+      "empty": "Henüz Kiroshi uygulamasına özgü ayar yapılandırılmadı."
+    }
+  }
+}

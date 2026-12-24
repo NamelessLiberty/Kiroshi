@@ -1,0 +1,9 @@
+{
+  "kiroshi": {
+    "settings": {
+      "title": "Nastavenia Kiroshi",
+      "description": "Nakonfigurujte predvoľby pre Kiroshi.",
+      "empty": "Zatiaľ nie sú nakonfigurované žiadne špecifické nastavenia pre Kiroshi."
+    }
+  }
+}
