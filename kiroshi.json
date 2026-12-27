@@ -1,7 +1,10 @@
 {
+  "id": "kiroshi",
   "name": "Kiroshi",
+  "shortName": "Krsh",
   "version": "0.1.0",
   "description": "Self hosted websearch stuff",
+  "gradient": "linear-gradient(135deg, #E6FFFF 0%, #19F0F0 18%, #A23BE0 38%, #FF2BD6 50%, #5A0F8C 74%, #0B0618 100%)",
   "infisical": {
     "env": "dev",
     "path": "/kiroshi",
@@ -21,5 +24,22 @@
   "database": {
     "enabled": true
   },
-  "gradient": "linear-gradient(135deg, #E6FFFF 0%, #19F0F0 18%, #A23BE0 38%, #FF2BD6 50%, #5A0F8C 74%, #0B0618 100%)"
+  "rateLimit": {
+    "window": "1m",
+    "limit": 100
+  },
+  "ui": {
+    "defaultTheme": "amoled",
+    "defaultLocale": "en",
+    "hiddenSidebarRoutes": [
+      "/login",
+      "/register",
+      "/oauth"
+    ],
+    "manifest": {
+      "display": "standalone",
+      "themeColor": "#000000",
+      "backgroundColor": "#000000"
+    }
+  }
 }
