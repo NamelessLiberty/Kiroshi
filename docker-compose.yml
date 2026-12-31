@@ -3,7 +3,7 @@ volumes:
 
 services:
   searxng:
-    container_name: kiroshi-searxng
+    container_name: ${COMPOSE_CONTAINER_PREFIX:-}kiroshi-searxng
     image: searxng/searxng:latest
     security_opt:
       - no-new-privileges:true
@@ -23,7 +23,7 @@ services:
       - searxng_cache:/var/cache/searxng
     healthcheck:
       test: ["CMD-SHELL", "wget -qO- http://127.0.0.1:8080/healthz >/dev/null 2>&1 || nc -z 127.0.0.1 8080"]
-      interval: 30s
+      interval: 5s
       timeout: 5s
       retries: 5
     restart: unless-stopped
@@ -31,7 +31,7 @@ services:
       - namelessliberty
 
   kiroshi:
-    container_name: kiroshi
+    container_name: ${COMPOSE_CONTAINER_PREFIX:-}kiroshi
     build:
       context: .
       dockerfile: Dockerfile
