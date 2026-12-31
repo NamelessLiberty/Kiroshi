@@ -1,12 +1,33 @@
 // use prisma-8
 
-model Items {
-  id        String   @id @map("_id")
-  ownerId   String
-  name      String
-  updatedAt DateTime @onUpdate(now())
-  createdAt DateTime @onCreate(now())
+model SearchHistory {
+  id               String   @id @map("_id")
+  userId           String
+  type             String
+  category         String
+  encryptedPayload String
+  createdAt        DateTime @onCreate(now())
 
-  @@index([ownerId])
-  @@map("items")
+  @@index([userId, createdAt])
+  @@index([userId, type, createdAt])
+  @@map("search_history")
+}
+
+model KiroshiUserSettings {
+  id                String   @id @map("_id")
+  userId            String   @unique
+  historyEnabled    Boolean
+  defaultCategory   String
+  defaultLanguage   String
+  defaultSafeSearch String
+  defaultTimeRange  String
+  imageProxyEnabled Boolean
+  enabledEngines    Json
+  disabledEngines   Json
+  enabledPlugins    Json
+  disabledPlugins   Json
+  createdAt         DateTime @onCreate(now())
+  updatedAt         DateTime @onUpdate(now())
+
+  @@map("kiroshi_user_settings")
 }

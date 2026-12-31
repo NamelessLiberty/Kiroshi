@@ -1,9 +1,179 @@
 {
   "kiroshi": {
+    "auth": {
+      "title": "Přihlásit se do Kiroshi",
+      "description": "Pro vyhledávání na webu a přístup k šifrované historii je vyžadováno ověření.",
+      "signIn": "Přihlásit se přes Eleuthia"
+    },
+    "home": {
+      "searchPlaceholder": "Hledejte na webu, obrázky, videa, kód, zprávy..."
+    },
+    "searchInput": {
+      "placeholder": "Hledat na webu...",
+      "clearInput": "Vymazat zadání",
+      "search": "Hledat"
+    },
+    "resultsHeader": {
+      "homeTitle": "Domovská stránka Kiroshi",
+      "searchPlaceholder": "Hledat na webu..."
+    },
+    "categoryTabs": {
+      "ariaLabel": "Kategorie vyhledávání",
+      "general": "Obecné",
+      "images": "Obrázky",
+      "videos": "Videa",
+      "news": "Zprávy",
+      "map": "Mapa",
+      "music": "Hudba",
+      "it": "IT",
+      "science": "Věda",
+      "files": "Soubory",
+      "social_media": "Sociální sítě"
+    },
+    "filterToolbar": {
+      "timeRanges": {
+        "anytime": "Kdykoli",
+        "day": "Poslední den",
+        "week": "Poslední týden",
+        "month": "Poslední měsíc",
+        "year": "Poslední rok"
+      },
+      "languages": {
+        "auto": "Automatické rozpoznání",
+        "enUS": "Angličtina (USA)",
+        "jaJP": "Japonština (日本語)",
+        "deDE": "Němčina (Deutsch)",
+        "frFR": "Francouzština (Français)",
+        "esES": "Španělština (Español)",
+        "zhCN": "Čínština (简体中文)",
+        "all": "Všechny jazyky"
+      },
+      "safeSearch": {
+        "fallback": "Bezpečné vyhledávání",
+        "off": "Bezpečné vyhledávání: Vypnuto",
+        "moderate": "Bezpečné vyhledávání: Střední",
+        "strict": "Bezpečné vyhledávání: Přísné"
+      },
+      "resultsCount": "({count} výsledků)",
+      "customRange": "Vlastní rozsah...",
+      "dateFrom": "Od data",
+      "dateTo": "Do data"
+    },
+    "advancedSearch": {
+      "button": "Rozšířené",
+      "title": "Rozšířené vyhledávání",
+      "apply": "Použít",
+      "allWords": "Všechna tato slova",
+      "exactPhrase": "Přesná fráze",
+      "excludeWords": "Vyloučit slova",
+      "site": "Web nebo doména",
+      "filetype": "Typ souboru",
+      "intitle": "Slova v nadpisu",
+      "inurl": "Slova v URL"
+    },
+    "answersCard": {
+      "quickAnswer": "Rychlá odpověď",
+      "copyAnswer": "Kopírovat odpověď",
+      "copiedToast": "Rychlá odpověď zkopírována do schránky"
+    },
+    "infobox": {
+      "knowledgePanel": "Informační panel",
+      "reference": "Zdroj"
+    },
+    "webResults": {
+      "cached": "v mezipaměti"
+    },
+    "imageLightbox": {
+      "copiedToast": "URL obrázku zkopírována do schránky",
+      "imageUnavailable": "Obrázek není k dispozici",
+      "copyImageLink": "Kopírovat odkaz na obrázek",
+      "directImage": "Přímý obrázek",
+      "visitWebsite": "Navštívit web"
+    },
+    "history": {
+      "title": "Historie vyhledávání a aktivity",
+      "clearHistory": "Vymazat historii",
+      "searchPlaceholder": "Hledat dotazy a navštívené weby...",
+      "all": "Vše",
+      "searches": "Vyhledávání",
+      "visitedSites": "Navštívené weby",
+      "allCategories": "Všechny kategorie",
+      "web": "Web",
+      "images": "Obrázky",
+      "videos": "Videa",
+      "news": "Zprávy",
+      "loading": "Načítání historie...",
+      "emptyTitle": "Zatím žádná historie vyhledávání ani aktivity",
+      "emptyDescription": "Vyhledávání a otevřené výsledky z webu, obrázků a videí zde budou bezpečně uloženy po dobu 30 dnů.",
+      "startSearching": "Začít vyhledávat",
+      "noMatches": "Aktuálním filtrům neodpovídají žádné záznamy historie.",
+      "today": "Dnes",
+      "yesterday": "Včera",
+      "pastWeek": "Posledních 7 dní",
+      "older": "Starší",
+      "visitedSiteFallback": "Navštívený web",
+      "fromSearch": "Z vyhledávání:",
+      "deleteAria": "Smazat {name}",
+      "siteFallback": "web",
+      "clearDialogTitle": "Vymazat celou historii?",
+      "clearDialogDescription": "Tímto trvale smažete všechny šifrované vyhledávací dotazy a aktivitu navštívených webů. Tuto akci nelze vrátit zpět.",
+      "cancel": "Zrušit",
+      "clearEverything": "Vymazat vše",
+      "loadErrorToast": "Historii vyhledávání se nepodařilo načíst",
+      "removedToast": "Položka historie odstraněna",
+      "deleteErrorToast": "Položku historie se nepodařilo smazat",
+      "clearedToast": "Celá historie byla vymazána",
+      "clearErrorToast": "Historii se nepodařilo vymazat"
+    },
     "settings": {
-      "title": "Nastavení Kiroshi",
-      "description": "Upravte předvolby pro Kiroshi.",
-      "empty": "Pro Kiroshi zatím nejsou nastaveny žádné specifické volby."
+      "searchHistory": "Historie vyhledávání",
+      "recordHistory": "Zaznamenávat historii vyhledávání a aktivity (30 dní)",
+      "clearHistory": "Vymazat historii",
+      "cancel": "Zrušit",
+      "confirmClear": "Potvrdit vymazání",
+      "clearAllHistory": "Vymazat celou historii",
+      "browserSearchEngine": "Vyhledávač prohlížeče",
+      "searchUrlTemplate": "Šablona URL vyhledávání",
+      "copied": "Zkopírováno",
+      "copy": "Kopírovat",
+      "authNoteLabel": "Ověření:",
+      "authNoteBefore": "Každý požadavek musí být ověřen. V prohlížeči se automaticky používá vaše přihlašovací relace Eleuthia. Pro externí skripty nebo volání API předejte hlavičku ",
+      "authNoteOr": " nebo ",
+      "authNoteAfter": ".",
+      "historyEnabledToast": "Historie vyhledávání povolena",
+      "historyPausedToast": "Historie vyhledávání pozastavena",
+      "historyUpdateErrorToast": "Nastavení historie se nepodařilo aktualizovat",
+      "historyClearedToast": "Historie vyhledávání byla úplně vymazána",
+      "historyClearErrorToast": "Historii vyhledávání se nepodařilo vymazat",
+      "copiedToast": "Zkopírováno do schránky"
+    },
+    "defaults": {
+      "title": "Výchozí nastavení vyhledávání",
+      "defaultCategory": "Výchozí kategorie",
+      "defaultLanguage": "Výchozí jazyk",
+      "safeSearch": "Bezpečné vyhledávání",
+      "defaultTimeRange": "Výchozí časové období",
+      "imageProxy": "Používat image proxy SearXNG",
+      "imageProxyDescription": "Směrovat externí obrázky a náhledy přes vaše ověřené proxy SearXNG.",
+      "engines": "Vyhledávače",
+      "plugins": "Pluginy SearXNG",
+      "reset": "Obnovit",
+      "loadErrorToast": "Výchozí nastavení vyhledávání se nepodařilo načíst",
+      "savedToast": "Výchozí nastavení vyhledávání uloženo",
+      "saveErrorToast": "Výchozí nastavení vyhledávání se nepodařilo uložit"
+    },
+    "sidebar": {
+      "history": "Historie"
+    },
+    "search": {
+      "searchNotice": "Upozornění vyhledávání",
+      "didYouMean": "Měli jste na mysli:",
+      "noResultsTitle": "Pro „{query}“ nebyly nalezeny žádné výsledky",
+      "noResultsHint": "Zkuste jiná klíčová slova, upravte filtry bezpečného vyhledávání nebo změňte kategorii.",
+      "loadingMore": "Načítání dalších výsledků...",
+      "endOfResults": "Konec výsledků vyhledávání",
+      "tryAgain": "Zkusit znovu",
+      "loadMoreResults": "Načíst další výsledky"
     }
   }
 }

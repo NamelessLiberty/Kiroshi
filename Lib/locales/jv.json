@@ -1,9 +1,179 @@
 {
   "kiroshi": {
+    "auth": {
+      "title": "Mlebu menyang Kiroshi",
+      "description": "Autentikasi dibutuhake kanggo nggoleki ing web lan ngakses riwayat sing wis dienkripsi.",
+      "signIn": "Mlebu nganggo Eleuthia"
+    },
+    "home": {
+      "searchPlaceholder": "Goleki web, gambar, video, kode, warta..."
+    },
+    "searchInput": {
+      "placeholder": "Goleki web...",
+      "clearInput": "Resiki input",
+      "search": "Goleki"
+    },
+    "resultsHeader": {
+      "homeTitle": "Beranda Kiroshi",
+      "searchPlaceholder": "Goleki web..."
+    },
+    "categoryTabs": {
+      "ariaLabel": "Kategori telusuran",
+      "general": "Umum",
+      "images": "Gambar",
+      "videos": "Video",
+      "news": "Warta",
+      "map": "Peta",
+      "music": "Musik",
+      "it": "IT",
+      "science": "Sains",
+      "files": "Berkas",
+      "social_media": "Sosial"
+    },
+    "filterToolbar": {
+      "timeRanges": {
+        "anytime": "Kapan wae",
+        "day": "24 jam pungkasan",
+        "week": "Seminggu pungkasan",
+        "month": "Sesasi pungkasan",
+        "year": "Setaun pungkasan"
+      },
+      "languages": {
+        "auto": "Deteksi otomatis",
+        "enUS": "Inggris (US)",
+        "jaJP": "Jepang (日本語)",
+        "deDE": "Jerman (Deutsch)",
+        "frFR": "Prancis (Français)",
+        "esES": "Spanyol (Español)",
+        "zhCN": "Mandarin (简体中文)",
+        "all": "Kabeh Basa"
+      },
+      "safeSearch": {
+        "fallback": "SafeSearch",
+        "off": "SafeSearch: Mati",
+        "moderate": "SafeSearch: Sedhengan",
+        "strict": "SafeSearch: Ketat"
+      },
+      "resultsCount": "({count} asil)",
+      "customRange": "Rentang khusus...",
+      "dateFrom": "Saka tanggal",
+      "dateTo": "Nganti tanggal"
+    },
+    "advancedSearch": {
+      "button": "Lanjutan",
+      "title": "Telusuran Lanjutan",
+      "apply": "Terapna",
+      "allWords": "Kabeh tembung iki",
+      "exactPhrase": "Frasa persis",
+      "excludeWords": "Tembung sing ora kalebu",
+      "site": "Situs utawa domain",
+      "filetype": "Jinis berkas",
+      "intitle": "Tembung ing judhul",
+      "inurl": "Tembung ing URL"
+    },
+    "answersCard": {
+      "quickAnswer": "Wangsulan Cepet",
+      "copyAnswer": "Salin wangsulan",
+      "copiedToast": "Wangsulan cepet disalin menyang papan klip"
+    },
+    "infobox": {
+      "knowledgePanel": "Panel Kawruh",
+      "reference": "Referensi"
+    },
+    "webResults": {
+      "cached": "tembolok"
+    },
+    "imageLightbox": {
+      "copiedToast": "URL gambar disalin menyang papan klip",
+      "imageUnavailable": "Gambar ora kasedhiya",
+      "copyImageLink": "Salin Tautan Gambar",
+      "directImage": "Gambar Langsung",
+      "visitWebsite": "Bukak Situs Web"
+    },
+    "history": {
+      "title": "Riwayat Telusuran & Aktivitas",
+      "clearHistory": "Resiki Riwayat",
+      "searchPlaceholder": "Goleki kueri lan situs sing dibukak...",
+      "all": "Kabeh",
+      "searches": "Telusuran",
+      "visitedSites": "Situs sing Dibukak",
+      "allCategories": "Kabeh Kategori",
+      "web": "Web",
+      "images": "Gambar",
+      "videos": "Video",
+      "news": "Warta",
+      "loading": "Ngamot riwayat...",
+      "emptyTitle": "Durung ana riwayat telusuran utawa aktivitas",
+      "emptyDescription": "Telusuran lan asil sing diklik ing web, gambar, lan video bakal disusun kanthi aman ing kene sajrone 30 dina.",
+      "startSearching": "Miwiti Nggoleki",
+      "noMatches": "Ora ana cathetan riwayat sing cocog karo saringan saiki.",
+      "today": "Dina iki",
+      "yesterday": "Wingi",
+      "pastWeek": "7 Dina Pungkasan",
+      "older": "Luwih lawas",
+      "visitedSiteFallback": "Situs sing Dibukak",
+      "fromSearch": "Saka telusuran:",
+      "deleteAria": "Busak {name}",
+      "siteFallback": "situs",
+      "clearDialogTitle": "Resiki kabeh riwayat?",
+      "clearDialogDescription": "Iki bakal mbusak kanthi permanen kabeh kueri telusuran terenkripsi lan aktivitas situs sing wis dibukak. Tumindak iki ora bisa dibatalake.",
+      "cancel": "Batal",
+      "clearEverything": "Resiki Kabeh",
+      "loadErrorToast": "Ora bisa ngamot riwayat telusuran",
+      "removedToast": "Cathetan riwayat wis dibusak",
+      "deleteErrorToast": "Gagal mbusak item riwayat",
+      "clearedToast": "Kabeh riwayat wis diresiki",
+      "clearErrorToast": "Gagal ngresiki riwayat"
+    },
     "settings": {
-      "title": "Setelan Kiroshi",
-      "description": "Atur preferensi kanggo Kiroshi.",
-      "empty": "Durung ana setelan khusus Kiroshi sing diatur."
+      "searchHistory": "Riwayat Telusuran",
+      "recordHistory": "Cathet Riwayat Telusuran & Aktivitas (30 dina)",
+      "clearHistory": "Resiki Riwayat",
+      "cancel": "Batal",
+      "confirmClear": "Konfirmasi Resiki",
+      "clearAllHistory": "Resiki Kabeh Riwayat",
+      "browserSearchEngine": "Mesin Telusur Peramban",
+      "searchUrlTemplate": "Templat URL Telusuran",
+      "copied": "Disalin",
+      "copy": "Salin",
+      "authNoteLabel": "Autentikasi:",
+      "authNoteBefore": "Saben panjaluk kudu diautentikasi. Ing peramban sampeyan, sesi mlebu Eleuthia digunakake kanthi otomatis. Kanggo skrip eksternal utawa panggilan API, kirim header ",
+      "authNoteOr": " utawa ",
+      "authNoteAfter": ".",
+      "historyEnabledToast": "Riwayat telusuran diaktifake",
+      "historyPausedToast": "Riwayat telusuran ditundha",
+      "historyUpdateErrorToast": "Gagal nganyari setelan riwayat",
+      "historyClearedToast": "Riwayat telusuran wis diresiki kabeh",
+      "historyClearErrorToast": "Gagal ngresiki riwayat telusuran",
+      "copiedToast": "Disalin menyang papan klip"
+    },
+    "defaults": {
+      "title": "Gawan Telusuran",
+      "defaultCategory": "Kategori Gawan",
+      "defaultLanguage": "Basa Gawan",
+      "safeSearch": "SafeSearch",
+      "defaultTimeRange": "Rentang Wektu Gawan",
+      "imageProxy": "Gunakake Proksi Gambar SearXNG",
+      "imageProxyDescription": "Arahake gambar lan gambar mini eksternal liwat proksi SearXNG terautentikasi sampeyan.",
+      "engines": "Mesin Telusur",
+      "plugins": "Plugin SearXNG",
+      "reset": "Reset",
+      "loadErrorToast": "Gagal ngamot gawan telusuran",
+      "savedToast": "Gawan telusuran wis disimpen",
+      "saveErrorToast": "Gagal nyimpen gawan telusuran"
+    },
+    "sidebar": {
+      "history": "Riwayat"
+    },
+    "search": {
+      "searchNotice": "Wara-wara Telusuran",
+      "didYouMean": "Apa maksud sampeyan:",
+      "noResultsTitle": "Ora ana asil kanggo \"{query}\"",
+      "noResultsHint": "Coba tembung kunci liya, atur saringan SafeSearch, utawa ganti kategori.",
+      "loadingMore": "Ngamot asil liyane...",
+      "endOfResults": "Pungkasan asil telusuran",
+      "tryAgain": "Coba Maneh",
+      "loadMoreResults": "Amot asil liyane"
     }
   }
 }

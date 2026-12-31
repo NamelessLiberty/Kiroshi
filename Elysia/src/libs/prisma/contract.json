@@ -4,8 +4,12 @@
   "target": "mongo",
   "profileHash": "67feb08173c52ded68d78fc12ab21d028c4bb9a0b90d162f518e67a8bad4c589",
   "roots": {
-    "items": {
-      "model": "Items",
+    "kiroshi_user_settings": {
+      "model": "KiroshiUserSettings",
+      "namespace": "unbound"
+    },
+    "search_history": {
+      "model": "SearchHistory",
       "namespace": "unbound"
     }
   },
@@ -13,12 +17,75 @@
     "namespaces": {
       "unbound": {
         "models": {
-          "Items": {
+          "KiroshiUserSettings": {
             "fields": {
               "createdAt": {
                 "nullable": false,
                 "type": {
                   "codecId": "mongo/date@1",
+                  "kind": "scalar"
+                }
+              },
+              "defaultCategory": {
+                "nullable": false,
+                "type": {
+                  "codecId": "mongo/string@1",
+                  "kind": "scalar"
+                }
+              },
+              "defaultLanguage": {
+                "nullable": false,
+                "type": {
+                  "codecId": "mongo/string@1",
+                  "kind": "scalar"
+                }
+              },
+              "defaultSafeSearch": {
+                "nullable": false,
+                "type": {
+                  "codecId": "mongo/string@1",
+                  "kind": "scalar"
+                }
+              },
+              "defaultTimeRange": {
+                "nullable": false,
+                "type": {
+                  "codecId": "mongo/string@1",
+                  "kind": "scalar"
+                }
+              },
+              "disabledEngines": {
+                "nullable": false,
+                "type": {
+                  "codecId": "mongo/json@1",
+                  "kind": "scalar"
+                }
+              },
+              "disabledPlugins": {
+                "nullable": false,
+                "type": {
+                  "codecId": "mongo/json@1",
+                  "kind": "scalar"
+                }
+              },
+              "enabledEngines": {
+                "nullable": false,
+                "type": {
+                  "codecId": "mongo/json@1",
+                  "kind": "scalar"
+                }
+              },
+              "enabledPlugins": {
+                "nullable": false,
+                "type": {
+                  "codecId": "mongo/json@1",
+                  "kind": "scalar"
+                }
+              },
+              "historyEnabled": {
+                "nullable": false,
+                "type": {
+                  "codecId": "mongo/bool@1",
                   "kind": "scalar"
                 }
               },
@@ -29,17 +96,10 @@
                   "kind": "scalar"
                 }
               },
-              "name": {
+              "imageProxyEnabled": {
                 "nullable": false,
                 "type": {
-                  "codecId": "mongo/string@1",
-                  "kind": "scalar"
-                }
-              },
-              "ownerId": {
-                "nullable": false,
-                "type": {
-                  "codecId": "mongo/string@1",
+                  "codecId": "mongo/bool@1",
                   "kind": "scalar"
                 }
               },
@@ -49,26 +109,130 @@
                   "codecId": "mongo/date@1",
                   "kind": "scalar"
                 }
+              },
+              "userId": {
+                "nullable": false,
+                "type": {
+                  "codecId": "mongo/string@1",
+                  "kind": "scalar"
+                }
               }
             },
             "relations": {},
             "storage": {
-              "collection": "items",
+              "collection": "kiroshi_user_settings",
               "fields": {
                 "createdAt": {
                   "field": "createdAt"
                 },
+                "defaultCategory": {
+                  "field": "defaultCategory"
+                },
+                "defaultLanguage": {
+                  "field": "defaultLanguage"
+                },
+                "defaultSafeSearch": {
+                  "field": "defaultSafeSearch"
+                },
+                "defaultTimeRange": {
+                  "field": "defaultTimeRange"
+                },
+                "disabledEngines": {
+                  "field": "disabledEngines"
+                },
+                "disabledPlugins": {
+                  "field": "disabledPlugins"
+                },
+                "enabledEngines": {
+                  "field": "enabledEngines"
+                },
+                "enabledPlugins": {
+                  "field": "enabledPlugins"
+                },
+                "historyEnabled": {
+                  "field": "historyEnabled"
+                },
                 "id": {
                   "field": "_id"
                 },
-                "name": {
-                  "field": "name"
-                },
-                "ownerId": {
-                  "field": "ownerId"
+                "imageProxyEnabled": {
+                  "field": "imageProxyEnabled"
                 },
                 "updatedAt": {
                   "field": "updatedAt"
+                },
+                "userId": {
+                  "field": "userId"
+                }
+              }
+            }
+          },
+          "SearchHistory": {
+            "fields": {
+              "category": {
+                "nullable": false,
+                "type": {
+                  "codecId": "mongo/string@1",
+                  "kind": "scalar"
+                }
+              },
+              "createdAt": {
+                "nullable": false,
+                "type": {
+                  "codecId": "mongo/date@1",
+                  "kind": "scalar"
+                }
+              },
+              "encryptedPayload": {
+                "nullable": false,
+                "type": {
+                  "codecId": "mongo/string@1",
+                  "kind": "scalar"
+                }
+              },
+              "id": {
+                "nullable": false,
+                "type": {
+                  "codecId": "mongo/string@1",
+                  "kind": "scalar"
+                }
+              },
+              "type": {
+                "nullable": false,
+                "type": {
+                  "codecId": "mongo/string@1",
+                  "kind": "scalar"
+                }
+              },
+              "userId": {
+                "nullable": false,
+                "type": {
+                  "codecId": "mongo/string@1",
+                  "kind": "scalar"
+                }
+              }
+            },
+            "relations": {},
+            "storage": {
+              "collection": "search_history",
+              "fields": {
+                "category": {
+                  "field": "category"
+                },
+                "createdAt": {
+                  "field": "createdAt"
+                },
+                "encryptedPayload": {
+                  "field": "encryptedPayload"
+                },
+                "id": {
+                  "field": "_id"
+                },
+                "type": {
+                  "field": "type"
+                },
+                "userId": {
+                  "field": "userId"
                 }
               }
             }
@@ -82,17 +246,18 @@
       "unbound": {
         "entries": {
           "collection": {
-            "items": {
+            "kiroshi_user_settings": {
               "indexes": [
                 {
                   "keys": [
                     {
                       "direction": 1,
-                      "field": "ownerId"
+                      "field": "userId"
                     }
                   ],
                   "kind": "mongo-index",
-                  "name": "ownerId_1"
+                  "name": "userId_1",
+                  "unique": true
                 }
               ],
               "kind": "mongo-collection",
@@ -107,22 +272,168 @@
                     "createdAt": {
                       "bsonType": "date"
                     },
-                    "name": {
+                    "defaultCategory": {
                       "bsonType": "string"
                     },
-                    "ownerId": {
+                    "defaultLanguage": {
                       "bsonType": "string"
+                    },
+                    "defaultSafeSearch": {
+                      "bsonType": "string"
+                    },
+                    "defaultTimeRange": {
+                      "bsonType": "string"
+                    },
+                    "disabledEngines": {
+                      "bsonType": [
+                        "object",
+                        "array",
+                        "string",
+                        "double",
+                        "int",
+                        "long",
+                        "bool",
+                        "null"
+                      ]
+                    },
+                    "disabledPlugins": {
+                      "bsonType": [
+                        "object",
+                        "array",
+                        "string",
+                        "double",
+                        "int",
+                        "long",
+                        "bool",
+                        "null"
+                      ]
+                    },
+                    "enabledEngines": {
+                      "bsonType": [
+                        "object",
+                        "array",
+                        "string",
+                        "double",
+                        "int",
+                        "long",
+                        "bool",
+                        "null"
+                      ]
+                    },
+                    "enabledPlugins": {
+                      "bsonType": [
+                        "object",
+                        "array",
+                        "string",
+                        "double",
+                        "int",
+                        "long",
+                        "bool",
+                        "null"
+                      ]
+                    },
+                    "historyEnabled": {
+                      "bsonType": "bool"
+                    },
+                    "imageProxyEnabled": {
+                      "bsonType": "bool"
                     },
                     "updatedAt": {
                       "bsonType": "date"
+                    },
+                    "userId": {
+                      "bsonType": "string"
                     }
                   },
                   "required": [
                     "_id",
                     "createdAt",
-                    "name",
-                    "ownerId",
-                    "updatedAt"
+                    "defaultCategory",
+                    "defaultLanguage",
+                    "defaultSafeSearch",
+                    "defaultTimeRange",
+                    "disabledEngines",
+                    "disabledPlugins",
+                    "enabledEngines",
+                    "enabledPlugins",
+                    "historyEnabled",
+                    "imageProxyEnabled",
+                    "updatedAt",
+                    "userId"
+                  ]
+                },
+                "kind": "mongo-validator",
+                "validationAction": "error",
+                "validationLevel": "strict"
+              }
+            },
+            "search_history": {
+              "indexes": [
+                {
+                  "keys": [
+                    {
+                      "direction": 1,
+                      "field": "userId"
+                    },
+                    {
+                      "direction": 1,
+                      "field": "createdAt"
+                    }
+                  ],
+                  "kind": "mongo-index",
+                  "name": "userId_1_createdAt_1"
+                },
+                {
+                  "keys": [
+                    {
+                      "direction": 1,
+                      "field": "userId"
+                    },
+                    {
+                      "direction": 1,
+                      "field": "type"
+                    },
+                    {
+                      "direction": 1,
+                      "field": "createdAt"
+                    }
+                  ],
+                  "kind": "mongo-index",
+                  "name": "userId_1_type_1_createdAt_1"
+                }
+              ],
+              "kind": "mongo-collection",
+              "validator": {
+                "jsonSchema": {
+                  "additionalProperties": false,
+                  "bsonType": "object",
+                  "properties": {
+                    "_id": {
+                      "bsonType": "string"
+                    },
+                    "category": {
+                      "bsonType": "string"
+                    },
+                    "createdAt": {
+                      "bsonType": "date"
+                    },
+                    "encryptedPayload": {
+                      "bsonType": "string"
+                    },
+                    "type": {
+                      "bsonType": "string"
+                    },
+                    "userId": {
+                      "bsonType": "string"
+                    }
+                  },
+                  "required": [
+                    "_id",
+                    "category",
+                    "createdAt",
+                    "encryptedPayload",
+                    "type",
+                    "userId"
                   ]
                 },
                 "kind": "mongo-validator",
@@ -136,10 +447,10 @@
         "kind": "mongo-database"
       }
     },
-    "storageHash": "a7d461c515d639c6fb0be1e45b31da090c0faedce0919ef40fa41c1f36250097"
+    "storageHash": "86680d5f44dbd66603a4cf360378b11a1d74982caefa2b39b3b5aefc2d33a34d"
   },
   "execution": {
-    "executionHash": "d868e1dfa7ab4156bb69eb70a9611aefd87fc838c3f852daed145cbf98a1ebee",
+    "executionHash": "78316e6d18f9a4afdacf1bd2eb912303720fbbf4c58f75508607cca509fdf46d",
     "mutations": {
       "defaults": [
         {
@@ -148,7 +459,7 @@
             "kind": "generator"
           },
           "ref": {
-            "entry": "items",
+            "entry": "kiroshi_user_settings",
             "field": "createdAt",
             "namespace": "unbound"
           }
@@ -159,8 +470,19 @@
             "kind": "generator"
           },
           "ref": {
-            "entry": "items",
+            "entry": "kiroshi_user_settings",
             "field": "updatedAt",
+            "namespace": "unbound"
+          }
+        },
+        {
+          "onCreate": {
+            "id": "timestampNow",
+            "kind": "generator"
+          },
+          "ref": {
+            "entry": "search_history",
+            "field": "createdAt",
             "namespace": "unbound"
           }
         }

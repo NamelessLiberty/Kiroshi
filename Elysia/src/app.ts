@@ -1,4 +1,4 @@
-import { Elysia, inAotBuild, t } from "elysia"
+import { Elysia, inAotBuild } from "elysia"
 import { cors } from "@elysia/cors"
 import { compress } from "@elysia/compress"
 import { fromTypes, openapi } from "@elysia/openapi"
@@ -19,10 +19,14 @@ import { securityHeadersPlugin } from "@namelessliberty/shared/security"
 import { setGlobalAuthOverrides } from "@namelessliberty/shared/session"
 import { assets } from "./libs/assets.ts"
 import { discovery } from "./libs/discovery.ts"
+import { ensureKiroshiIndexes } from "./libs/indexes.ts"
 import { sessionPlugin } from "./libs/session.ts"
 import { appRbacModels, syncAppRoles } from "./libs/rbac.ts"
 import { mongoDb } from "./libs/prisma/db.ts"
 import { redis } from "./libs/redis/index.ts"
+import { historyRoutes } from "./routes/history.ts"
+import { searchRoutes } from "./routes/search.ts"
+import { settingsRoutes } from "./routes/settings.ts"
 
 const serverLogger = logger.getChild("Elysia")
 
@@ -38,6 +42,7 @@ export const app = new Elysia({ name: defaultsConfig.name, abortSignal: true, st
     .onStart(() => {
         serverLogger.info("Starting")
         void syncAppRoles()
+        void ensureKiroshiIndexes()
     })
     .onStop(() => {
         serverLogger.info("Stopped")
@@ -139,27 +144,8 @@ export const app = new Elysia({ name: defaultsConfig.name, abortSignal: true, st
     .use(sessionPlugin)
     .use(assets.plugin)
     .model(appRbacModels)
-    .get(
-        "/example",
-        {
-            response: {
-                200: t.Object({ userId: t.String(), app: t.String() }),
-                401: t.Object({ error: t.String() }),
-            },
-            detail: { summary: "Protected example route (auth: true by default)", tags: ["Example"] },
-        },
-        ({ user }) => ({ userId: user!.id, app: defaultsConfig.id }),
-    )
-    .get(
-        "/example/public",
-        {
-            public: true,
-            response: {
-                200: t.Object({ ok: t.Boolean(), app: t.String() }),
-            },
-            detail: { summary: "Public example route", tags: ["Example"] },
-        },
-        () => ({ ok: true, app: defaultsConfig.id }),
-    )
+    .use(searchRoutes)
+    .use(historyRoutes)
+    .use(settingsRoutes)
 
 export type App = typeof app

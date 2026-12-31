@@ -1,0 +1,90 @@
+use_default_settings:
+  engines:
+    keep_only:
+      - duckduckgo
+      - google
+      - google cse
+      - brave
+      - brave.images
+      - google cse images
+      - bing images
+      - google images
+      - duckduckgo images
+      - brave.videos
+      - google videos
+      - bing videos
+      - duckduckgo videos
+      # News
+      - bing news
+      - duckduckgo news
+      - google news
+      - brave.news
+      # Map
+      - openstreetmap
+      - photon
+      # Music
+      - bandcamp
+      - genius
+      - soundcloud
+      - mixcloud
+      - youtube
+      # IT
+      - github
+      - gitlab
+      - stackoverflow
+      - stackexchange
+      - arch linux wiki
+      - mdn
+      - npm
+      - pypi
+      - crates.io
+      - docker hub
+      # Science
+      - arxiv
+      - google scholar
+      - semantic scholar
+      - pubmed
+      - crossref
+      # Files
+      - internet archive
+      - openlibrary
+      - apk mirror
+      # Social
+      - reddit
+      - lemmy communities
+      - lemmy posts
+
+engines:
+  - name: brave
+    disabled: true
+  - name: google
+    disabled: false
+  - name: google images
+    disabled: false
+
+plugins:
+  searx.plugins.unit_converter.SXNGPlugin:
+    active: false
+  searx.plugins.calculator.SXNGPlugin:
+    active: false
+  searx.plugins.self_info.SXNGPlugin:
+    active: false
+  searx.plugins.tor_check.SXNGPlugin:
+    active: false
+
+general:
+  instance_name: "Kiroshi Search"
+  enable_metrics: false
+
+search:
+  safe_search: 0
+  autocomplete: "google"
+  formats:
+    - html
+    - json
+
+server:
+  port: 8080
+  bind_address: "0.0.0.0"
+  limiter: false
+  image_proxy: true

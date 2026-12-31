@@ -1,9 +1,179 @@
 {
   "kiroshi": {
+    "auth": {
+      "title": "Kiroshi 로그인",
+      "description": "웹을 검색하고 암호화된 기록에 접근하려면 인증이 필요합니다.",
+      "signIn": "Eleuthia로 로그인"
+    },
+    "home": {
+      "searchPlaceholder": "웹, 이미지, 동영상, 코드, 뉴스 검색..."
+    },
+    "searchInput": {
+      "placeholder": "웹 검색...",
+      "clearInput": "입력 지우기",
+      "search": "검색"
+    },
+    "resultsHeader": {
+      "homeTitle": "Kiroshi 홈",
+      "searchPlaceholder": "웹 검색..."
+    },
+    "categoryTabs": {
+      "ariaLabel": "검색 카테고리",
+      "general": "전체",
+      "images": "이미지",
+      "videos": "동영상",
+      "news": "뉴스",
+      "map": "지도",
+      "music": "음악",
+      "it": "IT",
+      "science": "과학",
+      "files": "파일",
+      "social_media": "소셜"
+    },
+    "filterToolbar": {
+      "timeRanges": {
+        "anytime": "전체 기간",
+        "day": "지난 24시간",
+        "week": "지난 1주",
+        "month": "지난 1개월",
+        "year": "지난 1년"
+      },
+      "languages": {
+        "auto": "자동 감지",
+        "enUS": "영어 (US)",
+        "jaJP": "일본어 (日本語)",
+        "deDE": "독일어 (Deutsch)",
+        "frFR": "프랑스어 (Français)",
+        "esES": "스페인어 (Español)",
+        "zhCN": "중국어 (简体中文)",
+        "all": "모든 언어"
+      },
+      "safeSearch": {
+        "fallback": "세이프서치",
+        "off": "세이프서치: 끄기",
+        "moderate": "세이프서치: 보통",
+        "strict": "세이프서치: 엄격"
+      },
+      "resultsCount": "(결과 {count}개)",
+      "customRange": "사용자 지정 기간...",
+      "dateFrom": "시작일",
+      "dateTo": "종료일"
+    },
+    "advancedSearch": {
+      "button": "고급",
+      "title": "고급 검색",
+      "apply": "적용",
+      "allWords": "다음 단어 모두 포함",
+      "exactPhrase": "정확한 구문",
+      "excludeWords": "제외할 단어",
+      "site": "사이트 또는 도메인",
+      "filetype": "파일 형식",
+      "intitle": "제목에 포함된 단어",
+      "inurl": "URL에 포함된 단어"
+    },
+    "answersCard": {
+      "quickAnswer": "빠른 답변",
+      "copyAnswer": "답변 복사",
+      "copiedToast": "빠른 답변이 클립보드에 복사되었습니다"
+    },
+    "infobox": {
+      "knowledgePanel": "지식 패널",
+      "reference": "참조"
+    },
+    "webResults": {
+      "cached": "캐시됨"
+    },
+    "imageLightbox": {
+      "copiedToast": "이미지 URL이 클립보드에 복사되었습니다",
+      "imageUnavailable": "이미지를 사용할 수 없음",
+      "copyImageLink": "이미지 링크 복사",
+      "directImage": "원본 이미지",
+      "visitWebsite": "웹사이트 방문"
+    },
+    "history": {
+      "title": "검색 및 활동 기록",
+      "clearHistory": "기록 지우기",
+      "searchPlaceholder": "검색어 및 방문한 사이트 검색...",
+      "all": "전체",
+      "searches": "검색",
+      "visitedSites": "방문한 사이트",
+      "allCategories": "모든 카테고리",
+      "web": "웹",
+      "images": "이미지",
+      "videos": "동영상",
+      "news": "뉴스",
+      "loading": "기록 불러오는 중...",
+      "emptyTitle": "아직 검색 또는 활동 기록이 없습니다",
+      "emptyDescription": "웹, 이미지, 동영상의 검색 및 클릭한 결과가 30일 동안 이곳에 안전하게 정리됩니다.",
+      "startSearching": "검색 시작하기",
+      "noMatches": "현재 필터와 일치하는 기록이 없습니다.",
+      "today": "오늘",
+      "yesterday": "어제",
+      "pastWeek": "지난 7일",
+      "older": "이전",
+      "visitedSiteFallback": "방문한 사이트",
+      "fromSearch": "검색 출처:",
+      "deleteAria": "{name} 삭제",
+      "siteFallback": "사이트",
+      "clearDialogTitle": "전체 기록을 지우시겠습니까?",
+      "clearDialogDescription": "암호화된 모든 검색어와 방문한 사이트 활동이 영구적으로 삭제됩니다. 이 작업은 되돌릴 수 없습니다.",
+      "cancel": "취소",
+      "clearEverything": "모두 지우기",
+      "loadErrorToast": "검색 기록을 불러올 수 없습니다",
+      "removedToast": "기록 항목이 삭제되었습니다",
+      "deleteErrorToast": "기록 항목을 삭제하지 못했습니다",
+      "clearedToast": "모든 기록을 지웠습니다",
+      "clearErrorToast": "기록을 지우지 못했습니다"
+    },
     "settings": {
-      "title": "Kiroshi 설정",
-      "description": "Kiroshi의 환경설정을 구성합니다.",
-      "empty": "아직 구성된 Kiroshi 전용 설정이 없습니다."
+      "searchHistory": "검색 기록",
+      "recordHistory": "검색 및 활동 기록 저장 (30일)",
+      "clearHistory": "기록 지우기",
+      "cancel": "취소",
+      "confirmClear": "삭제 확인",
+      "clearAllHistory": "모든 기록 지우기",
+      "browserSearchEngine": "브라우저 검색 엔진",
+      "searchUrlTemplate": "검색 URL 템플릿",
+      "copied": "복사됨",
+      "copy": "복사",
+      "authNoteLabel": "인증:",
+      "authNoteBefore": "모든 요청은 인증되어야 합니다. 브라우저에서는 Eleuthia 로그인 세션이 자동으로 사용됩니다. 외부 스크립트나 API 호출 시 ",
+      "authNoteOr": " 또는 ",
+      "authNoteAfter": " 헤더를 전달하세요.",
+      "historyEnabledToast": "검색 기록이 활성화되었습니다",
+      "historyPausedToast": "검색 기록이 일시 중지되었습니다",
+      "historyUpdateErrorToast": "기록 설정을 업데이트하지 못했습니다",
+      "historyClearedToast": "검색 기록이 완전히 삭제되었습니다",
+      "historyClearErrorToast": "검색 기록을 삭제하지 못했습니다",
+      "copiedToast": "클립보드에 복사되었습니다"
+    },
+    "defaults": {
+      "title": "검색 기본값",
+      "defaultCategory": "기본 카테고리",
+      "defaultLanguage": "기본 언어",
+      "safeSearch": "세이프서치",
+      "defaultTimeRange": "기본 기간",
+      "imageProxy": "SearXNG 이미지 프록시 사용",
+      "imageProxyDescription": "외부 이미지와 썸네일을 인증된 SearXNG 프록시를 통해 불러옵니다.",
+      "engines": "검색 엔진",
+      "plugins": "SearXNG 플러그인",
+      "reset": "초기화",
+      "loadErrorToast": "검색 기본값을 불러오지 못했습니다",
+      "savedToast": "검색 기본값이 저장되었습니다",
+      "saveErrorToast": "검색 기본값을 저장하지 못했습니다"
+    },
+    "sidebar": {
+      "history": "기록"
+    },
+    "search": {
+      "searchNotice": "검색 알림",
+      "didYouMean": "이것을 찾으셨나요:",
+      "noResultsTitle": "\"{query}\"에 대한 검색 결과가 없습니다",
+      "noResultsHint": "다른 키워드를 입력하거나, 세이프서치 필터를 조정하거나, 카테고리를 변경해 보세요.",
+      "loadingMore": "결과를 더 불러오는 중...",
+      "endOfResults": "검색 결과의 끝입니다",
+      "tryAgain": "다시 시도",
+      "loadMoreResults": "결과 더 불러오기"
     }
   }
 }

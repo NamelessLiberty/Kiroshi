@@ -1,9 +1,179 @@
 {
   "kiroshi": {
+    "auth": {
+      "title": "Увайсці ў Kiroshi",
+      "description": "Каб шукаць у інтэрнэце і мець доступ да зашыфраванай гісторыі, патрэбна аўтарызацыя.",
+      "signIn": "Увайсці праз Eleuthia"
+    },
+    "home": {
+      "searchPlaceholder": "Шукайце ў інтэрнэце, выявы, відэа, код, навіны..."
+    },
+    "searchInput": {
+      "placeholder": "Пошук у інтэрнэце...",
+      "clearInput": "Ачысціць поле",
+      "search": "Шукаць"
+    },
+    "resultsHeader": {
+      "homeTitle": "Галоўная Kiroshi",
+      "searchPlaceholder": "Пошук у інтэрнэце..."
+    },
+    "categoryTabs": {
+      "ariaLabel": "Катэгорыі пошуку",
+      "general": "Агульнае",
+      "images": "Выявы",
+      "videos": "Відэа",
+      "news": "Навіны",
+      "map": "Карта",
+      "music": "Музыка",
+      "it": "ІТ",
+      "science": "Навука",
+      "files": "Файлы",
+      "social_media": "Сацсеткі"
+    },
+    "filterToolbar": {
+      "timeRanges": {
+        "anytime": "За ўвесь час",
+        "day": "За дзень",
+        "week": "За тыдзень",
+        "month": "За месяц",
+        "year": "За год"
+      },
+      "languages": {
+        "auto": "Аўтавызначэнне",
+        "enUS": "Англійская (ЗША)",
+        "jaJP": "Японская (日本語)",
+        "deDE": "Нямецкая (Deutsch)",
+        "frFR": "Французская (Français)",
+        "esES": "Іспанская (Español)",
+        "zhCN": "Кітайская (简体中文)",
+        "all": "Усе мовы"
+      },
+      "safeSearch": {
+        "fallback": "Бяспечны пошук",
+        "off": "Бяспечны пошук: Выкл.",
+        "moderate": "Бяспечны пошук: Умераны",
+        "strict": "Бяспечны пошук: Строгі"
+      },
+      "resultsCount": "({count} вынікаў)",
+      "customRange": "Свой дыяпазон...",
+      "dateFrom": "З даты",
+      "dateTo": "Па дату"
+    },
+    "advancedSearch": {
+      "button": "Пашыраны",
+      "title": "Пашыраны пошук",
+      "apply": "Ужыць",
+      "allWords": "Усе гэтыя словы",
+      "exactPhrase": "Дакладная фраза",
+      "excludeWords": "Выключыць словы",
+      "site": "Сайт або дамен",
+      "filetype": "Тып файла",
+      "intitle": "Словы ў загалоўку",
+      "inurl": "Словы ў URL"
+    },
+    "answersCard": {
+      "quickAnswer": "Хуткі адказ",
+      "copyAnswer": "Скапіяваць адказ",
+      "copiedToast": "Хуткі адказ скапіяваны ў буфер абмену"
+    },
+    "infobox": {
+      "knowledgePanel": "Інфармацыйная панэль",
+      "reference": "Крыніца"
+    },
+    "webResults": {
+      "cached": "кэш"
+    },
+    "imageLightbox": {
+      "copiedToast": "Спасылка на выяву скапіявана ў буфер абмену",
+      "imageUnavailable": "Выява недаступная",
+      "copyImageLink": "Скапіяваць спасылку на выяву",
+      "directImage": "Адкрыць выяву",
+      "visitWebsite": "Перайсці на сайт"
+    },
+    "history": {
+      "title": "Гісторыя пошуку і актыўнасці",
+      "clearHistory": "Ачысціць гісторыю",
+      "searchPlaceholder": "Пошук па запытах і наведаных сайтах...",
+      "all": "Усё",
+      "searches": "Пошукавыя запыты",
+      "visitedSites": "Наведаныя сайты",
+      "allCategories": "Усе катэгорыі",
+      "web": "Вэб",
+      "images": "Выявы",
+      "videos": "Відэа",
+      "news": "Навіны",
+      "loading": "Загрузка гісторыі...",
+      "emptyTitle": "Гісторыі пошуку і актыўнасці пакуль няма",
+      "emptyDescription": "Запыты і адкрытыя вынікі з вэбу, выяў і відэа будуць бяспечна захоўвацца тут на працягу 30 дзён.",
+      "startSearching": "Пачаць пошук",
+      "noMatches": "Няма запісаў, якія адпавядаюць бягучым фільтрам.",
+      "today": "Сёння",
+      "yesterday": "Учора",
+      "pastWeek": "Апошнія 7 дзён",
+      "older": "Раней",
+      "visitedSiteFallback": "Наведаны сайт",
+      "fromSearch": "З пошуку:",
+      "deleteAria": "Выдаліць {name}",
+      "siteFallback": "сайт",
+      "clearDialogTitle": "Ачысціць усю гісторыю?",
+      "clearDialogDescription": "Гэта назаўсёды выдаліць усе вашы зашыфраваныя пошукавыя запыты і гісторыю наведаных сайтаў. Гэта дзеянне нельга адмяніць.",
+      "cancel": "Адмяніць",
+      "clearEverything": "Выдаліць усё",
+      "loadErrorToast": "Не ўдалося загрузіць гісторыю пошуку",
+      "removedToast": "Запіс выдалены з гісторыі",
+      "deleteErrorToast": "Не ўдалося выдаліць запіс з гісторыі",
+      "clearedToast": "Уся гісторыя ачышчана",
+      "clearErrorToast": "Не ўдалося ачысціць гісторыю"
+    },
     "settings": {
-      "title": "Налады Kiroshi",
-      "description": "Наладзьце параметры для Kiroshi.",
-      "empty": "Спецыяльныя налады для Kiroshi яшчэ не сканфігураваны."
+      "searchHistory": "Гісторыя пошуку",
+      "recordHistory": "Запісваць гісторыю пошуку і актыўнасці (30 дзён)",
+      "clearHistory": "Ачысціць гісторыю",
+      "cancel": "Адмяніць",
+      "confirmClear": "Пацвердзіць ачыстку",
+      "clearAllHistory": "Ачысціць усю гісторыю",
+      "browserSearchEngine": "Пошукавая сістэма браўзера",
+      "searchUrlTemplate": "Шаблон URL пошуку",
+      "copied": "Скапіявана",
+      "copy": "Капіяваць",
+      "authNoteLabel": "Аўтарызацыя:",
+      "authNoteBefore": "Кожны запыт павінен быць аўтарызаваны. У браўзеры аўтаматычна выкарыстоўваецца ваша сесія ўваходу Eleuthia. Для знешніх скрыптоў або запытаў API перадавайце загаловак ",
+      "authNoteOr": " або ",
+      "authNoteAfter": ".",
+      "historyEnabledToast": "Гісторыя пошуку ўключана",
+      "historyPausedToast": "Гісторыя пошуку прыпынена",
+      "historyUpdateErrorToast": "Не ўдалося абнавіць наладу гісторыі",
+      "historyClearedToast": "Гісторыя пошуку цалкам ачышчана",
+      "historyClearErrorToast": "Не ўдалося ачысціць гісторыю пошуку",
+      "copiedToast": "Скапіявана ў буфер абмену"
+    },
+    "defaults": {
+      "title": "Параметры пошуку па змаўчанні",
+      "defaultCategory": "Катэгорыя па змаўчанні",
+      "defaultLanguage": "Мова па змаўчанні",
+      "safeSearch": "Бяспечны пошук",
+      "defaultTimeRange": "Перыяд па змаўчанні",
+      "imageProxy": "Выкарыстоўваць проксі выяў SearXNG",
+      "imageProxyDescription": "Накіроўваць знешнія выявы і мініяцюры праз ваш аўтарызаваны проксі SearXNG.",
+      "engines": "Пошукавыя сістэмы",
+      "plugins": "Убудовы SearXNG",
+      "reset": "Скінуць",
+      "loadErrorToast": "Не ўдалося загрузіць параметры пошуку па змаўчанні",
+      "savedToast": "Параметры пошуку па змаўчанні захаваны",
+      "saveErrorToast": "Не ўдалося захаваць параметры пошуку па змаўчанні"
+    },
+    "sidebar": {
+      "history": "Гісторыя"
+    },
+    "search": {
+      "searchNotice": "Апавяшчэнне пошуку",
+      "didYouMean": "Магчыма, вы мелі на ўвазе:",
+      "noResultsTitle": "Па запыце «{query}» нічога не знойдзена",
+      "noResultsHint": "Паспрабуйце іншыя ключавыя словы, змяніце фільтры бяспечнага пошуку або пераключыце катэгорыю.",
+      "loadingMore": "Загрузка дадатковых вынікаў...",
+      "endOfResults": "Канец вынікаў пошуку",
+      "tryAgain": "Паспрабаваць зноў",
+      "loadMoreResults": "Загрузіць яшчэ вынікі"
     }
   }
 }

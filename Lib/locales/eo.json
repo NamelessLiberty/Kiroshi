@@ -1,9 +1,179 @@
 {
   "kiroshi": {
+    "auth": {
+      "title": "Ensaluti al Kiroshi",
+      "description": "Aŭtentigo necesas por serĉi en la reto kaj aliri vian ĉifritan historion.",
+      "signIn": "Ensaluti per Eleuthia"
+    },
+    "home": {
+      "searchPlaceholder": "Serĉi en la reto, bildoj, filmetoj, kodo, novaĵoj..."
+    },
+    "searchInput": {
+      "placeholder": "Serĉi en la reto...",
+      "clearInput": "Viŝi enigon",
+      "search": "Serĉi"
+    },
+    "resultsHeader": {
+      "homeTitle": "Kiroshi-hejmpaĝo",
+      "searchPlaceholder": "Serĉi en la reto..."
+    },
+    "categoryTabs": {
+      "ariaLabel": "Serĉkategorioj",
+      "general": "Ĝenerala",
+      "images": "Bildoj",
+      "videos": "Filmetoj",
+      "news": "Novaĵoj",
+      "map": "Mapo",
+      "music": "Muziko",
+      "it": "Informadiko",
+      "science": "Scienco",
+      "files": "Dosieroj",
+      "social_media": "Sociaj"
+    },
+    "filterToolbar": {
+      "timeRanges": {
+        "anytime": "Iam ajn",
+        "day": "Lasta tago",
+        "week": "Lasta semajno",
+        "month": "Lasta monato",
+        "year": "Lasta jaro"
+      },
+      "languages": {
+        "auto": "Aŭtomate detekti",
+        "enUS": "Angla (US)",
+        "jaJP": "Japana (日本語)",
+        "deDE": "Germana (Deutsch)",
+        "frFR": "Franca (Français)",
+        "esES": "Hispana (Español)",
+        "zhCN": "Ĉina (简体中文)",
+        "all": "Ĉiuj lingvoj"
+      },
+      "safeSearch": {
+        "fallback": "Sekura serĉo",
+        "off": "Sekura serĉo: Malŝaltita",
+        "moderate": "Sekura serĉo: Modera",
+        "strict": "Sekura serĉo: Strikta"
+      },
+      "resultsCount": "({count} rezultoj)",
+      "customRange": "Propra intervalo...",
+      "dateFrom": "Ekde dato",
+      "dateTo": "Ĝis dato"
+    },
+    "advancedSearch": {
+      "button": "Altnivela",
+      "title": "Altnivela serĉo",
+      "apply": "Apliki",
+      "allWords": "Ĉiuj ĉi tiuj vortoj",
+      "exactPhrase": "Ĝusta frazo",
+      "excludeWords": "Ekskludi vortojn",
+      "site": "Retejo aŭ domajno",
+      "filetype": "Dosiertipo",
+      "intitle": "Vortoj en la titolo",
+      "inurl": "Vortoj en la URL"
+    },
+    "answersCard": {
+      "quickAnswer": "Rapida respondo",
+      "copyAnswer": "Kopii respondon",
+      "copiedToast": "Rapida respondo kopiita al tondujo"
+    },
+    "infobox": {
+      "knowledgePanel": "Sciopanelo",
+      "reference": "Referenco"
+    },
+    "webResults": {
+      "cached": "kaŝmemorigita"
+    },
+    "imageLightbox": {
+      "copiedToast": "Bildo-URL kopiita al tondujo",
+      "imageUnavailable": "Bildo ne disponebla",
+      "copyImageLink": "Kopii bildoligilon",
+      "directImage": "Rekta bildo",
+      "visitWebsite": "Viziti retejon"
+    },
+    "history": {
+      "title": "Historio de serĉoj kaj aktiveco",
+      "clearHistory": "Viŝi historion",
+      "searchPlaceholder": "Serĉi petojn kaj vizititajn retejojn...",
+      "all": "Ĉio",
+      "searches": "Serĉoj",
+      "visitedSites": "Vizititaj retejoj",
+      "allCategories": "Ĉiuj kategorioj",
+      "web": "Reto",
+      "images": "Bildoj",
+      "videos": "Filmetoj",
+      "news": "Novaĵoj",
+      "loading": "Ŝargante historion...",
+      "emptyTitle": "Ankoraŭ neniu serĉ- aŭ aktivechistorio",
+      "emptyDescription": "Serĉoj kaj alklakitaj rezultoj tra reto, bildoj kaj filmetoj estos sekure organizitaj ĉi tie dum 30 tagoj.",
+      "startSearching": "Komenci serĉi",
+      "noMatches": "Neniuj historieroj kongruas kun la nunaj filtriloj.",
+      "today": "Hodiaŭ",
+      "yesterday": "Hieraŭ",
+      "pastWeek": "Lastaj 7 tagoj",
+      "older": "Pli malnovaj",
+      "visitedSiteFallback": "Vizitita retejo",
+      "fromSearch": "El serĉo:",
+      "deleteAria": "Forigi {name}",
+      "siteFallback": "retejo",
+      "clearDialogTitle": "Ĉu viŝi la tutan historion?",
+      "clearDialogDescription": "Tio por ĉiam forigos ĉiujn viajn ĉifritajn serĉpetojn kaj aktivecon de vizititaj retejoj. Tio ne estas malfarebla.",
+      "cancel": "Nuligi",
+      "clearEverything": "Viŝi ĉion",
+      "loadErrorToast": "Ne eblis ŝargi serĉhistorion",
+      "removedToast": "Historiero forigita",
+      "deleteErrorToast": "Malsukcesis forigi historieron",
+      "clearedToast": "La tuta historio estas viŝita",
+      "clearErrorToast": "Malsukcesis viŝi historion"
+    },
     "settings": {
-      "title": "Agordoj de Kiroshi",
-      "description": "Agordu preferojn por Kiroshi.",
-      "empty": "Neniuj specifaj agordoj por Kiroshi ankoraŭ estas agorditaj."
+      "searchHistory": "Serĉhistorio",
+      "recordHistory": "Registri historion de serĉoj kaj aktiveco (30 tagoj)",
+      "clearHistory": "Viŝi historion",
+      "cancel": "Nuligi",
+      "confirmClear": "Konfirmi viŝadon",
+      "clearAllHistory": "Viŝi la tutan historion",
+      "browserSearchEngine": "Retumila serĉilo",
+      "searchUrlTemplate": "Ŝablono de serĉ-URL",
+      "copied": "Kopiita",
+      "copy": "Kopii",
+      "authNoteLabel": "Aŭtentigo:",
+      "authNoteBefore": "Ĉiu peto devas esti aŭtentigita. En via retumilo, via ensaluta seanco de Eleuthia estas uzata aŭtomate. Por eksteraj skriptoj aŭ API-vokoj, transdonu la kaplinion ",
+      "authNoteOr": " aŭ ",
+      "authNoteAfter": ".",
+      "historyEnabledToast": "Serĉhistorio ebligita",
+      "historyPausedToast": "Serĉhistorio paŭzita",
+      "historyUpdateErrorToast": "Malsukcesis ĝisdatigi agordon de historio",
+      "historyClearedToast": "Serĉhistorio tute viŝita",
+      "historyClearErrorToast": "Malsukcesis viŝi serĉhistorion",
+      "copiedToast": "Kopiita al tondujo"
+    },
+    "defaults": {
+      "title": "Serĉaj defaŭltoj",
+      "defaultCategory": "Defaŭlta kategorio",
+      "defaultLanguage": "Defaŭlta lingvo",
+      "safeSearch": "Sekura serĉo",
+      "defaultTimeRange": "Defaŭlta tempintervalo",
+      "imageProxy": "Uzi bildoprokurilon de SearXNG",
+      "imageProxyDescription": "Direkti eksterajn bildojn kaj miniaturojn tra via aŭtentigita prokurilo de SearXNG.",
+      "engines": "Serĉiloj",
+      "plugins": "Kromaĵoj de SearXNG",
+      "reset": "Restarigi",
+      "loadErrorToast": "Malsukcesis ŝargi serĉajn defaŭltojn",
+      "savedToast": "Serĉaj defaŭltoj konservitaj",
+      "saveErrorToast": "Malsukcesis konservi serĉajn defaŭltojn"
+    },
+    "sidebar": {
+      "history": "Historio"
+    },
+    "search": {
+      "searchNotice": "Serĉa avizo",
+      "didYouMean": "Ĉu vi celis:",
+      "noResultsTitle": "Neniuj rezultoj trovitaj por \"{query}\"",
+      "noResultsHint": "Provu malsamajn ŝlosilvortojn, alĝustigu filtrilojn de Sekura serĉo, aŭ ŝanĝu kategorion.",
+      "loadingMore": "Ŝargante pli da rezultoj...",
+      "endOfResults": "Fino de serĉrezultoj",
+      "tryAgain": "Provi denove",
+      "loadMoreResults": "Ŝargi pli da rezultoj"
     }
   }
 }

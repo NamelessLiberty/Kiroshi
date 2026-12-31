@@ -2,6 +2,7 @@ import { Suspense } from "react"
 import type { Metadata } from "next"
 import { AppMenu, UserMenu } from "@NamelessLiberty/eleuthia-lib/react"
 import { AppSidebar, AppSidebarProvider, LanguageProvider, SidebarInset, ThemeProvider } from "@NamelessLiberty/hephaestus"
+import { KiroshiSidebarSync } from "@NamelessLiberty/kiroshi-lib"
 import { AppProviders } from "../components/app-providers"
 import { publicAppConfig } from "../config/app"
 import { sidebarConfig } from "../config/sidebar"
@@ -46,6 +47,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <LanguageProvider defaultLocale={publicAppConfig.ui.defaultLocale}>
             <AppProviders isDev={(process.env.BUN_ENV ?? process.env.NODE_ENV) === "development"}>
               <AppSidebarProvider initialConfig={sidebarConfig}>
+                <Suspense>
+                  <KiroshiSidebarSync />
+                </Suspense>
                 <Suspense>
                   <AppSidebar
                     header={<AppMenu currentAppId={publicAppConfig.id} />}

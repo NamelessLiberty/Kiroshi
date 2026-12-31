@@ -1,9 +1,179 @@
 {
   "kiroshi": {
+    "auth": {
+      "title": "Logg inn på Kiroshi",
+      "description": "Autentisering kreves for å søke på nettet og få tilgang til din krypterte logg.",
+      "signIn": "Logg inn med Eleuthia"
+    },
+    "home": {
+      "searchPlaceholder": "Søk på nettet, bilder, videoer, kode, nyheter..."
+    },
+    "searchInput": {
+      "placeholder": "Søk på nettet...",
+      "clearInput": "Tøm felt",
+      "search": "Søk"
+    },
+    "resultsHeader": {
+      "homeTitle": "Kiroshi-hjem",
+      "searchPlaceholder": "Søk på nettet..."
+    },
+    "categoryTabs": {
+      "ariaLabel": "Søkekategorier",
+      "general": "Generelt",
+      "images": "Bilder",
+      "videos": "Videoer",
+      "news": "Nyheter",
+      "map": "Kart",
+      "music": "Musikk",
+      "it": "IT",
+      "science": "Vitenskap",
+      "files": "Filer",
+      "social_media": "Sosialt"
+    },
+    "filterToolbar": {
+      "timeRanges": {
+        "anytime": "Når som helst",
+        "day": "Siste døgn",
+        "week": "Siste uke",
+        "month": "Siste måned",
+        "year": "Siste år"
+      },
+      "languages": {
+        "auto": "Gjenkjenn automatisk",
+        "enUS": "Engelsk (US)",
+        "jaJP": "Japansk (日本語)",
+        "deDE": "Tysk (Deutsch)",
+        "frFR": "Fransk (Français)",
+        "esES": "Spansk (Español)",
+        "zhCN": "Kinesisk (简体中文)",
+        "all": "Alle språk"
+      },
+      "safeSearch": {
+        "fallback": "SafeSearch",
+        "off": "SafeSearch: Av",
+        "moderate": "SafeSearch: Moderat",
+        "strict": "SafeSearch: Streng"
+      },
+      "resultsCount": "({count} treff)",
+      "customRange": "Egendefinert tidsrom...",
+      "dateFrom": "Fra dato",
+      "dateTo": "Til dato"
+    },
+    "advancedSearch": {
+      "button": "Avansert",
+      "title": "Avansert søk",
+      "apply": "Bruk",
+      "allWords": "Alle disse ordene",
+      "exactPhrase": "Nøyaktig frase",
+      "excludeWords": "Utelat ord",
+      "site": "Nettsted eller domene",
+      "filetype": "Filtype",
+      "intitle": "Ord i tittel",
+      "inurl": "Ord i URL"
+    },
+    "answersCard": {
+      "quickAnswer": "Raskt svar",
+      "copyAnswer": "Kopier svar",
+      "copiedToast": "Raskt svar kopiert til utklippstavlen"
+    },
+    "infobox": {
+      "knowledgePanel": "Kunnskapspanel",
+      "reference": "Referanse"
+    },
+    "webResults": {
+      "cached": "bufret"
+    },
+    "imageLightbox": {
+      "copiedToast": "Bilde-URL kopiert til utklippstavlen",
+      "imageUnavailable": "Bilde utilgjengelig",
+      "copyImageLink": "Kopier bildelenke",
+      "directImage": "Direkte bilde",
+      "visitWebsite": "Besøk nettsted"
+    },
+    "history": {
+      "title": "Søke- og aktivitetslogg",
+      "clearHistory": "Tøm logg",
+      "searchPlaceholder": "Søk i spørringer og besøkte nettsteder...",
+      "all": "Alle",
+      "searches": "Søk",
+      "visitedSites": "Besøkte nettsteder",
+      "allCategories": "Alle kategorier",
+      "web": "Nett",
+      "images": "Bilder",
+      "videos": "Videoer",
+      "news": "Nyheter",
+      "loading": "Laster logg...",
+      "emptyTitle": "Ingen søke- eller aktivitetslogg ennå",
+      "emptyDescription": "Søk og klikkede treff på tvers av nett, bilder og videoer blir trygt organisert her i 30 dager.",
+      "startSearching": "Start søk",
+      "noMatches": "Ingen loggoppføringer samsvarer med gjeldende filtre.",
+      "today": "I dag",
+      "yesterday": "I går",
+      "pastWeek": "Siste 7 dager",
+      "older": "Eldre",
+      "visitedSiteFallback": "Besøkt nettsted",
+      "fromSearch": "Fra søk:",
+      "deleteAria": "Slett {name}",
+      "siteFallback": "nettsted",
+      "clearDialogTitle": "Tømme hele loggen?",
+      "clearDialogDescription": "Dette vil permanent slette alle krypterte søkespørringer og besøkte nettsteder. Dette kan ikke angres.",
+      "cancel": "Avbryt",
+      "clearEverything": "Tøm alt",
+      "loadErrorToast": "Kunne ikke laste søkelogg",
+      "removedToast": "Loggoppføring fjernet",
+      "deleteErrorToast": "Kunne ikke slette loggoppføring",
+      "clearedToast": "Hele loggen er tømt",
+      "clearErrorToast": "Kunne ikke tømme logg"
+    },
     "settings": {
-      "title": "Kiroshi-innstillinger",
-      "description": "Konfigurer innstillinger for Kiroshi.",
-      "empty": "Ingen Kiroshi-spesifikke innstillinger konfigurert ennå."
+      "searchHistory": "Søkelogg",
+      "recordHistory": "Registrer søke- og aktivitetslogg (30 dager)",
+      "clearHistory": "Tøm logg",
+      "cancel": "Avbryt",
+      "confirmClear": "Bekreft tømming",
+      "clearAllHistory": "Tøm all logg",
+      "browserSearchEngine": "Nettlesersøkemotor",
+      "searchUrlTemplate": "Mal for søke-URL",
+      "copied": "Kopiert",
+      "copy": "Kopier",
+      "authNoteLabel": "Autentisering:",
+      "authNoteBefore": "Hver forespørsel må autentiseres. I nettleseren din brukes Eleuthia-innloggingsøkten automatisk. For eksterne skript eller API-kall sender du headeren ",
+      "authNoteOr": " eller ",
+      "authNoteAfter": ".",
+      "historyEnabledToast": "Søkelogg aktivert",
+      "historyPausedToast": "Søkelogg satt på pause",
+      "historyUpdateErrorToast": "Kunne ikke oppdatere logginnstilling",
+      "historyClearedToast": "Søkeloggen er fullstendig tømt",
+      "historyClearErrorToast": "Kunne ikke tømme søkeloggen",
+      "copiedToast": "Kopiert til utklippstavlen"
+    },
+    "defaults": {
+      "title": "Søkestandarder",
+      "defaultCategory": "Standardkategori",
+      "defaultLanguage": "Standardspråk",
+      "safeSearch": "SafeSearch",
+      "defaultTimeRange": "Standard tidsrom",
+      "imageProxy": "Bruk SearXNG-bildeproxy",
+      "imageProxyDescription": "Send eksterne bilder og miniatyrbilder gjennom din autentiserte SearXNG-proxy.",
+      "engines": "Søkemotorer",
+      "plugins": "SearXNG-tillegg",
+      "reset": "Tilbakestill",
+      "loadErrorToast": "Kunne ikke laste søkestandarder",
+      "savedToast": "Søkestandarder lagret",
+      "saveErrorToast": "Kunne ikke lagre søkestandarder"
+    },
+    "sidebar": {
+      "history": "Logg"
+    },
+    "search": {
+      "searchNotice": "Søkevarsel",
+      "didYouMean": "Mente du:",
+      "noResultsTitle": "Ingen treff funnet for \"{query}\"",
+      "noResultsHint": "Prøv andre nøkkelord, juster SafeSearch-filtre eller bytt kategori.",
+      "loadingMore": "Laster flere treff...",
+      "endOfResults": "Slutt på søkeresultater",
+      "tryAgain": "Prøv igjen",
+      "loadMoreResults": "Last flere treff"
     }
   }
 }

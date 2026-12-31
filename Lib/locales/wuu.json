@@ -1,9 +1,179 @@
 {
   "kiroshi": {
+    "auth": {
+      "title": "登录到 Kiroshi",
+      "description": "要搜寻网页搭查看加密个历史记录，需要先验证身份。",
+      "signIn": "用 Eleuthia 登录"
+    },
+    "home": {
+      "searchPlaceholder": "搜寻网页、图片、视频、代码、新闻..."
+    },
+    "searchInput": {
+      "placeholder": "搜寻网页...",
+      "clearInput": "清脱输入",
+      "search": "搜寻"
+    },
+    "resultsHeader": {
+      "homeTitle": "Kiroshi 首页",
+      "searchPlaceholder": "搜寻网页..."
+    },
+    "categoryTabs": {
+      "ariaLabel": "搜寻分类",
+      "general": "通用",
+      "images": "图片",
+      "videos": "视频",
+      "news": "新闻",
+      "map": "地图",
+      "music": "音乐",
+      "it": "IT",
+      "science": "科学",
+      "files": "文件",
+      "social_media": "社交"
+    },
+    "filterToolbar": {
+      "timeRanges": {
+        "anytime": "随便啥辰光",
+        "day": "过去一日",
+        "week": "过去一个礼拜",
+        "month": "过去一个月",
+        "year": "过去一年"
+      },
+      "languages": {
+        "auto": "自动检测",
+        "enUS": "英语 (US)",
+        "jaJP": "日语 (日本語)",
+        "deDE": "德语 (Deutsch)",
+        "frFR": "法语 (Français)",
+        "esES": "西班牙语 (Español)",
+        "zhCN": "中文 (简体中文)",
+        "all": "所有语言"
+      },
+      "safeSearch": {
+        "fallback": "安全搜寻",
+        "off": "安全搜寻：关脱",
+        "moderate": "安全搜寻：适中",
+        "strict": "安全搜寻：严格"
+      },
+      "resultsCount": "（共 {count} 条结果）",
+      "customRange": "自定义范围...",
+      "dateFrom": "开始日期",
+      "dateTo": "结束日期"
+    },
+    "advancedSearch": {
+      "button": "高级",
+      "title": "高级搜寻",
+      "apply": "应用",
+      "allWords": "所有搿些词",
+      "exactPhrase": "准确词组",
+      "excludeWords": "排除个词",
+      "site": "网站或者域名",
+      "filetype": "文件类型",
+      "intitle": "标题里向个词",
+      "inurl": "URL 里向个词"
+    },
+    "answersCard": {
+      "quickAnswer": "快速回答",
+      "copyAnswer": "复制回答",
+      "copiedToast": "快速回答已经复制到剪贴板"
+    },
+    "infobox": {
+      "knowledgePanel": "知识面板",
+      "reference": "参考"
+    },
+    "webResults": {
+      "cached": "缓存"
+    },
+    "imageLightbox": {
+      "copiedToast": "图片 URL 已经复制到剪贴板",
+      "imageUnavailable": "图片呒没办法显示",
+      "copyImageLink": "复制图片链接",
+      "directImage": "原图",
+      "visitWebsite": "访问网站"
+    },
+    "history": {
+      "title": "搜寻搭活动历史",
+      "clearHistory": "清脱历史",
+      "searchPlaceholder": "搜寻查询搭去过个网站...",
+      "all": "全部",
+      "searches": "搜寻",
+      "visitedSites": "去过个网站",
+      "allCategories": "所有分类",
+      "web": "网页",
+      "images": "图片",
+      "videos": "视频",
+      "news": "新闻",
+      "loading": "勒浪加载历史...",
+      "emptyTitle": "还呒没搜寻或者活动历史",
+      "emptyDescription": "网页、图片搭视频里个搜寻搭点开过个结果，会安全个勒搿搭保存 30 天。",
+      "startSearching": "开始搜寻",
+      "noMatches": "呒没符合当前筛选条件个历史记录。",
+      "today": "今朝",
+      "yesterday": "昨朝",
+      "pastWeek": "过去 7 天",
+      "older": "更早",
+      "visitedSiteFallback": "去过个网站",
+      "fromSearch": "来自搜寻：",
+      "deleteAria": "删脱 {name}",
+      "siteFallback": "网站",
+      "clearDialogTitle": "清脱全部历史？",
+      "clearDialogDescription": "搿个会永久删脱侬所有加密个搜寻查询搭去过个网站记录，没办法撤销。",
+      "cancel": "取消",
+      "clearEverything": "全部清脱",
+      "loadErrorToast": "加载勿出搜寻历史",
+      "removedToast": "历史记录删脱好了",
+      "deleteErrorToast": "删脱历史记录失败",
+      "clearedToast": "全部历史清脱好了",
+      "clearErrorToast": "清脱历史失败"
+    },
     "settings": {
-      "title": "Kiroshi 设置",
-      "description": "配置 Kiroshi 个偏好设置。",
-      "empty": "还呒没配置 Kiroshi 专属设置。"
+      "searchHistory": "搜寻历史",
+      "recordHistory": "记录搜寻搭活动历史（30 天）",
+      "clearHistory": "清脱历史",
+      "cancel": "取消",
+      "confirmClear": "确认清脱",
+      "clearAllHistory": "清脱全部历史",
+      "browserSearchEngine": "浏览器搜寻引擎",
+      "searchUrlTemplate": "搜寻 URL 模板",
+      "copied": "复制好了",
+      "copy": "复制",
+      "authNoteLabel": "身份验证：",
+      "authNoteBefore": "每一条请求都要验证身份。勒浏览器里向会自动用侬个 Eleuthia 登录会话。外部脚本或者 API 调用请带上 ",
+      "authNoteOr": " 或者 ",
+      "authNoteAfter": " 请求头。",
+      "historyEnabledToast": "搜寻历史打开好了",
+      "historyPausedToast": "搜寻历史暂停好了",
+      "historyUpdateErrorToast": "更新历史设置失败",
+      "historyClearedToast": "搜寻历史全部清脱好了",
+      "historyClearErrorToast": "清脱搜寻历史失败",
+      "copiedToast": "已经复制到剪贴板"
+    },
+    "defaults": {
+      "title": "搜寻默认设置",
+      "defaultCategory": "默认分类",
+      "defaultLanguage": "默认语言",
+      "safeSearch": "安全搜寻",
+      "defaultTimeRange": "默认时间范围",
+      "imageProxy": "用 SearXNG 图片代理",
+      "imageProxyDescription": "拿外部图片搭缩略图通过侬验证过个 SearXNG 代理转发。",
+      "engines": "搜寻引擎",
+      "plugins": "SearXNG 插件",
+      "reset": "重置",
+      "loadErrorToast": "加载搜寻默认设置失败",
+      "savedToast": "搜寻默认设置保存好了",
+      "saveErrorToast": "保存搜寻默认设置失败"
+    },
+    "sidebar": {
+      "history": "历史"
+    },
+    "search": {
+      "searchNotice": "搜寻提示",
+      "didYouMean": "侬是想寻：",
+      "noResultsTitle": "寻勿着“{query}”个结果",
+      "noResultsHint": "换点别个关键词试试，调一调安全搜寻筛选，或者换个分类。",
+      "loadingMore": "勒浪加载更多结果...",
+      "endOfResults": "搜寻结果到底哉",
+      "tryAgain": "再试一趟",
+      "loadMoreResults": "加载更多结果"
     }
   }
 }

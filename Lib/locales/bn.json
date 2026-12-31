@@ -1,9 +1,179 @@
 {
   "kiroshi": {
+    "auth": {
+      "title": "Kiroshi-তে সাইন ইন করুন",
+      "description": "ওয়েবে অনুসন্ধান করতে এবং আপনার এনক্রিপ্ট করা ইতিহাস দেখতে প্রমাণীকরণ প্রয়োজন।",
+      "signIn": "Eleuthia দিয়ে সাইন ইন করুন"
+    },
+    "home": {
+      "searchPlaceholder": "ওয়েব, ছবি, ভিডিও, কোড, খবর খুঁজুন..."
+    },
+    "searchInput": {
+      "placeholder": "ওয়েবে খুঁজুন...",
+      "clearInput": "লেখা মুছুন",
+      "search": "অনুসন্ধান"
+    },
+    "resultsHeader": {
+      "homeTitle": "Kiroshi হোম",
+      "searchPlaceholder": "ওয়েবে খুঁজুন..."
+    },
+    "categoryTabs": {
+      "ariaLabel": "অনুসন্ধানের বিভাগসমূহ",
+      "general": "সাধারণ",
+      "images": "ছবি",
+      "videos": "ভিডিও",
+      "news": "খবর",
+      "map": "মানচিত্র",
+      "music": "সঙ্গীত",
+      "it": "আইটি",
+      "science": "বিজ্ঞান",
+      "files": "ফাইল",
+      "social_media": "সোশ্যাল"
+    },
+    "filterToolbar": {
+      "timeRanges": {
+        "anytime": "যেকোনো সময়",
+        "day": "গত দিন",
+        "week": "গত সপ্তাহ",
+        "month": "গত মাস",
+        "year": "গত বছর"
+      },
+      "languages": {
+        "auto": "স্বয়ংক্রিয় শনাক্তকরণ",
+        "enUS": "ইংরেজি (যুক্তরাষ্ট্র)",
+        "jaJP": "জাপানি (日本語)",
+        "deDE": "জার্মান (Deutsch)",
+        "frFR": "ফরাসি (Français)",
+        "esES": "স্প্যানিশ (Español)",
+        "zhCN": "চীনা (简体中文)",
+        "all": "সব ভাষা"
+      },
+      "safeSearch": {
+        "fallback": "নিরাপদ অনুসন্ধান",
+        "off": "নিরাপদ অনুসন্ধান: বন্ধ",
+        "moderate": "নিরাপদ অনুসন্ধান: মাঝারি",
+        "strict": "নিরাপদ অনুসন্ধান: কঠোর"
+      },
+      "resultsCount": "({count}টি ফলাফল)",
+      "customRange": "কাস্টম পরিসর...",
+      "dateFrom": "শুরুর তারিখ",
+      "dateTo": "শেষের তারিখ"
+    },
+    "advancedSearch": {
+      "button": "উন্নত",
+      "title": "উন্নত অনুসন্ধান",
+      "apply": "প্রয়োগ করুন",
+      "allWords": "এই সবকটি শব্দ",
+      "exactPhrase": "হুবহু বাক্যাংশ",
+      "excludeWords": "বাদ দেওয়ার শব্দ",
+      "site": "সাইট বা ডোমেইন",
+      "filetype": "ফাইলের ধরন",
+      "intitle": "শিরোনামে থাকা শব্দ",
+      "inurl": "URL-এ থাকা শব্দ"
+    },
+    "answersCard": {
+      "quickAnswer": "দ্রুত উত্তর",
+      "copyAnswer": "উত্তর কপি করুন",
+      "copiedToast": "দ্রুত উত্তর ক্লিপবোর্ডে কপি করা হয়েছে"
+    },
+    "infobox": {
+      "knowledgePanel": "জ্ঞান প্যানেল",
+      "reference": "তথ্যসূত্র"
+    },
+    "webResults": {
+      "cached": "ক্যাশ করা"
+    },
+    "imageLightbox": {
+      "copiedToast": "ছবির লিঙ্ক ক্লিপবোর্ডে কপি করা হয়েছে",
+      "imageUnavailable": "ছবি পাওয়া যাচ্ছে না",
+      "copyImageLink": "ছবির লিঙ্ক কপি করুন",
+      "directImage": "সরাসরি ছবি",
+      "visitWebsite": "ওয়েবসাইটে যান"
+    },
+    "history": {
+      "title": "অনুসন্ধান ও কার্যকলাপের ইতিহাস",
+      "clearHistory": "ইতিহাস মুছুন",
+      "searchPlaceholder": "অনুসন্ধান ও ভিজিট করা সাইট খুঁজুন...",
+      "all": "সব",
+      "searches": "অনুসন্ধান",
+      "visitedSites": "ভিজিট করা সাইট",
+      "allCategories": "সব বিভাগ",
+      "web": "ওয়েব",
+      "images": "ছবি",
+      "videos": "ভিডিও",
+      "news": "খবর",
+      "loading": "ইতিহাস লোড হচ্ছে...",
+      "emptyTitle": "এখনও কোনো অনুসন্ধান বা কার্যকলাপের ইতিহাস নেই",
+      "emptyDescription": "ওয়েব, ছবি ও ভিডিও জুড়ে আপনার অনুসন্ধান এবং ক্লিক করা ফলাফল ৩০ দিনের জন্য এখানে নিরাপদে সাজানো থাকবে।",
+      "startSearching": "অনুসন্ধান শুরু করুন",
+      "noMatches": "বর্তমান ফিল্টারের সাথে কোনো ইতিহাস মেলেনি।",
+      "today": "আজ",
+      "yesterday": "গতকাল",
+      "pastWeek": "গত ৭ দিন",
+      "older": "পুরোনো",
+      "visitedSiteFallback": "ভিজিট করা সাইট",
+      "fromSearch": "অনুসন্ধান থেকে:",
+      "deleteAria": "{name} মুছুন",
+      "siteFallback": "সাইট",
+      "clearDialogTitle": "সম্পূর্ণ ইতিহাস মুছে ফেলবেন?",
+      "clearDialogDescription": "এতে আপনার সব এনক্রিপ্ট করা অনুসন্ধান এবং ভিজিট করা সাইটের কার্যকলাপ স্থায়ীভাবে মুছে যাবে। এটি আর ফিরিয়ে আনা যাবে না।",
+      "cancel": "বাতিল",
+      "clearEverything": "সবকিছু মুছুন",
+      "loadErrorToast": "অনুসন্ধানের ইতিহাস লোড করা যায়নি",
+      "removedToast": "ইতিহাসের এন্ট্রি মুছে ফেলা হয়েছে",
+      "deleteErrorToast": "ইতিহাসের আইটেম মুছতে ব্যর্থ হয়েছে",
+      "clearedToast": "সব ইতিহাস মুছে ফেলা হয়েছে",
+      "clearErrorToast": "ইতিহাস মুছতে ব্যর্থ হয়েছে"
+    },
     "settings": {
-      "title": "Kiroshi সেটিংস",
-      "description": "Kiroshi-এর পছন্দসমূহ কনফিগার করুন।",
-      "empty": "এখনও Kiroshi-নির্দিষ্ট কোনো সেটিংস কনফিগার করা হয়নি।"
+      "searchHistory": "অনুসন্ধানের ইতিহাস",
+      "recordHistory": "অনুসন্ধান ও কার্যকলাপের ইতিহাস সংরক্ষণ করুন (৩০ দিন)",
+      "clearHistory": "ইতিহাস মুছুন",
+      "cancel": "বাতিল",
+      "confirmClear": "মোছা নিশ্চিত করুন",
+      "clearAllHistory": "সব ইতিহাস মুছুন",
+      "browserSearchEngine": "ব্রাউজার সার্চ ইঞ্জিন",
+      "searchUrlTemplate": "অনুসন্ধান URL টেমপ্লেট",
+      "copied": "কপি হয়েছে",
+      "copy": "কপি করুন",
+      "authNoteLabel": "প্রমাণীকরণ:",
+      "authNoteBefore": "প্রতিটি অনুরোধ অবশ্যই প্রমাণীকৃত হতে হবে। আপনার ব্রাউজারে Eleuthia লগইন সেশন স্বয়ংক্রিয়ভাবে ব্যবহৃত হয়। বাহ্যিক স্ক্রিপ্ট বা API কলের জন্য ",
+      "authNoteOr": " অথবা ",
+      "authNoteAfter": " হেডার পাঠান।",
+      "historyEnabledToast": "অনুসন্ধানের ইতিহাস চালু করা হয়েছে",
+      "historyPausedToast": "অনুসন্ধানের ইতিহাস বিরতি দেওয়া হয়েছে",
+      "historyUpdateErrorToast": "ইতিহাসের সেটিং আপডেট করতে ব্যর্থ হয়েছে",
+      "historyClearedToast": "অনুসন্ধানের ইতিহাস সম্পূর্ণরূপে মুছে ফেলা হয়েছে",
+      "historyClearErrorToast": "অনুসন্ধানের ইতিহাস মুছতে ব্যর্থ হয়েছে",
+      "copiedToast": "ক্লিপবোর্ডে কপি করা হয়েছে"
+    },
+    "defaults": {
+      "title": "অনুসন্ধানের ডিফল্ট সেটিংস",
+      "defaultCategory": "ডিফল্ট বিভাগ",
+      "defaultLanguage": "ডিফল্ট ভাষা",
+      "safeSearch": "নিরাপদ অনুসন্ধান",
+      "defaultTimeRange": "ডিফল্ট সময়সীমা",
+      "imageProxy": "SearXNG ছবি প্রক্সি ব্যবহার করুন",
+      "imageProxyDescription": "বাহ্যিক ছবি ও থাম্বনেলগুলো আপনার প্রমাণীকৃত SearXNG প্রক্সির মাধ্যমে পাঠান।",
+      "engines": "সার্চ ইঞ্জিন",
+      "plugins": "SearXNG প্লাগইন",
+      "reset": "রিসেট",
+      "loadErrorToast": "অনুসন্ধানের ডিফল্ট সেটিংস লোড করতে ব্যর্থ হয়েছে",
+      "savedToast": "অনুসন্ধানের ডিফল্ট সেটিংস সংরক্ষিত হয়েছে",
+      "saveErrorToast": "অনুসন্ধানের ডিফল্ট সেটিংস সংরক্ষণ করতে ব্যর্থ হয়েছে"
+    },
+    "sidebar": {
+      "history": "ইতিহাস"
+    },
+    "search": {
+      "searchNotice": "অনুসন্ধান বিজ্ঞপ্তি",
+      "didYouMean": "আপনি কি এটি বোঝাতে চেয়েছেন:",
+      "noResultsTitle": "\"{query}\" এর জন্য কোনো ফলাফল পাওয়া যায়নি",
+      "noResultsHint": "ভিন্ন কীওয়ার্ড চেষ্টা করুন, নিরাপদ অনুসন্ধান ফিল্টার পরিবর্তন করুন, অথবা বিভাগ বদলান।",
+      "loadingMore": "আরও ফলাফল লোড হচ্ছে...",
+      "endOfResults": "অনুসন্ধানের ফলাফল শেষ",
+      "tryAgain": "আবার চেষ্টা করুন",
+      "loadMoreResults": "আরও ফলাফল লোড করুন"
     }
   }
 }

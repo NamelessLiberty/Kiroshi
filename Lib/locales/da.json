@@ -1,9 +1,179 @@
 {
   "kiroshi": {
+    "auth": {
+      "title": "Log ind på Kiroshi",
+      "description": "Godkendelse er påkrævet for at søge på nettet og få adgang til din krypterede historik.",
+      "signIn": "Log ind med Eleuthia"
+    },
+    "home": {
+      "searchPlaceholder": "Søg på nettet, billeder, videoer, kode, nyheder..."
+    },
+    "searchInput": {
+      "placeholder": "Søg på nettet...",
+      "clearInput": "Ryd felt",
+      "search": "Søg"
+    },
+    "resultsHeader": {
+      "homeTitle": "Kiroshi-startside",
+      "searchPlaceholder": "Søg på nettet..."
+    },
+    "categoryTabs": {
+      "ariaLabel": "Søgekategorier",
+      "general": "Generelt",
+      "images": "Billeder",
+      "videos": "Videoer",
+      "news": "Nyheder",
+      "map": "Kort",
+      "music": "Musik",
+      "it": "IT",
+      "science": "Videnskab",
+      "files": "Filer",
+      "social_media": "Sociale"
+    },
+    "filterToolbar": {
+      "timeRanges": {
+        "anytime": "Når som helst",
+        "day": "Seneste dag",
+        "week": "Seneste uge",
+        "month": "Seneste måned",
+        "year": "Seneste år"
+      },
+      "languages": {
+        "auto": "Registrer automatisk",
+        "enUS": "Engelsk (USA)",
+        "jaJP": "Japansk (日本語)",
+        "deDE": "Tysk (Deutsch)",
+        "frFR": "Fransk (Français)",
+        "esES": "Spansk (Español)",
+        "zhCN": "Kinesisk (简体中文)",
+        "all": "Alle sprog"
+      },
+      "safeSearch": {
+        "fallback": "Sikker søgning",
+        "off": "Sikker søgning: Fra",
+        "moderate": "Sikker søgning: Moderat",
+        "strict": "Sikker søgning: Streng"
+      },
+      "resultsCount": "({count} resultater)",
+      "customRange": "Brugerdefineret periode...",
+      "dateFrom": "Fra dato",
+      "dateTo": "Til dato"
+    },
+    "advancedSearch": {
+      "button": "Avanceret",
+      "title": "Avanceret søgning",
+      "apply": "Anvend",
+      "allWords": "Alle disse ord",
+      "exactPhrase": "Præcis sætning",
+      "excludeWords": "Udeluk ord",
+      "site": "Websted eller domæne",
+      "filetype": "Filtype",
+      "intitle": "Ord i titlen",
+      "inurl": "Ord i URL"
+    },
+    "answersCard": {
+      "quickAnswer": "Hurtigt svar",
+      "copyAnswer": "Kopiér svar",
+      "copiedToast": "Hurtigt svar kopieret til udklipsholder"
+    },
+    "infobox": {
+      "knowledgePanel": "Videnspanel",
+      "reference": "Reference"
+    },
+    "webResults": {
+      "cached": "cachelagret"
+    },
+    "imageLightbox": {
+      "copiedToast": "Billed-URL kopieret til udklipsholder",
+      "imageUnavailable": "Billede ikke tilgængeligt",
+      "copyImageLink": "Kopiér billedlink",
+      "directImage": "Direkte billede",
+      "visitWebsite": "Besøg websted"
+    },
+    "history": {
+      "title": "Søge- og aktivitetshistorik",
+      "clearHistory": "Ryd historik",
+      "searchPlaceholder": "Søg i forespørgsler og besøgte sider...",
+      "all": "Alle",
+      "searches": "Søgninger",
+      "visitedSites": "Besøgte sider",
+      "allCategories": "Alle kategorier",
+      "web": "Web",
+      "images": "Billeder",
+      "videos": "Videoer",
+      "news": "Nyheder",
+      "loading": "Indlæser historik...",
+      "emptyTitle": "Ingen søge- eller aktivitetshistorik endnu",
+      "emptyDescription": "Søgninger og klikkede resultater på tværs af web, billeder og videoer bliver sikkert organiseret her i 30 dage.",
+      "startSearching": "Start søgning",
+      "noMatches": "Ingen poster i historikken matcher de aktuelle filtre.",
+      "today": "I dag",
+      "yesterday": "I går",
+      "pastWeek": "Seneste 7 dage",
+      "older": "Ældre",
+      "visitedSiteFallback": "Besøgt side",
+      "fromSearch": "Fra søgning:",
+      "deleteAria": "Slet {name}",
+      "siteFallback": "side",
+      "clearDialogTitle": "Ryd hele historikken?",
+      "clearDialogDescription": "Dette sletter permanent alle dine krypterede søgeforespørgsler og besøgte sider. Det kan ikke fortrydes.",
+      "cancel": "Annuller",
+      "clearEverything": "Ryd alt",
+      "loadErrorToast": "Kunne ikke indlæse søgehistorik",
+      "removedToast": "Historikpost fjernet",
+      "deleteErrorToast": "Kunne ikke slette historikpost",
+      "clearedToast": "Al historik ryddet",
+      "clearErrorToast": "Kunne ikke rydde historik"
+    },
     "settings": {
-      "title": "Indstillinger for Kiroshi",
-      "description": "Konfigurer præferencer for Kiroshi.",
-      "empty": "Ingen Kiroshi-specifikke indstillinger konfigureret endnu."
+      "searchHistory": "Søgehistorik",
+      "recordHistory": "Registrér søge- og aktivitetshistorik (30 dage)",
+      "clearHistory": "Ryd historik",
+      "cancel": "Annuller",
+      "confirmClear": "Bekræft rydning",
+      "clearAllHistory": "Ryd al historik",
+      "browserSearchEngine": "Browsersøgemaskine",
+      "searchUrlTemplate": "Skabelon for søge-URL",
+      "copied": "Kopieret",
+      "copy": "Kopiér",
+      "authNoteLabel": "Godkendelse:",
+      "authNoteBefore": "Enhver anmodning skal godkendes. I din browser bruges din Eleuthia-loginsession automatisk. Til eksterne scripts eller API-kald skal du sende headeren ",
+      "authNoteOr": " eller ",
+      "authNoteAfter": ".",
+      "historyEnabledToast": "Søgehistorik aktiveret",
+      "historyPausedToast": "Søgehistorik sat på pause",
+      "historyUpdateErrorToast": "Kunne ikke opdatere historikindstilling",
+      "historyClearedToast": "Søgehistorik fuldstændig ryddet",
+      "historyClearErrorToast": "Kunne ikke rydde søgehistorik",
+      "copiedToast": "Kopieret til udklipsholder"
+    },
+    "defaults": {
+      "title": "Standardindstillinger for søgning",
+      "defaultCategory": "Standardkategori",
+      "defaultLanguage": "Standardsprog",
+      "safeSearch": "Sikker søgning",
+      "defaultTimeRange": "Standardtidsperiode",
+      "imageProxy": "Brug SearXNG billedproxy",
+      "imageProxyDescription": "Send eksterne billeder og miniaturer gennem din godkendte SearXNG-proxy.",
+      "engines": "Søgemaskiner",
+      "plugins": "SearXNG-plugins",
+      "reset": "Nulstil",
+      "loadErrorToast": "Kunne ikke indlæse standardindstillinger for søgning",
+      "savedToast": "Standardindstillinger for søgning gemt",
+      "saveErrorToast": "Kunne ikke gemme standardindstillinger for søgning"
+    },
+    "sidebar": {
+      "history": "Historik"
+    },
+    "search": {
+      "searchNotice": "Søgebesked",
+      "didYouMean": "Mente du:",
+      "noResultsTitle": "Ingen resultater fundet for \"{query}\"",
+      "noResultsHint": "Prøv andre søgeord, justér filtre for sikker søgning, eller skift kategori.",
+      "loadingMore": "Indlæser flere resultater...",
+      "endOfResults": "Slut på søgeresultater",
+      "tryAgain": "Prøv igen",
+      "loadMoreResults": "Indlæs flere resultater"
     }
   }
 }

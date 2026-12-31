@@ -1,9 +1,179 @@
 {
   "kiroshi": {
+    "auth": {
+      "title": "Inicia la sessió a Kiroshi",
+      "description": "Cal autenticació per cercar al web i accedir al teu historial xifrat.",
+      "signIn": "Inicia la sessió amb Eleuthia"
+    },
+    "home": {
+      "searchPlaceholder": "Cerca al web, imatges, vídeos, codi, notícies..."
+    },
+    "searchInput": {
+      "placeholder": "Cerca al web...",
+      "clearInput": "Esborra el text",
+      "search": "Cerca"
+    },
+    "resultsHeader": {
+      "homeTitle": "Inici de Kiroshi",
+      "searchPlaceholder": "Cerca al web..."
+    },
+    "categoryTabs": {
+      "ariaLabel": "Categories de cerca",
+      "general": "General",
+      "images": "Imatges",
+      "videos": "Vídeos",
+      "news": "Notícies",
+      "map": "Mapa",
+      "music": "Música",
+      "it": "TI",
+      "science": "Ciència",
+      "files": "Fitxers",
+      "social_media": "Social"
+    },
+    "filterToolbar": {
+      "timeRanges": {
+        "anytime": "En qualsevol moment",
+        "day": "Últim dia",
+        "week": "Última setmana",
+        "month": "Últim mes",
+        "year": "Últim any"
+      },
+      "languages": {
+        "auto": "Detecció automàtica",
+        "enUS": "Anglès (EUA)",
+        "jaJP": "Japonès (日本語)",
+        "deDE": "Alemany (Deutsch)",
+        "frFR": "Francès (Français)",
+        "esES": "Espanyol (Español)",
+        "zhCN": "Xinès (简体中文)",
+        "all": "Tots els idiomes"
+      },
+      "safeSearch": {
+        "fallback": "Cerca segura",
+        "off": "Cerca segura: Desactivada",
+        "moderate": "Cerca segura: Moderada",
+        "strict": "Cerca segura: Estricta"
+      },
+      "resultsCount": "({count} resultats)",
+      "customRange": "Interval personalitzat...",
+      "dateFrom": "Des de la data",
+      "dateTo": "Fins a la data"
+    },
+    "advancedSearch": {
+      "button": "Avançada",
+      "title": "Cerca avançada",
+      "apply": "Aplica",
+      "allWords": "Totes aquestes paraules",
+      "exactPhrase": "Frase exacta",
+      "excludeWords": "Exclou paraules",
+      "site": "Lloc web o domini",
+      "filetype": "Tipus de fitxer",
+      "intitle": "Paraules al títol",
+      "inurl": "Paraules a l'URL"
+    },
+    "answersCard": {
+      "quickAnswer": "Resposta ràpida",
+      "copyAnswer": "Copia la resposta",
+      "copiedToast": "Resposta ràpida copiada al porta-retalls"
+    },
+    "infobox": {
+      "knowledgePanel": "Panell de coneixement",
+      "reference": "Referència"
+    },
+    "webResults": {
+      "cached": "en memòria cau"
+    },
+    "imageLightbox": {
+      "copiedToast": "URL de la imatge copiat al porta-retalls",
+      "imageUnavailable": "Imatge no disponible",
+      "copyImageLink": "Copia l'enllaç de la imatge",
+      "directImage": "Imatge directa",
+      "visitWebsite": "Visita el lloc web"
+    },
+    "history": {
+      "title": "Historial de cerca i activitat",
+      "clearHistory": "Esborra l'historial",
+      "searchPlaceholder": "Cerca consultes i llocs visitats...",
+      "all": "Tot",
+      "searches": "Cerques",
+      "visitedSites": "Llocs visitats",
+      "allCategories": "Totes les categories",
+      "web": "Web",
+      "images": "Imatges",
+      "videos": "Vídeos",
+      "news": "Notícies",
+      "loading": "S'està carregant l'historial...",
+      "emptyTitle": "Encara no hi ha historial de cerca ni activitat",
+      "emptyDescription": "Les cerques i els resultats clicats al web, imatges i vídeos s'organitzaran aquí de manera segura durant 30 dies.",
+      "startSearching": "Comença a cercar",
+      "noMatches": "Cap registre de l'historial coincideix amb els filtres actuals.",
+      "today": "Avui",
+      "yesterday": "Ahir",
+      "pastWeek": "Últims 7 dies",
+      "older": "Anteriors",
+      "visitedSiteFallback": "Lloc visitat",
+      "fromSearch": "Des de la cerca:",
+      "deleteAria": "Suprimeix {name}",
+      "siteFallback": "lloc",
+      "clearDialogTitle": "Vols esborrar tot l'historial?",
+      "clearDialogDescription": "Això suprimirà permanentment totes les teves consultes de cerca xifrades i l'activitat dels llocs visitats. Aquesta acció no es pot desfer.",
+      "cancel": "Cancel·la",
+      "clearEverything": "Esborra-ho tot",
+      "loadErrorToast": "No s'ha pogut carregar l'historial de cerca",
+      "removedToast": "Entrada de l'historial eliminada",
+      "deleteErrorToast": "No s'ha pogut suprimir l'element de l'historial",
+      "clearedToast": "S'ha esborrat tot l'historial",
+      "clearErrorToast": "No s'ha pogut esborrar l'historial"
+    },
     "settings": {
-      "title": "Configuració de Kiroshi",
-      "description": "Configureu les preferències per a Kiroshi.",
-      "empty": "Encara no s'ha configurat cap paràmetre específic de Kiroshi."
+      "searchHistory": "Historial de cerca",
+      "recordHistory": "Registra l'historial de cerca i activitat (30 dies)",
+      "clearHistory": "Esborra l'historial",
+      "cancel": "Cancel·la",
+      "confirmClear": "Confirma l'esborrat",
+      "clearAllHistory": "Esborra tot l'historial",
+      "browserSearchEngine": "Motor de cerca del navegador",
+      "searchUrlTemplate": "Plantilla d'URL de cerca",
+      "copied": "Copiat",
+      "copy": "Copia",
+      "authNoteLabel": "Autenticació:",
+      "authNoteBefore": "Cada sol·licitud ha d'estar autenticada. Al navegador s'utilitza automàticament la teva sessió d'Eleuthia. Per a scripts externs o crides d'API, passa la capçalera ",
+      "authNoteOr": " o ",
+      "authNoteAfter": ".",
+      "historyEnabledToast": "Historial de cerca activat",
+      "historyPausedToast": "Historial de cerca pausat",
+      "historyUpdateErrorToast": "No s'ha pogut actualitzar la configuració de l'historial",
+      "historyClearedToast": "S'ha esborrat completament l'historial de cerca",
+      "historyClearErrorToast": "No s'ha pogut esborrar l'historial de cerca",
+      "copiedToast": "Copiat al porta-retalls"
+    },
+    "defaults": {
+      "title": "Valors predeterminats de cerca",
+      "defaultCategory": "Categoria predeterminada",
+      "defaultLanguage": "Idioma predeterminat",
+      "safeSearch": "Cerca segura",
+      "defaultTimeRange": "Interval de temps predeterminat",
+      "imageProxy": "Utilitza el servidor intermediari d'imatges de SearXNG",
+      "imageProxyDescription": "Encamina les imatges externes i les miniatures a través del teu servidor intermediari autenticat de SearXNG.",
+      "engines": "Motors de cerca",
+      "plugins": "Complements de SearXNG",
+      "reset": "Restableix",
+      "loadErrorToast": "No s'han pogut carregar els valors predeterminats de cerca",
+      "savedToast": "Valors predeterminats de cerca desats",
+      "saveErrorToast": "No s'han pogut desar els valors predeterminats de cerca"
+    },
+    "sidebar": {
+      "history": "Historial"
+    },
+    "search": {
+      "searchNotice": "Avís de cerca",
+      "didYouMean": "Volies dir:",
+      "noResultsTitle": "No s'han trobat resultats per a \"{query}\"",
+      "noResultsHint": "Prova altres paraules clau, ajusta els filtres de cerca segura o canvia de categoria.",
+      "loadingMore": "S'estan carregant més resultats...",
+      "endOfResults": "Final dels resultats de cerca",
+      "tryAgain": "Torna-ho a provar",
+      "loadMoreResults": "Carrega més resultats"
     }
   }
 }

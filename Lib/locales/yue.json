@@ -1,9 +1,179 @@
 {
   "kiroshi": {
+    "auth": {
+      "title": "登入 Kiroshi",
+      "description": "需要驗證身份先可以搜尋網頁同存取你嘅加密記錄。",
+      "signIn": "用 Eleuthia 登入"
+    },
+    "home": {
+      "searchPlaceholder": "搜尋網頁、圖片、影片、程式碼、新聞..."
+    },
+    "searchInput": {
+      "placeholder": "搜尋網頁...",
+      "clearInput": "清除輸入",
+      "search": "搜尋"
+    },
+    "resultsHeader": {
+      "homeTitle": "Kiroshi 主頁",
+      "searchPlaceholder": "搜尋網頁..."
+    },
+    "categoryTabs": {
+      "ariaLabel": "搜尋分類",
+      "general": "一般",
+      "images": "圖片",
+      "videos": "影片",
+      "news": "新聞",
+      "map": "地圖",
+      "music": "音樂",
+      "it": "IT",
+      "science": "科學",
+      "files": "檔案",
+      "social_media": "社交"
+    },
+    "filterToolbar": {
+      "timeRanges": {
+        "anytime": "任何時間",
+        "day": "過去一日",
+        "week": "過去一星期",
+        "month": "過去一個月",
+        "year": "過去一年"
+      },
+      "languages": {
+        "auto": "自動偵測",
+        "enUS": "英文 (US)",
+        "jaJP": "日文 (日本語)",
+        "deDE": "德文 (Deutsch)",
+        "frFR": "法文 (Français)",
+        "esES": "西班牙文 (Español)",
+        "zhCN": "中文 (简体中文)",
+        "all": "所有語言"
+      },
+      "safeSearch": {
+        "fallback": "安全搜尋",
+        "off": "安全搜尋：關閉",
+        "moderate": "安全搜尋：適中",
+        "strict": "安全搜尋：嚴格"
+      },
+      "resultsCount": "（共 {count} 項結果）",
+      "customRange": "自訂範圍...",
+      "dateFrom": "開始日期",
+      "dateTo": "結束日期"
+    },
+    "advancedSearch": {
+      "button": "進階",
+      "title": "進階搜尋",
+      "apply": "套用",
+      "allWords": "所有呢啲字詞",
+      "exactPhrase": "完全符合嘅字句",
+      "excludeWords": "排除字詞",
+      "site": "網站或網域",
+      "filetype": "檔案類型",
+      "intitle": "標題入面嘅字詞",
+      "inurl": "URL 入面嘅字詞"
+    },
+    "answersCard": {
+      "quickAnswer": "快速解答",
+      "copyAnswer": "複製解答",
+      "copiedToast": "已將快速解答複製到剪貼簿"
+    },
+    "infobox": {
+      "knowledgePanel": "知識面板",
+      "reference": "參考資料"
+    },
+    "webResults": {
+      "cached": "快取"
+    },
+    "imageLightbox": {
+      "copiedToast": "已將圖片網址複製到剪貼簿",
+      "imageUnavailable": "圖片無法顯示",
+      "copyImageLink": "複製圖片連結",
+      "directImage": "直接檢視圖片",
+      "visitWebsite": "前往網站"
+    },
+    "history": {
+      "title": "搜尋同埋活動記錄",
+      "clearHistory": "清除記錄",
+      "searchPlaceholder": "搜尋查詢同埋去過嘅網站...",
+      "all": "全部",
+      "searches": "搜尋",
+      "visitedSites": "去過嘅網站",
+      "allCategories": "所有分類",
+      "web": "網頁",
+      "images": "圖片",
+      "videos": "影片",
+      "news": "新聞",
+      "loading": "載入記錄緊...",
+      "emptyTitle": "暫時冇搜尋或者活動記錄",
+      "emptyDescription": "網頁、圖片同埋影片入面嘅搜尋同撳過嘅結果會喺度安全保存 30 日。",
+      "startSearching": "開始搜尋",
+      "noMatches": "冇符合目前篩選條件嘅記錄。",
+      "today": "今日",
+      "yesterday": "尋日",
+      "pastWeek": "過去 7 日",
+      "older": "較早",
+      "visitedSiteFallback": "去過嘅網站",
+      "fromSearch": "來自搜尋：",
+      "deleteAria": "刪除 {name}",
+      "siteFallback": "網站",
+      "clearDialogTitle": "清除全部記錄？",
+      "clearDialogDescription": "咁樣會永久刪除你所有加密嘅搜尋查詢同去過嘅網站活動，無法復原。",
+      "cancel": "取消",
+      "clearEverything": "全部清除",
+      "loadErrorToast": "無法載入搜尋記錄",
+      "removedToast": "已移除記錄項目",
+      "deleteErrorToast": "刪除記錄項目失敗",
+      "clearedToast": "已清除全部記錄",
+      "clearErrorToast": "清除記錄失敗"
+    },
     "settings": {
-      "title": "Kiroshi 設定",
-      "description": "設定 Kiroshi 嘅偏好選項。",
-      "empty": "仲未設定 Kiroshi 專用嘅設定。"
+      "searchHistory": "搜尋記錄",
+      "recordHistory": "記錄搜尋同埋活動記錄（30 日）",
+      "clearHistory": "清除記錄",
+      "cancel": "取消",
+      "confirmClear": "確認清除",
+      "clearAllHistory": "清除全部記錄",
+      "browserSearchEngine": "瀏覽器搜尋引擎",
+      "searchUrlTemplate": "搜尋網址範本",
+      "copied": "已複製",
+      "copy": "複製",
+      "authNoteLabel": "身份驗證：",
+      "authNoteBefore": "每個請求都必須經過驗證。喺瀏覽器入面會自動使用你嘅 Eleuthia 登入工作階段。對於外部指令碼或者 API 呼叫，請傳入 ",
+      "authNoteOr": " 或者 ",
+      "authNoteAfter": " 標頭。",
+      "historyEnabledToast": "已啟用搜尋記錄",
+      "historyPausedToast": "已暫停搜尋記錄",
+      "historyUpdateErrorToast": "更新記錄設定失敗",
+      "historyClearedToast": "已完全清除搜尋記錄",
+      "historyClearErrorToast": "清除搜尋記錄失敗",
+      "copiedToast": "已複製到剪貼簿"
+    },
+    "defaults": {
+      "title": "預設搜尋設定",
+      "defaultCategory": "預設分類",
+      "defaultLanguage": "預設語言",
+      "safeSearch": "安全搜尋",
+      "defaultTimeRange": "預設時間範圍",
+      "imageProxy": "使用 SearXNG 圖片代理",
+      "imageProxyDescription": "將外部圖片同縮圖經由你已驗證嘅 SearXNG 代理轉發。",
+      "engines": "搜尋引擎",
+      "plugins": "SearXNG 外掛",
+      "reset": "重設",
+      "loadErrorToast": "載入預設搜尋設定失敗",
+      "savedToast": "已儲存預設搜尋設定",
+      "saveErrorToast": "儲存預設搜尋設定失敗"
+    },
+    "sidebar": {
+      "history": "記錄"
+    },
+    "search": {
+      "searchNotice": "搜尋提示",
+      "didYouMean": "你係咪想搵：",
+      "noResultsTitle": "搵唔到「{query}」嘅結果",
+      "noResultsHint": "試下其他關鍵字、調整安全搜尋篩選，或者轉下分類。",
+      "loadingMore": "載入更多結果緊...",
+      "endOfResults": "已經去到搜尋結果底部",
+      "tryAgain": "再試一次",
+      "loadMoreResults": "載入更多結果"
     }
   }
 }

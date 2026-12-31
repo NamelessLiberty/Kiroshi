@@ -1,9 +1,179 @@
 {
   "kiroshi": {
+    "auth": {
+      "title": "התחברות אל Kiroshi",
+      "description": "נדרש אימות כדי לחפש באינטרנט ולגשת להיסטוריה המוצפנת שלך.",
+      "signIn": "התחבר באמצעות Eleuthia"
+    },
+    "home": {
+      "searchPlaceholder": "חפש באינטרנט, תמונות, סרטונים, קוד, חדשות..."
+    },
+    "searchInput": {
+      "placeholder": "חיפוש באינטרנט...",
+      "clearInput": "נקה קלט",
+      "search": "חיפוש"
+    },
+    "resultsHeader": {
+      "homeTitle": "דף הבית של Kiroshi",
+      "searchPlaceholder": "חיפוש באינטרנט..."
+    },
+    "categoryTabs": {
+      "ariaLabel": "קטגוריות חיפוש",
+      "general": "כללי",
+      "images": "תמונות",
+      "videos": "סרטונים",
+      "news": "חדשות",
+      "map": "מפה",
+      "music": "מוזיקה",
+      "it": "IT",
+      "science": "מדע",
+      "files": "קבצים",
+      "social_media": "חברתי"
+    },
+    "filterToolbar": {
+      "timeRanges": {
+        "anytime": "בכל זמן",
+        "day": "ביום האחרון",
+        "week": "בשבוע האחרון",
+        "month": "בחודש האחרון",
+        "year": "בשנה האחרונה"
+      },
+      "languages": {
+        "auto": "זיהוי אוטומטי",
+        "enUS": "אנגלית (US)",
+        "jaJP": "יפנית (日本語)",
+        "deDE": "גרמנית (Deutsch)",
+        "frFR": "צרפתית (Français)",
+        "esES": "ספרדית (Español)",
+        "zhCN": "סינית (简体中文)",
+        "all": "כל השפות"
+      },
+      "safeSearch": {
+        "fallback": "חיפוש בטוח",
+        "off": "חיפוש בטוח: כבוי",
+        "moderate": "חיפוש בטוח: מתון",
+        "strict": "חיפוש בטוח: קפדני"
+      },
+      "resultsCount": "({count} תוצאות)",
+      "customRange": "טווח מותאם אישית...",
+      "dateFrom": "מתאריך",
+      "dateTo": "עד תאריך"
+    },
+    "advancedSearch": {
+      "button": "מתקדם",
+      "title": "חיפוש מתקדם",
+      "apply": "החלה",
+      "allWords": "כל המילים האלה",
+      "exactPhrase": "ביטוי מדויק",
+      "excludeWords": "מילים להחרגה",
+      "site": "אתר או דומיין",
+      "filetype": "סוג קובץ",
+      "intitle": "מילים בכותרת",
+      "inurl": "מילים ב-URL"
+    },
+    "answersCard": {
+      "quickAnswer": "תשובה מהירה",
+      "copyAnswer": "העתק תשובה",
+      "copiedToast": "התשובה המהירה הועתקה ללוח"
+    },
+    "infobox": {
+      "knowledgePanel": "לוח ידע",
+      "reference": "מקור"
+    },
+    "webResults": {
+      "cached": "מטמון"
+    },
+    "imageLightbox": {
+      "copiedToast": "כתובת התמונה הועתקה ללוח",
+      "imageUnavailable": "התמונה אינה זמינה",
+      "copyImageLink": "העתק קישור לתמונה",
+      "directImage": "תמונה ישירה",
+      "visitWebsite": "בקר באתר"
+    },
+    "history": {
+      "title": "היסטוריית חיפושים ופעילות",
+      "clearHistory": "נקה היסטוריה",
+      "searchPlaceholder": "חפש שאילתות ואתרים שביקרת בהם...",
+      "all": "הכל",
+      "searches": "חיפושים",
+      "visitedSites": "אתרים שביקרת בהם",
+      "allCategories": "כל הקטגוריות",
+      "web": "רשת",
+      "images": "תמונות",
+      "videos": "סרטונים",
+      "news": "חדשות",
+      "loading": "טוען היסטוריה...",
+      "emptyTitle": "אין עדיין היסטוריית חיפושים או פעילות",
+      "emptyDescription": "חיפושים ותוצאות שלחצת עליהן ברשת, בתמונות ובסרטונים יאורגנו כאן באופן מאובטח למשך 30 ימים.",
+      "startSearching": "התחל לחפש",
+      "noMatches": "אין רשומות היסטוריה התואמות למסננים הנוכחיים.",
+      "today": "היום",
+      "yesterday": "אתמול",
+      "pastWeek": "7 הימים האחרונים",
+      "older": "ישן יותר",
+      "visitedSiteFallback": "אתר שביקרת בו",
+      "fromSearch": "מתוך החיפוש:",
+      "deleteAria": "מחק את {name}",
+      "siteFallback": "אתר",
+      "clearDialogTitle": "לנקות את כל ההיסטוריה?",
+      "clearDialogDescription": "פעולה זו תמחק לצמיתות את כל שאילתות החיפוש המוצפנות שלך ואת פעילות האתרים שביקרת בהם. לא ניתן לבטל פעולה זו.",
+      "cancel": "ביטול",
+      "clearEverything": "נקה הכל",
+      "loadErrorToast": "לא ניתן היה לטעון את היסטוריית החיפושים",
+      "removedToast": "רשומת ההיסטוריה הוסרה",
+      "deleteErrorToast": "מחיקת פריט ההיסטוריה נכשלה",
+      "clearedToast": "כל ההיסטוריה נוקתה",
+      "clearErrorToast": "ניקוי ההיסטוריה נכשל"
+    },
     "settings": {
-      "title": "הגדרות Kiroshi",
-      "description": "הגדר העדפות עבור Kiroshi.",
-      "empty": "עדיין לא הוגדרו הגדרות ייעודיות עבור Kiroshi."
+      "searchHistory": "היסטוריית חיפושים",
+      "recordHistory": "שמור היסטוריית חיפושים ופעילות (30 ימים)",
+      "clearHistory": "נקה היסטוריה",
+      "cancel": "ביטול",
+      "confirmClear": "אשר ניקוי",
+      "clearAllHistory": "נקה את כל ההיסטוריה",
+      "browserSearchEngine": "מנוע חיפוש בדפדפן",
+      "searchUrlTemplate": "תבנית כתובת חיפוש",
+      "copied": "הועתק",
+      "copy": "העתק",
+      "authNoteLabel": "אימות:",
+      "authNoteBefore": "כל בקשה חייבת להיות מאומתת. בדפדפן שלך, הפעלת ההתחברות של Eleuthia משמשת אוטומטית. עבור סקריפטים חיצוניים או קריאות API, העבר את הכותרת ",
+      "authNoteOr": " או ",
+      "authNoteAfter": ".",
+      "historyEnabledToast": "היסטוריית החיפושים הופעלה",
+      "historyPausedToast": "היסטוריית החיפושים הושהתה",
+      "historyUpdateErrorToast": "עדכון הגדרת ההיסטוריה נכשל",
+      "historyClearedToast": "היסטוריית החיפושים נוקתה לחלוטין",
+      "historyClearErrorToast": "ניקוי היסטוריית החיפושים נכשל",
+      "copiedToast": "הועתק ללוח"
+    },
+    "defaults": {
+      "title": "ברירות מחדל לחיפוש",
+      "defaultCategory": "קטגוריית ברירת מחדל",
+      "defaultLanguage": "שפת ברירת מחדל",
+      "safeSearch": "חיפוש בטוח",
+      "defaultTimeRange": "טווח זמן כברירת מחדל",
+      "imageProxy": "השתמש בפרוקסי התמונות של SearXNG",
+      "imageProxyDescription": "נתב תמונות חיצוניות ותמונות ממוזערות דרך הפרוקסי המאומת שלך של SearXNG.",
+      "engines": "מנועי חיפוש",
+      "plugins": "תוספי SearXNG",
+      "reset": "איפוס",
+      "loadErrorToast": "טעינת ברירות המחדל לחיפוש נכשלה",
+      "savedToast": "ברירות המחדל לחיפוש נשמרו",
+      "saveErrorToast": "שמירת ברירות המחדל לחיפוש נכשלה"
+    },
+    "sidebar": {
+      "history": "היסטוריה"
+    },
+    "search": {
+      "searchNotice": "הודעת חיפוש",
+      "didYouMean": "האם התכוונת ל:",
+      "noResultsTitle": "לא נמצאו תוצאות עבור \"{query}\"",
+      "noResultsHint": "נסה מילות מפתח שונות, התאם את מסנני החיפוש הבטוח או החלף קטגוריה.",
+      "loadingMore": "טוען תוצאות נוספות...",
+      "endOfResults": "סוף תוצאות החיפוש",
+      "tryAgain": "נסה שוב",
+      "loadMoreResults": "טען תוצאות נוספות"
     }
   }
 }

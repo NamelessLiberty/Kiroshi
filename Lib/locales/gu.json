@@ -1,9 +1,179 @@
 {
   "kiroshi": {
+    "auth": {
+      "title": "Kiroshi માં સાઇન ઇન કરો",
+      "description": "વેબ શોધવા અને તમારા એન્ક્રિપ્ટેડ ઇતિહાસને ઍક્સેસ કરવા માટે પ્રમાણીકરણ આવશ્યક છે.",
+      "signIn": "Eleuthia સાથે સાઇન ઇન કરો"
+    },
+    "home": {
+      "searchPlaceholder": "વેબ, છબીઓ, વીડિયો, કોડ, સમાચાર શોધો..."
+    },
+    "searchInput": {
+      "placeholder": "વેબ શોધો...",
+      "clearInput": "ઇનપુટ સાફ કરો",
+      "search": "શોધો"
+    },
+    "resultsHeader": {
+      "homeTitle": "Kiroshi હોમ",
+      "searchPlaceholder": "વેબ શોધો..."
+    },
+    "categoryTabs": {
+      "ariaLabel": "શોધ શ્રેણીઓ",
+      "general": "સામાન્ય",
+      "images": "છબીઓ",
+      "videos": "વીડિયો",
+      "news": "સમાચાર",
+      "map": "નકશો",
+      "music": "સંગીત",
+      "it": "IT",
+      "science": "વિજ્ઞાન",
+      "files": "ફાઇલો",
+      "social_media": "સોશિયલ"
+    },
+    "filterToolbar": {
+      "timeRanges": {
+        "anytime": "કોઈપણ સમયે",
+        "day": "છેલ્લો દિવસ",
+        "week": "છેલ્લું અઠવાડિયું",
+        "month": "છેલ્લો મહિનો",
+        "year": "છેલ્લું વર્ષ"
+      },
+      "languages": {
+        "auto": "સ્વતઃ શોધો",
+        "enUS": "અંગ્રેજી (US)",
+        "jaJP": "જાપાનીઝ (日本語)",
+        "deDE": "જર્મન (Deutsch)",
+        "frFR": "ફ્રેન્ચ (Français)",
+        "esES": "સ્પેનિશ (Español)",
+        "zhCN": "ચાઇનીઝ (简体中文)",
+        "all": "બધી ભાષાઓ"
+      },
+      "safeSearch": {
+        "fallback": "SafeSearch",
+        "off": "SafeSearch: બંધ",
+        "moderate": "SafeSearch: મધ્યમ",
+        "strict": "SafeSearch: કડક"
+      },
+      "resultsCount": "({count} પરિણામો)",
+      "customRange": "કસ્ટમ શ્રેણી...",
+      "dateFrom": "શરૂઆતની તારીખ",
+      "dateTo": "અંતિમ તારીખ"
+    },
+    "advancedSearch": {
+      "button": "અદ્યતન",
+      "title": "અદ્યતન શોધ",
+      "apply": "લાગુ કરો",
+      "allWords": "આ બધા શબ્દો",
+      "exactPhrase": "ચોક્કસ વાક્યાંશ",
+      "excludeWords": "શબ્દો બાકાત રાખો",
+      "site": "સાઇટ અથવા ડોમેન",
+      "filetype": "ફાઇલનો પ્રકાર",
+      "intitle": "શીર્ષકમાંના શબ્દો",
+      "inurl": "URL માંના શબ્દો"
+    },
+    "answersCard": {
+      "quickAnswer": "ઝડપી જવાબ",
+      "copyAnswer": "જવાબ કૉપિ કરો",
+      "copiedToast": "ઝડપી જવાબ ક્લિપબોર્ડ પર કૉપિ થયો"
+    },
+    "infobox": {
+      "knowledgePanel": "જ્ઞાન પેનલ",
+      "reference": "સંદર્ભ"
+    },
+    "webResults": {
+      "cached": "કેશ કરેલ"
+    },
+    "imageLightbox": {
+      "copiedToast": "છબીનું URL ક્લિપબોર્ડ પર કૉપિ થયું",
+      "imageUnavailable": "છબી ઉપલબ્ધ નથી",
+      "copyImageLink": "છબી લિંક કૉપિ કરો",
+      "directImage": "સીધી છબી",
+      "visitWebsite": "વેબસાઇટની મુલાકાત લો"
+    },
+    "history": {
+      "title": "શોધ અને પ્રવૃત્તિ ઇતિહાસ",
+      "clearHistory": "ઇતિહાસ સાફ કરો",
+      "searchPlaceholder": "શોધ ક્વેરી અને મુલાકાત લીધેલી સાઇટ્સ શોધો...",
+      "all": "બધા",
+      "searches": "શોધ",
+      "visitedSites": "મુલાકાત લીધેલી સાઇટ્સ",
+      "allCategories": "બધી શ્રેણીઓ",
+      "web": "વેબ",
+      "images": "છબીઓ",
+      "videos": "વીડિયો",
+      "news": "સમાચાર",
+      "loading": "ઇતિહાસ લોડ થઈ રહ્યો છે...",
+      "emptyTitle": "હજી સુધી કોઈ શોધ અથવા પ્રવૃત્તિ ઇતિહાસ નથી",
+      "emptyDescription": "વેબ, છબીઓ અને વીડિયોમાં કરેલી શોધ અને ક્લિક કરેલા પરિણામો અહીં 30 દિવસ સુધી સુરક્ષિત રીતે ગોઠવવામાં આવશે.",
+      "startSearching": "શોધ શરૂ કરો",
+      "noMatches": "વર્તમાન ફિલ્ટર્સ સાથે કોઈ ઇતિહાસ રેકોર્ડ મેળ ખાતો નથી.",
+      "today": "આજે",
+      "yesterday": "ગઈકાલે",
+      "pastWeek": "છેલ્લા 7 દિવસ",
+      "older": "જૂનું",
+      "visitedSiteFallback": "મુલાકાત લીધેલી સાઇટ",
+      "fromSearch": "આ શોધમાંથી:",
+      "deleteAria": "{name} કાઢી નાખો",
+      "siteFallback": "સાઇટ",
+      "clearDialogTitle": "સંપૂર્ણ ઇતિહાસ સાફ કરવો?",
+      "clearDialogDescription": "આનાથી તમારી બધી એન્ક્રિપ્ટેડ શોધ ક્વેરી અને મુલાકાત લીધેલી સાઇટ પ્રવૃત્તિ કાયમી ધોરણે કાઢી નાખવામાં આવશે. આ પૂર્વવત્ કરી શકાતું નથી.",
+      "cancel": "રદ કરો",
+      "clearEverything": "બધું સાફ કરો",
+      "loadErrorToast": "શોધ ઇતિહાસ લોડ કરી શકાયો નથી",
+      "removedToast": "ઇતિહાસ એન્ટ્રી કાઢી નાખી",
+      "deleteErrorToast": "ઇતિહાસ આઇટમ કાઢી નાખવામાં નિષ્ફળ",
+      "clearedToast": "બધો ઇતિહાસ સાફ થયો",
+      "clearErrorToast": "ઇતિહાસ સાફ કરવામાં નિષ્ફળ"
+    },
     "settings": {
-      "title": "Kiroshi સેટિંગ્સ",
-      "description": "Kiroshi માટે પસંદગીઓ ગોઠવો.",
-      "empty": "હજી સુધી Kiroshi માટે કોઈ ખાસ સેટિંગ્સ ગોઠવવામાં આવી નથી."
+      "searchHistory": "શોધ ઇતિહાસ",
+      "recordHistory": "શોધ અને પ્રવૃત્તિ ઇતિહાસ રેકોર્ડ કરો (30 દિવસ)",
+      "clearHistory": "ઇતિહાસ સાફ કરો",
+      "cancel": "રદ કરો",
+      "confirmClear": "સાફ કરવાની પુષ્ટિ કરો",
+      "clearAllHistory": "બધો ઇતિહાસ સાફ કરો",
+      "browserSearchEngine": "બ્રાઉઝર સર્ચ એન્જિન",
+      "searchUrlTemplate": "શોધ URL ટેમ્પ્લેટ",
+      "copied": "કૉપિ થયું",
+      "copy": "કૉપિ કરો",
+      "authNoteLabel": "પ્રમાણીકરણ:",
+      "authNoteBefore": "દરેક વિનંતી પ્રમાણિત હોવી આવશ્યક છે. તમારા બ્રાઉઝરમાં, તમારા Eleuthia લૉગિન સત્રનો આપમેળે ઉપયોગ થાય છે. બાહ્ય સ્ક્રિપ્ટ્સ અથવા API કૉલ્સ માટે, ",
+      "authNoteOr": " અથવા ",
+      "authNoteAfter": " હેડર પાસ કરો.",
+      "historyEnabledToast": "શોધ ઇતિહાસ સક્ષમ થયો",
+      "historyPausedToast": "શોધ ઇતિહાસ થોભાવ્યો",
+      "historyUpdateErrorToast": "ઇતિહાસ સેટિંગ અપડેટ કરવામાં નિષ્ફળ",
+      "historyClearedToast": "શોધ ઇતિહાસ સંપૂર્ણપણે સાફ થયો",
+      "historyClearErrorToast": "શોધ ઇતિહાસ સાફ કરવામાં નિષ્ફળ",
+      "copiedToast": "ક્લિપબોર્ડ પર કૉપિ થયું"
+    },
+    "defaults": {
+      "title": "શોધ ડિફૉલ્ટ્સ",
+      "defaultCategory": "ડિફૉલ્ટ શ્રેણી",
+      "defaultLanguage": "ડિફૉલ્ટ ભાષા",
+      "safeSearch": "SafeSearch",
+      "defaultTimeRange": "ડિફૉલ્ટ સમય શ્રેણી",
+      "imageProxy": "SearXNG છબી પ્રોક્સી વાપરો",
+      "imageProxyDescription": "તમારા પ્રમાણિત SearXNG પ્રોક્સી દ્વારા બાહ્ય છબીઓ અને થંબનેલ્સ રૂટ કરો.",
+      "engines": "સર્ચ એન્જિન્સ",
+      "plugins": "SearXNG પ્લગિન્સ",
+      "reset": "રીસેટ કરો",
+      "loadErrorToast": "શોધ ડિફૉલ્ટ્સ લોડ કરવામાં નિષ્ફળ",
+      "savedToast": "શોધ ડિફૉલ્ટ્સ સાચવવામાં આવ્યા",
+      "saveErrorToast": "શોધ ડિફૉલ્ટ્સ સાચવવામાં નિષ્ફળ"
+    },
+    "sidebar": {
+      "history": "ઇતિહાસ"
+    },
+    "search": {
+      "searchNotice": "શોધ સૂચના",
+      "didYouMean": "શું તમારો મતલબ હતો:",
+      "noResultsTitle": "\"{query}\" માટે કોઈ પરિણામો મળ્યા નથી",
+      "noResultsHint": "જુદા કીવર્ડ્સ અજમાવો, SafeSearch ફિલ્ટર્સ સમાયોજિત કરો અથવા શ્રેણી બદલો.",
+      "loadingMore": "વધુ પરિણામો લોડ થઈ રહ્યા છે...",
+      "endOfResults": "શોધ પરિણામોનો અંત",
+      "tryAgain": "ફરી પ્રયાસ કરો",
+      "loadMoreResults": "વધુ પરિણામો લોડ કરો"
     }
   }
 }

@@ -1,9 +1,179 @@
 {
   "kiroshi": {
+    "auth": {
+      "title": "Se connecter à Kiroshi",
+      "description": "Une authentification est requise pour effectuer des recherches sur le Web et accéder à votre historique chiffré.",
+      "signIn": "Se connecter avec Eleuthia"
+    },
+    "home": {
+      "searchPlaceholder": "Rechercher sur le Web, images, vidéos, code, actualités..."
+    },
+    "searchInput": {
+      "placeholder": "Rechercher sur le Web...",
+      "clearInput": "Effacer la saisie",
+      "search": "Rechercher"
+    },
+    "resultsHeader": {
+      "homeTitle": "Accueil Kiroshi",
+      "searchPlaceholder": "Rechercher sur le Web..."
+    },
+    "categoryTabs": {
+      "ariaLabel": "Catégories de recherche",
+      "general": "Général",
+      "images": "Images",
+      "videos": "Vidéos",
+      "news": "Actualités",
+      "map": "Carte",
+      "music": "Musique",
+      "it": "Informatique",
+      "science": "Science",
+      "files": "Fichiers",
+      "social_media": "Social"
+    },
+    "filterToolbar": {
+      "timeRanges": {
+        "anytime": "N'importe quand",
+        "day": "Dernières 24 h",
+        "week": "Semaine dernière",
+        "month": "Mois dernier",
+        "year": "Année dernière"
+      },
+      "languages": {
+        "auto": "Détection automatique",
+        "enUS": "Anglais (US)",
+        "jaJP": "Japonais (日本語)",
+        "deDE": "Allemand (Deutsch)",
+        "frFR": "Français",
+        "esES": "Espagnol (Español)",
+        "zhCN": "Chinois (简体中文)",
+        "all": "Toutes les langues"
+      },
+      "safeSearch": {
+        "fallback": "SafeSearch",
+        "off": "SafeSearch : Désactivé",
+        "moderate": "SafeSearch : Modéré",
+        "strict": "SafeSearch : Strict"
+      },
+      "resultsCount": "({count} résultats)",
+      "customRange": "Plage personnalisée...",
+      "dateFrom": "Date de début",
+      "dateTo": "Date de fin"
+    },
+    "advancedSearch": {
+      "button": "Avancée",
+      "title": "Recherche avancée",
+      "apply": "Appliquer",
+      "allWords": "Tous ces mots",
+      "exactPhrase": "Expression exacte",
+      "excludeWords": "Exclure des mots",
+      "site": "Site ou domaine",
+      "filetype": "Type de fichier",
+      "intitle": "Mots dans le titre",
+      "inurl": "Mots dans l'URL"
+    },
+    "answersCard": {
+      "quickAnswer": "Réponse rapide",
+      "copyAnswer": "Copier la réponse",
+      "copiedToast": "Réponse rapide copiée dans le presse-papiers"
+    },
+    "infobox": {
+      "knowledgePanel": "Panneau de connaissances",
+      "reference": "Référence"
+    },
+    "webResults": {
+      "cached": "en cache"
+    },
+    "imageLightbox": {
+      "copiedToast": "URL de l'image copiée dans le presse-papiers",
+      "imageUnavailable": "Image indisponible",
+      "copyImageLink": "Copier le lien de l'image",
+      "directImage": "Image directe",
+      "visitWebsite": "Visiter le site"
+    },
+    "history": {
+      "title": "Historique de recherche et d'activité",
+      "clearHistory": "Effacer l'historique",
+      "searchPlaceholder": "Rechercher dans les requêtes et sites visités...",
+      "all": "Tout",
+      "searches": "Recherches",
+      "visitedSites": "Sites visités",
+      "allCategories": "Toutes les catégories",
+      "web": "Web",
+      "images": "Images",
+      "videos": "Vidéos",
+      "news": "Actualités",
+      "loading": "Chargement de l'historique...",
+      "emptyTitle": "Aucun historique de recherche ou d'activité",
+      "emptyDescription": "Vos recherches et les résultats consultés sur le Web, les images et les vidéos seront organisés ici en toute sécurité pendant 30 jours.",
+      "startSearching": "Commencer à rechercher",
+      "noMatches": "Aucun élément de l'historique ne correspond aux filtres actuels.",
+      "today": "Aujourd'hui",
+      "yesterday": "Hier",
+      "pastWeek": "7 derniers jours",
+      "older": "Plus ancien",
+      "visitedSiteFallback": "Site visité",
+      "fromSearch": "Depuis la recherche :",
+      "deleteAria": "Supprimer {name}",
+      "siteFallback": "site",
+      "clearDialogTitle": "Effacer tout l'historique ?",
+      "clearDialogDescription": "Cette action supprimera définitivement toutes vos requêtes de recherche chiffrées et votre historique de sites visités. Elle est irréversible.",
+      "cancel": "Annuler",
+      "clearEverything": "Tout effacer",
+      "loadErrorToast": "Impossible de charger l'historique de recherche",
+      "removedToast": "Entrée d'historique supprimée",
+      "deleteErrorToast": "Échec de la suppression de l'élément",
+      "clearedToast": "Tout l'historique a été effacé",
+      "clearErrorToast": "Échec de l'effacement de l'historique"
+    },
     "settings": {
-      "title": "Paramètres de Kiroshi",
-      "description": "Configurer les préférences pour Kiroshi.",
-      "empty": "Aucun paramètre spécifique à Kiroshi n'est encore configuré."
+      "searchHistory": "Historique de recherche",
+      "recordHistory": "Enregistrer l'historique de recherche et d'activité (30 jours)",
+      "clearHistory": "Effacer l'historique",
+      "cancel": "Annuler",
+      "confirmClear": "Confirmer",
+      "clearAllHistory": "Effacer tout l'historique",
+      "browserSearchEngine": "Moteur de recherche du navigateur",
+      "searchUrlTemplate": "Modèle d'URL de recherche",
+      "copied": "Copié",
+      "copy": "Copier",
+      "authNoteLabel": "Authentification :",
+      "authNoteBefore": "Chaque requête doit être authentifiée. Dans votre navigateur, votre session Eleuthia est utilisée automatiquement. Pour les scripts externes ou les appels d'API, transmettez l'en-tête ",
+      "authNoteOr": " ou ",
+      "authNoteAfter": ".",
+      "historyEnabledToast": "Historique de recherche activé",
+      "historyPausedToast": "Historique de recherche mis en pause",
+      "historyUpdateErrorToast": "Échec de la mise à jour du paramètre d'historique",
+      "historyClearedToast": "Historique de recherche entièrement effacé",
+      "historyClearErrorToast": "Échec de l'effacement de l'historique de recherche",
+      "copiedToast": "Copié dans le presse-papiers"
+    },
+    "defaults": {
+      "title": "Paramètres de recherche par défaut",
+      "defaultCategory": "Catégorie par défaut",
+      "defaultLanguage": "Langue par défaut",
+      "safeSearch": "SafeSearch",
+      "defaultTimeRange": "Période par défaut",
+      "imageProxy": "Utiliser le proxy d'images SearXNG",
+      "imageProxyDescription": "Fait passer les images externes et miniatures par votre proxy SearXNG authentifié.",
+      "engines": "Moteurs de recherche",
+      "plugins": "Extensions SearXNG",
+      "reset": "Réinitialiser",
+      "loadErrorToast": "Échec du chargement des paramètres par défaut",
+      "savedToast": "Paramètres de recherche par défaut enregistrés",
+      "saveErrorToast": "Échec de l'enregistrement des paramètres par défaut"
+    },
+    "sidebar": {
+      "history": "Historique"
+    },
+    "search": {
+      "searchNotice": "Avis de recherche",
+      "didYouMean": "Essayez avec l'orthographe :",
+      "noResultsTitle": "Aucun résultat trouvé pour « {query} »",
+      "noResultsHint": "Essayez d'autres mots-clés, ajustez les filtres SafeSearch ou changez de catégorie.",
+      "loadingMore": "Chargement de résultats supplémentaires...",
+      "endOfResults": "Fin des résultats de recherche",
+      "tryAgain": "Réessayer",
+      "loadMoreResults": "Charger plus de résultats"
     }
   }
 }

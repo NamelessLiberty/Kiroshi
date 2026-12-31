@@ -1,9 +1,179 @@
 {
   "kiroshi": {
+    "auth": {
+      "title": "Kiroshi में साइन इन करीं",
+      "description": "वेब पर खोजे आ अपना एन्क्रिप्टेड हिस्ट्री देखे खातिर साइन इन कइल जरूरी बा।",
+      "signIn": "Eleuthia से साइन इन करीं"
+    },
+    "home": {
+      "searchPlaceholder": "वेब, फोटो, वीडियो, कोड, समाचार खोजीं..."
+    },
+    "searchInput": {
+      "placeholder": "वेब पर खोजीं...",
+      "clearInput": "लिखल मिटाईं",
+      "search": "खोजीं"
+    },
+    "resultsHeader": {
+      "homeTitle": "Kiroshi होम",
+      "searchPlaceholder": "वेब पर खोजीं..."
+    },
+    "categoryTabs": {
+      "ariaLabel": "खोज के श्रेणी",
+      "general": "सामान्य",
+      "images": "फोटो",
+      "videos": "वीडियो",
+      "news": "समाचार",
+      "map": "नक्शा",
+      "music": "संगीत",
+      "it": "IT",
+      "science": "विज्ञान",
+      "files": "फाइल",
+      "social_media": "सोशल"
+    },
+    "filterToolbar": {
+      "timeRanges": {
+        "anytime": "कबो भी",
+        "day": "बीतल दिन",
+        "week": "बीतल हफ्ता",
+        "month": "बीतल महीना",
+        "year": "बीतल साल"
+      },
+      "languages": {
+        "auto": "अपने आप पहचान",
+        "enUS": "अंग्रेजी (अमेरिका)",
+        "jaJP": "जापानी (日本語)",
+        "deDE": "जर्मन (Deutsch)",
+        "frFR": "फ्रेंच (Français)",
+        "esES": "स्पेनिश (Español)",
+        "zhCN": "चीनी (简体中文)",
+        "all": "सब भाषा"
+      },
+      "safeSearch": {
+        "fallback": "सुरक्षित खोज",
+        "off": "सुरक्षित खोज: बंद",
+        "moderate": "सुरक्षित खोज: मध्यम",
+        "strict": "सुरक्षित खोज: कड़ा"
+      },
+      "resultsCount": "({count} परिणाम)",
+      "customRange": "मनचाहा समय...",
+      "dateFrom": "तारीख से",
+      "dateTo": "तारीख तक"
+    },
+    "advancedSearch": {
+      "button": "उन्नत",
+      "title": "उन्नत खोज",
+      "apply": "लागू करीं",
+      "allWords": "ई सब शब्द",
+      "exactPhrase": "हूबहू वाक्यांश",
+      "excludeWords": "शब्द हटाईं",
+      "site": "साइट या डोमेन",
+      "filetype": "फाइल के प्रकार",
+      "intitle": "शीर्षक में शब्द",
+      "inurl": "URL में शब्द"
+    },
+    "answersCard": {
+      "quickAnswer": "झटपट जवाब",
+      "copyAnswer": "जवाब कॉपी करीं",
+      "copiedToast": "झटपट जवाब क्लिपबोर्ड में कॉपी हो गइल"
+    },
+    "infobox": {
+      "knowledgePanel": "जानकारी पैनल",
+      "reference": "संदर्भ"
+    },
+    "webResults": {
+      "cached": "कैश कइल"
+    },
+    "imageLightbox": {
+      "copiedToast": "फोटो के लिंक क्लिपबोर्ड में कॉपी हो गइल",
+      "imageUnavailable": "फोटो उपलब्ध नइखे",
+      "copyImageLink": "फोटो लिंक कॉपी करीं",
+      "directImage": "सीधा फोटो",
+      "visitWebsite": "वेबसाइट देखीं"
+    },
+    "history": {
+      "title": "खोज आ गतिविधि के इतिहास",
+      "clearHistory": "इतिहास साफ करीं",
+      "searchPlaceholder": "खोज आ देखल गइल साइट में खोजीं...",
+      "all": "सब",
+      "searches": "खोज",
+      "visitedSites": "देखल गइल साइट",
+      "allCategories": "सब श्रेणी",
+      "web": "वेब",
+      "images": "फोटो",
+      "videos": "वीडियो",
+      "news": "समाचार",
+      "loading": "इतिहास लोड हो रहल बा...",
+      "emptyTitle": "अभी ले कवनो खोज या गतिविधि इतिहास नइखे",
+      "emptyDescription": "वेब, फोटो आ वीडियो में कइल गइल खोज आ क्लिक कइल परिणाम 30 दिन ले इहाँ सुरक्षित राखल जाई।",
+      "startSearching": "खोजल शुरू करीं",
+      "noMatches": "अभी के फिल्टर से कवनो इतिहास रिकॉर्ड मेल नइखे खात।",
+      "today": "आज",
+      "yesterday": "काल्हु",
+      "pastWeek": "बीतल 7 दिन",
+      "older": "पुरान",
+      "visitedSiteFallback": "देखल गइल साइट",
+      "fromSearch": "एह खोज से:",
+      "deleteAria": "{name} हटाईं",
+      "siteFallback": "साइट",
+      "clearDialogTitle": "पूरा इतिहास साफ करीं?",
+      "clearDialogDescription": "एसे रउआ के सब एन्क्रिप्टेड खोज आ देखल गइल साइट के गतिविधि हमेशा खातिर हट जाई। ई वापस ना आई।",
+      "cancel": "रद्द करीं",
+      "clearEverything": "सब साफ करीं",
+      "loadErrorToast": "खोज इतिहास लोड ना हो सकल",
+      "removedToast": "इतिहास के रिकॉर्ड हट गइल",
+      "deleteErrorToast": "इतिहास आइटम हटावे में दिक्कत भइल",
+      "clearedToast": "सब इतिहास साफ हो गइल",
+      "clearErrorToast": "इतिहास साफ करे में दिक्कत भइल"
+    },
     "settings": {
-      "title": "Kiroshi सेटिंग्स",
-      "description": "Kiroshi खातिर पसंद सेट करीं।",
-      "empty": "अखनी ले Kiroshi से जुड़ल कवनो खास सेटिंग सेट नइखे कइल गइल।"
+      "searchHistory": "खोज इतिहास",
+      "recordHistory": "खोज आ गतिविधि के इतिहास दर्ज करीं (30 दिन)",
+      "clearHistory": "इतिहास साफ करीं",
+      "cancel": "रद्द करीं",
+      "confirmClear": "साफ करे के पुष्टि करीं",
+      "clearAllHistory": "सब इतिहास साफ करीं",
+      "browserSearchEngine": "ब्राउज़र खोज इंजन",
+      "searchUrlTemplate": "खोज URL टेम्पलेट",
+      "copied": "कॉपी हो गइल",
+      "copy": "कॉपी करीं",
+      "authNoteLabel": "प्रमाणीकरण:",
+      "authNoteBefore": "हर अनुरोध प्रमाणित होखे के चाहीं। रउआ के ब्राउज़र में Eleuthia लॉगिन सेशन अपने आप इस्तेमाल होला। बाहरी स्क्रिप्ट या API कॉल खातिर ",
+      "authNoteOr": " या ",
+      "authNoteAfter": " हेडर भेजीं।",
+      "historyEnabledToast": "खोज इतिहास चालू हो गइल",
+      "historyPausedToast": "खोज इतिहास रोकल गइल",
+      "historyUpdateErrorToast": "इतिहास सेटिंग अपडेट करे में दिक्कत भइल",
+      "historyClearedToast": "खोज इतिहास पूरा साफ हो गइल",
+      "historyClearErrorToast": "खोज इतिहास साफ करे में दिक्कत भइल",
+      "copiedToast": "क्लिपबोर्ड में कॉपी हो गइल"
+    },
+    "defaults": {
+      "title": "खोज डिफ़ॉल्ट",
+      "defaultCategory": "डिफ़ॉल्ट श्रेणी",
+      "defaultLanguage": "डिफ़ॉल्ट भाषा",
+      "safeSearch": "सुरक्षित खोज",
+      "defaultTimeRange": "डिफ़ॉल्ट समय सीमा",
+      "imageProxy": "SearXNG फोटो प्रॉक्सी इस्तेमाल करीं",
+      "imageProxyDescription": "बाहरी फोटो आ थंबनेल के रउआ के प्रमाणित SearXNG प्रॉक्सी से गुजारीं।",
+      "engines": "खोज इंजन",
+      "plugins": "SearXNG प्लगइन",
+      "reset": "रीसेट करीं",
+      "loadErrorToast": "खोज डिफ़ॉल्ट लोड करे में दिक्कत भइल",
+      "savedToast": "खोज डिफ़ॉल्ट सेव हो गइल",
+      "saveErrorToast": "खोज डिफ़ॉल्ट सेव करे में दिक्कत भइल"
+    },
+    "sidebar": {
+      "history": "इतिहास"
+    },
+    "search": {
+      "searchNotice": "खोज सूचना",
+      "didYouMean": "का रउआ के मतलब ई रहे:",
+      "noResultsTitle": "\"{query}\" खातिर कवनो परिणाम ना मिलल",
+      "noResultsHint": "दोसर शब्द आजमाईं, सुरक्षित खोज फिल्टर बदलीं, या दोसर श्रेणी चुनीं।",
+      "loadingMore": "आउर परिणाम लोड हो रहल बा...",
+      "endOfResults": "खोज परिणाम खतम भइल",
+      "tryAgain": "फेर से कोशिश करीं",
+      "loadMoreResults": "आउर परिणाम लोड करीं"
     }
   }
 }

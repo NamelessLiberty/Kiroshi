@@ -1,9 +1,179 @@
 {
   "kiroshi": {
+    "auth": {
+      "title": "Entrar no Kiroshi",
+      "description": "A autenticação é necessária para pesquisar na web e acessar seu histórico criptografado.",
+      "signIn": "Entrar com Eleuthia"
+    },
+    "home": {
+      "searchPlaceholder": "Pesquise na web, imagens, vídeos, código, notícias..."
+    },
+    "searchInput": {
+      "placeholder": "Pesquisar na web...",
+      "clearInput": "Limpar campo",
+      "search": "Pesquisar"
+    },
+    "resultsHeader": {
+      "homeTitle": "Início do Kiroshi",
+      "searchPlaceholder": "Pesquisar na web..."
+    },
+    "categoryTabs": {
+      "ariaLabel": "Categorias de pesquisa",
+      "general": "Geral",
+      "images": "Imagens",
+      "videos": "Vídeos",
+      "news": "Notícias",
+      "map": "Mapa",
+      "music": "Música",
+      "it": "TI",
+      "science": "Ciência",
+      "files": "Arquivos",
+      "social_media": "Social"
+    },
+    "filterToolbar": {
+      "timeRanges": {
+        "anytime": "Qualquer data",
+        "day": "Último dia",
+        "week": "Última semana",
+        "month": "Último mês",
+        "year": "Último ano"
+      },
+      "languages": {
+        "auto": "Detectar automaticamente",
+        "enUS": "Inglês (US)",
+        "jaJP": "Japonês (日本語)",
+        "deDE": "Alemão (Deutsch)",
+        "frFR": "Francês (Français)",
+        "esES": "Espanhol (Español)",
+        "zhCN": "Chinês (简体中文)",
+        "all": "Todos os idiomas"
+      },
+      "safeSearch": {
+        "fallback": "SafeSearch",
+        "off": "SafeSearch: Desativado",
+        "moderate": "SafeSearch: Moderado",
+        "strict": "SafeSearch: Estrito"
+      },
+      "resultsCount": "({count} resultados)",
+      "customRange": "Período personalizado...",
+      "dateFrom": "Data inicial",
+      "dateTo": "Data final"
+    },
+    "advancedSearch": {
+      "button": "Avançada",
+      "title": "Pesquisa avançada",
+      "apply": "Aplicar",
+      "allWords": "Todas estas palavras",
+      "exactPhrase": "Frase exata",
+      "excludeWords": "Excluir palavras",
+      "site": "Site ou domínio",
+      "filetype": "Tipo de arquivo",
+      "intitle": "Palavras no título",
+      "inurl": "Palavras na URL"
+    },
+    "answersCard": {
+      "quickAnswer": "Resposta rápida",
+      "copyAnswer": "Copiar resposta",
+      "copiedToast": "Resposta rápida copiada para a área de transferência"
+    },
+    "infobox": {
+      "knowledgePanel": "Painel de conhecimento",
+      "reference": "Referência"
+    },
+    "webResults": {
+      "cached": "em cache"
+    },
+    "imageLightbox": {
+      "copiedToast": "URL da imagem copiado para a área de transferência",
+      "imageUnavailable": "Imagem indisponível",
+      "copyImageLink": "Copiar link da imagem",
+      "directImage": "Imagem direta",
+      "visitWebsite": "Visitar site"
+    },
+    "history": {
+      "title": "Histórico de pesquisa e atividades",
+      "clearHistory": "Limpar histórico",
+      "searchPlaceholder": "Pesquisar consultas e sites visitados...",
+      "all": "Tudo",
+      "searches": "Pesquisas",
+      "visitedSites": "Sites visitados",
+      "allCategories": "Todas as categorias",
+      "web": "Web",
+      "images": "Imagens",
+      "videos": "Vídeos",
+      "news": "Notícias",
+      "loading": "Carregando histórico...",
+      "emptyTitle": "Ainda não há histórico de pesquisa ou atividades",
+      "emptyDescription": "Pesquisas e resultados clicados na web, imagens e vídeos serão organizados com segurança aqui por 30 dias.",
+      "startSearching": "Começar a pesquisar",
+      "noMatches": "Nenhum registro de histórico corresponde aos filtros atuais.",
+      "today": "Hoje",
+      "yesterday": "Ontem",
+      "pastWeek": "Últimos 7 dias",
+      "older": "Mais antigos",
+      "visitedSiteFallback": "Site visitado",
+      "fromSearch": "Da pesquisa:",
+      "deleteAria": "Excluir {name}",
+      "siteFallback": "site",
+      "clearDialogTitle": "Limpar todo o histórico?",
+      "clearDialogDescription": "Isso excluirá permanentemente todas as suas consultas de pesquisa criptografadas e atividades de sites visitados. Essa ação não pode ser desfeita.",
+      "cancel": "Cancelar",
+      "clearEverything": "Limpar tudo",
+      "loadErrorToast": "Não foi possível carregar o histórico de pesquisa",
+      "removedToast": "Entrada do histórico removida",
+      "deleteErrorToast": "Falha ao excluir item do histórico",
+      "clearedToast": "Todo o histórico foi limpo",
+      "clearErrorToast": "Falha ao limpar o histórico"
+    },
     "settings": {
-      "title": "Configurações de Kiroshi",
-      "description": "Configure as preferências para Kiroshi.",
-      "empty": "Nenhuma configuração específica de Kiroshi configurada ainda."
+      "searchHistory": "Histórico de pesquisa",
+      "recordHistory": "Registrar histórico de pesquisa e atividades (30 dias)",
+      "clearHistory": "Limpar histórico",
+      "cancel": "Cancelar",
+      "confirmClear": "Confirmar limpeza",
+      "clearAllHistory": "Limpar todo o histórico",
+      "browserSearchEngine": "Mecanismo de pesquisa do navegador",
+      "searchUrlTemplate": "Modelo de URL de pesquisa",
+      "copied": "Copiado",
+      "copy": "Copiar",
+      "authNoteLabel": "Autenticação:",
+      "authNoteBefore": "Toda solicitação deve ser autenticada. No navegador, sua sessão de login do Eleuthia é usada automaticamente. Para scripts externos ou chamadas de API, envie o cabeçalho ",
+      "authNoteOr": " ou ",
+      "authNoteAfter": ".",
+      "historyEnabledToast": "Histórico de pesquisa ativado",
+      "historyPausedToast": "Histórico de pesquisa pausado",
+      "historyUpdateErrorToast": "Falha ao atualizar a configuração de histórico",
+      "historyClearedToast": "Histórico de pesquisa limpo completamente",
+      "historyClearErrorToast": "Falha ao limpar o histórico de pesquisa",
+      "copiedToast": "Copiado para a área de transferência"
+    },
+    "defaults": {
+      "title": "Padrões de pesquisa",
+      "defaultCategory": "Categoria padrão",
+      "defaultLanguage": "Idioma padrão",
+      "safeSearch": "SafeSearch",
+      "defaultTimeRange": "Período padrão",
+      "imageProxy": "Usar proxy de imagens SearXNG",
+      "imageProxyDescription": "Encaminhe imagens e miniaturas externas pelo seu proxy SearXNG autenticado.",
+      "engines": "Mecanismos de pesquisa",
+      "plugins": "Plugins do SearXNG",
+      "reset": "Redefinir",
+      "loadErrorToast": "Falha ao carregar os padrões de pesquisa",
+      "savedToast": "Padrões de pesquisa salvos",
+      "saveErrorToast": "Falha ao salvar os padrões de pesquisa"
+    },
+    "sidebar": {
+      "history": "Histórico"
+    },
+    "search": {
+      "searchNotice": "Aviso de pesquisa",
+      "didYouMean": "Você quis dizer:",
+      "noResultsTitle": "Nenhum resultado encontrado para \"{query}\"",
+      "noResultsHint": "Tente palavras-chave diferentes, ajuste os filtros SafeSearch ou mude de categoria.",
+      "loadingMore": "Carregando mais resultados...",
+      "endOfResults": "Fim dos resultados da pesquisa",
+      "tryAgain": "Tentar novamente",
+      "loadMoreResults": "Carregar mais resultados"
     }
   }
 }

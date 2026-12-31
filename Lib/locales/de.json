@@ -1,9 +1,179 @@
 {
   "kiroshi": {
+    "auth": {
+      "title": "Bei Kiroshi anmelden",
+      "description": "Für die Websuche und den Zugriff auf deinen verschlüsselten Verlauf ist eine Authentifizierung erforderlich.",
+      "signIn": "Mit Eleuthia anmelden"
+    },
+    "home": {
+      "searchPlaceholder": "Web, Bilder, Videos, Code, Nachrichten durchsuchen..."
+    },
+    "searchInput": {
+      "placeholder": "Web durchsuchen...",
+      "clearInput": "Eingabe löschen",
+      "search": "Suchen"
+    },
+    "resultsHeader": {
+      "homeTitle": "Kiroshi Startseite",
+      "searchPlaceholder": "Web durchsuchen..."
+    },
+    "categoryTabs": {
+      "ariaLabel": "Suchkategorien",
+      "general": "Allgemein",
+      "images": "Bilder",
+      "videos": "Videos",
+      "news": "Nachrichten",
+      "map": "Karte",
+      "music": "Musik",
+      "it": "IT",
+      "science": "Wissenschaft",
+      "files": "Dateien",
+      "social_media": "Soziales"
+    },
+    "filterToolbar": {
+      "timeRanges": {
+        "anytime": "Beliebige Zeit",
+        "day": "Letzter Tag",
+        "week": "Letzte Woche",
+        "month": "Letzter Monat",
+        "year": "Letztes Jahr"
+      },
+      "languages": {
+        "auto": "Automatisch erkennen",
+        "enUS": "Englisch (USA)",
+        "jaJP": "Japanisch (日本語)",
+        "deDE": "Deutsch (Deutsch)",
+        "frFR": "Französisch (Français)",
+        "esES": "Spanisch (Español)",
+        "zhCN": "Chinesisch (简体中文)",
+        "all": "Alle Sprachen"
+      },
+      "safeSearch": {
+        "fallback": "SafeSearch",
+        "off": "SafeSearch: Aus",
+        "moderate": "SafeSearch: Moderat",
+        "strict": "SafeSearch: Strikt"
+      },
+      "resultsCount": "({count} Ergebnisse)",
+      "customRange": "Benutzerdefinierter Zeitraum...",
+      "dateFrom": "Von Datum",
+      "dateTo": "Bis Datum"
+    },
+    "advancedSearch": {
+      "button": "Erweitert",
+      "title": "Erweiterte Suche",
+      "apply": "Anwenden",
+      "allWords": "Alle diese Wörter",
+      "exactPhrase": "Genaue Wortgruppe",
+      "excludeWords": "Wörter ausschließen",
+      "site": "Website oder Domain",
+      "filetype": "Dateityp",
+      "intitle": "Wörter im Titel",
+      "inurl": "Wörter in der URL"
+    },
+    "answersCard": {
+      "quickAnswer": "Schnellantwort",
+      "copyAnswer": "Antwort kopieren",
+      "copiedToast": "Schnellantwort in die Zwischenablage kopiert"
+    },
+    "infobox": {
+      "knowledgePanel": "Wissensbereich",
+      "reference": "Quelle"
+    },
+    "webResults": {
+      "cached": "gespeichert"
+    },
+    "imageLightbox": {
+      "copiedToast": "Bild-URL in die Zwischenablage kopiert",
+      "imageUnavailable": "Bild nicht verfügbar",
+      "copyImageLink": "Bildlink kopieren",
+      "directImage": "Direktes Bild",
+      "visitWebsite": "Website besuchen"
+    },
+    "history": {
+      "title": "Such- & Aktivitätsverlauf",
+      "clearHistory": "Verlauf löschen",
+      "searchPlaceholder": "Suchanfragen und besuchte Seiten durchsuchen...",
+      "all": "Alle",
+      "searches": "Suchen",
+      "visitedSites": "Besuchte Seiten",
+      "allCategories": "Alle Kategorien",
+      "web": "Web",
+      "images": "Bilder",
+      "videos": "Videos",
+      "news": "Nachrichten",
+      "loading": "Verlauf wird geladen...",
+      "emptyTitle": "Noch kein Such- oder Aktivitätsverlauf",
+      "emptyDescription": "Suchen und angeklickte Ergebnisse aus Web, Bildern und Videos werden hier 30 Tage lang sicher organisiert.",
+      "startSearching": "Suche starten",
+      "noMatches": "Keine Verlaufseinträge entsprechen den aktuellen Filtern.",
+      "today": "Heute",
+      "yesterday": "Gestern",
+      "pastWeek": "Letzte 7 Tage",
+      "older": "Älter",
+      "visitedSiteFallback": "Besuchte Seite",
+      "fromSearch": "Aus Suche:",
+      "deleteAria": "{name} löschen",
+      "siteFallback": "Seite",
+      "clearDialogTitle": "Gesamten Verlauf löschen?",
+      "clearDialogDescription": "Dadurch werden alle verschlüsselten Suchanfragen und besuchten Seiten dauerhaft gelöscht. Dies kann nicht rückgängig gemacht werden.",
+      "cancel": "Abbrechen",
+      "clearEverything": "Alles löschen",
+      "loadErrorToast": "Suchverlauf konnte nicht geladen werden",
+      "removedToast": "Verlaufseintrag entfernt",
+      "deleteErrorToast": "Verlaufseintrag konnte nicht gelöscht werden",
+      "clearedToast": "Gesamter Verlauf gelöscht",
+      "clearErrorToast": "Verlauf konnte nicht gelöscht werden"
+    },
     "settings": {
-      "title": "Kiroshi-Einstellungen",
-      "description": "Einstellungen für Kiroshi konfigurieren.",
-      "empty": "Noch keine spezifischen Einstellungen für Kiroshi konfiguriert."
+      "searchHistory": "Suchverlauf",
+      "recordHistory": "Such- & Aktivitätsverlauf aufzeichnen (30 Tage)",
+      "clearHistory": "Verlauf löschen",
+      "cancel": "Abbrechen",
+      "confirmClear": "Löschen bestätigen",
+      "clearAllHistory": "Gesamten Verlauf löschen",
+      "browserSearchEngine": "Browser-Suchmaschine",
+      "searchUrlTemplate": "Such-URL-Vorlage",
+      "copied": "Kopiert",
+      "copy": "Kopieren",
+      "authNoteLabel": "Authentifizierung:",
+      "authNoteBefore": "Jede Anfrage muss authentifiziert sein. Im Browser wird automatisch deine Eleuthia-Anmeldesitzung verwendet. Für externe Skripte oder API-Aufrufe übergib den Header ",
+      "authNoteOr": " oder ",
+      "authNoteAfter": ".",
+      "historyEnabledToast": "Suchverlauf aktiviert",
+      "historyPausedToast": "Suchverlauf pausiert",
+      "historyUpdateErrorToast": "Verlaufseinstellung konnte nicht aktualisiert werden",
+      "historyClearedToast": "Suchverlauf vollständig gelöscht",
+      "historyClearErrorToast": "Suchverlauf konnte nicht gelöscht werden",
+      "copiedToast": "In die Zwischenablage kopiert"
+    },
+    "defaults": {
+      "title": "Suchstandards",
+      "defaultCategory": "Standardkategorie",
+      "defaultLanguage": "Standardsprache",
+      "safeSearch": "SafeSearch",
+      "defaultTimeRange": "Standardzeitraum",
+      "imageProxy": "SearXNG-Bildproxy verwenden",
+      "imageProxyDescription": "Externe Bilder und Vorschaubilder über deinen authentifizierten SearXNG-Proxy leiten.",
+      "engines": "Suchmaschinen",
+      "plugins": "SearXNG-Plugins",
+      "reset": "Zurücksetzen",
+      "loadErrorToast": "Suchstandards konnten nicht geladen werden",
+      "savedToast": "Suchstandards gespeichert",
+      "saveErrorToast": "Suchstandards konnten nicht gespeichert werden"
+    },
+    "sidebar": {
+      "history": "Verlauf"
+    },
+    "search": {
+      "searchNotice": "Suchhinweis",
+      "didYouMean": "Meintest du:",
+      "noResultsTitle": "Keine Ergebnisse für „{query}“ gefunden",
+      "noResultsHint": "Versuche andere Suchbegriffe, passe die SafeSearch-Filter an oder wechsle die Kategorie.",
+      "loadingMore": "Weitere Ergebnisse werden geladen...",
+      "endOfResults": "Ende der Suchergebnisse",
+      "tryAgain": "Erneut versuchen",
+      "loadMoreResults": "Weitere Ergebnisse laden"
     }
   }
 }

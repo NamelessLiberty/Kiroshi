@@ -12,12 +12,20 @@ const rbacLogger = logger.getChild("rbac")
 
 export const APP_PERMISSIONS: PermissionDefinition[] = [
     {
-        id: `${defaultsConfig.id}.items.read`,
-        description: `View items in ${defaultsConfig.name}`,
+        id: `${defaultsConfig.id}.search.read`,
+        description: `Perform web searches and fetch suggestions in ${defaultsConfig.name}`,
     },
     {
-        id: `${defaultsConfig.id}.items.write`,
-        description: `Create and edit items in ${defaultsConfig.name}`,
+        id: `${defaultsConfig.id}.history.read`,
+        description: `View search and activity history in ${defaultsConfig.name}`,
+    },
+    {
+        id: `${defaultsConfig.id}.history.write`,
+        description: `Record and clear search history in ${defaultsConfig.name}`,
+    },
+    {
+        id: `${defaultsConfig.id}.settings.write`,
+        description: `Update search preferences in ${defaultsConfig.name}`,
     },
 ]
 
@@ -26,13 +34,18 @@ export const APP_ROLES: RoleDefinition[] = [
         id: `${defaultsConfig.name}-user`,
         appId: defaultsConfig.id,
         description: "Standard user access",
-        permissions: [`${defaultsConfig.id}.items.read`],
+        permissions: [
+            `${defaultsConfig.id}.search.read`,
+            `${defaultsConfig.id}.history.read`,
+            `${defaultsConfig.id}.history.write`,
+            `${defaultsConfig.id}.settings.write`,
+        ],
     },
     {
         id: `${defaultsConfig.name}-admin`,
         appId: defaultsConfig.id,
         description: "App administrator",
-        permissions: [`${defaultsConfig.id}.items.*`],
+        permissions: [`${defaultsConfig.id}.*`],
     },
 ]
 

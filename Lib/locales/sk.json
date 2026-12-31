@@ -1,9 +1,179 @@
 {
   "kiroshi": {
+    "auth": {
+      "title": "Prihlásiť sa do Kiroshi",
+      "description": "Na vyhľadávanie na webe a prístup k šifrovanej histórii je potrebné overenie totožnosti.",
+      "signIn": "Prihlásiť sa cez Eleuthia"
+    },
+    "home": {
+      "searchPlaceholder": "Hľadať na webe, obrázky, videá, kód, správy..."
+    },
+    "searchInput": {
+      "placeholder": "Hľadať na webe...",
+      "clearInput": "Vymazať vstup",
+      "search": "Hľadať"
+    },
+    "resultsHeader": {
+      "homeTitle": "Domov Kiroshi",
+      "searchPlaceholder": "Hľadať na webe..."
+    },
+    "categoryTabs": {
+      "ariaLabel": "Kategórie vyhľadávania",
+      "general": "Všeobecné",
+      "images": "Obrázky",
+      "videos": "Videá",
+      "news": "Správy",
+      "map": "Mapa",
+      "music": "Hudba",
+      "it": "IT",
+      "science": "Veda",
+      "files": "Súbory",
+      "social_media": "Sociálne siete"
+    },
+    "filterToolbar": {
+      "timeRanges": {
+        "anytime": "Kedykoľvek",
+        "day": "Posledný deň",
+        "week": "Posledný týždeň",
+        "month": "Posledný mesiac",
+        "year": "Posledný rok"
+      },
+      "languages": {
+        "auto": "Automatické rozpoznanie",
+        "enUS": "Angličtina (US)",
+        "jaJP": "Japončina (日本語)",
+        "deDE": "Nemčina (Deutsch)",
+        "frFR": "Francúzština (Français)",
+        "esES": "Španielčina (Español)",
+        "zhCN": "Čínština (简体中文)",
+        "all": "Všetky jazyky"
+      },
+      "safeSearch": {
+        "fallback": "Bezpečné vyhľadávanie",
+        "off": "Bezpečné vyhľadávanie: Vypnuté",
+        "moderate": "Bezpečné vyhľadávanie: Stredné",
+        "strict": "Bezpečné vyhľadávanie: Prísne"
+      },
+      "resultsCount": "({count} výsledkov)",
+      "customRange": "Vlastný rozsah...",
+      "dateFrom": "Od dátumu",
+      "dateTo": "Do dátumu"
+    },
+    "advancedSearch": {
+      "button": "Rozšírené",
+      "title": "Rozšírené vyhľadávanie",
+      "apply": "Použiť",
+      "allWords": "Všetky tieto slová",
+      "exactPhrase": "Presná fráza",
+      "excludeWords": "Vylúčiť slová",
+      "site": "Webová lokalita alebo doména",
+      "filetype": "Typ súboru",
+      "intitle": "Slová v názve",
+      "inurl": "Slová v URL"
+    },
+    "answersCard": {
+      "quickAnswer": "Rýchla odpoveď",
+      "copyAnswer": "Kopírovať odpoveď",
+      "copiedToast": "Rýchla odpoveď bola skopírovaná do schránky"
+    },
+    "infobox": {
+      "knowledgePanel": "Informačný panel",
+      "reference": "Zdroj"
+    },
+    "webResults": {
+      "cached": "vo vyrovnávacej pamäti"
+    },
+    "imageLightbox": {
+      "copiedToast": "URL adresa obrázka bola skopírovaná do schránky",
+      "imageUnavailable": "Obrázok nie je k dispozícii",
+      "copyImageLink": "Kopírovať odkaz na obrázok",
+      "directImage": "Priamy obrázok",
+      "visitWebsite": "Navštíviť webovú stránku"
+    },
+    "history": {
+      "title": "História vyhľadávania a aktivity",
+      "clearHistory": "Vymazať históriu",
+      "searchPlaceholder": "Hľadať dopyty a navštívené stránky...",
+      "all": "Všetko",
+      "searches": "Vyhľadávania",
+      "visitedSites": "Navštívené stránky",
+      "allCategories": "Všetky kategórie",
+      "web": "Web",
+      "images": "Obrázky",
+      "videos": "Videá",
+      "news": "Správy",
+      "loading": "Načítava sa história...",
+      "emptyTitle": "Zatiaľ žiadna história vyhľadávania ani aktivity",
+      "emptyDescription": "Vyhľadávania a otvorené výsledky z webu, obrázkov a videí sa tu budú bezpečne ukladať po dobu 30 dní.",
+      "startSearching": "Začať vyhľadávať",
+      "noMatches": "Aktuálnym filtrom nezodpovedajú žiadne záznamy histórie.",
+      "today": "Dnes",
+      "yesterday": "Včera",
+      "pastWeek": "Posledných 7 dní",
+      "older": "Staršie",
+      "visitedSiteFallback": "Navštívená stránka",
+      "fromSearch": "Z vyhľadávania:",
+      "deleteAria": "Odstrániť {name}",
+      "siteFallback": "stránka",
+      "clearDialogTitle": "Vymazať celú históriu?",
+      "clearDialogDescription": "Týmto sa natrvalo vymažú všetky vaše šifrované vyhľadávacie dopyty a aktivita na navštívených stránkach. Túto akciu nie je možné vrátiť späť.",
+      "cancel": "Zrušiť",
+      "clearEverything": "Vymazať všetko",
+      "loadErrorToast": "Nepodarilo sa načítať históriu vyhľadávania",
+      "removedToast": "Záznam z histórie bol odstránený",
+      "deleteErrorToast": "Nepodarilo sa odstrániť záznam z histórie",
+      "clearedToast": "Celá história bola vymazaná",
+      "clearErrorToast": "Nepodarilo sa vymazať históriu"
+    },
     "settings": {
-      "title": "Nastavenia Kiroshi",
-      "description": "Nakonfigurujte predvoľby pre Kiroshi.",
-      "empty": "Zatiaľ nie sú nakonfigurované žiadne špecifické nastavenia pre Kiroshi."
+      "searchHistory": "História vyhľadávania",
+      "recordHistory": "Zaznamenávať históriu vyhľadávania a aktivity (30 dní)",
+      "clearHistory": "Vymazať históriu",
+      "cancel": "Zrušiť",
+      "confirmClear": "Potvrdiť vymazanie",
+      "clearAllHistory": "Vymazať celú históriu",
+      "browserSearchEngine": "Vyhľadávač v prehliadači",
+      "searchUrlTemplate": "Šablóna URL vyhľadávania",
+      "copied": "Skopírované",
+      "copy": "Kopírovať",
+      "authNoteLabel": "Overenie totožnosti:",
+      "authNoteBefore": "Každá požiadavka musí byť overená. Vo vašom prehliadači sa automaticky použije prihlásená relácia Eleuthia. Pre externé skripty alebo volania API pridajte hlavičku ",
+      "authNoteOr": " alebo ",
+      "authNoteAfter": ".",
+      "historyEnabledToast": "História vyhľadávania bola zapnutá",
+      "historyPausedToast": "História vyhľadávania bola pozastavená",
+      "historyUpdateErrorToast": "Nepodarilo sa aktualizovať nastavenie histórie",
+      "historyClearedToast": "História vyhľadávania bola úplne vymazaná",
+      "historyClearErrorToast": "Nepodarilo sa vymazať históriu vyhľadávania",
+      "copiedToast": "Skopírované do schránky"
+    },
+    "defaults": {
+      "title": "Predvolené nastavenia vyhľadávania",
+      "defaultCategory": "Predvolená kategória",
+      "defaultLanguage": "Predvolený jazyk",
+      "safeSearch": "Bezpečné vyhľadávanie",
+      "defaultTimeRange": "Predvolené časové obdobie",
+      "imageProxy": "Použiť proxy obrázkov SearXNG",
+      "imageProxyDescription": "Smerovať externé obrázky a miniatúry cez vaše overené proxy SearXNG.",
+      "engines": "Vyhľadávacie moduly",
+      "plugins": "Rozšírenia SearXNG",
+      "reset": "Obnoviť",
+      "loadErrorToast": "Nepodarilo sa načítať predvolené nastavenia vyhľadávania",
+      "savedToast": "Predvolené nastavenia vyhľadávania boli uložené",
+      "saveErrorToast": "Nepodarilo sa uložiť predvolené nastavenia vyhľadávania"
+    },
+    "sidebar": {
+      "history": "História"
+    },
+    "search": {
+      "searchNotice": "Oznámenie vyhľadávania",
+      "didYouMean": "Mali ste na mysli:",
+      "noResultsTitle": "Pre výraz „{query}“ sa nenašli žiadne výsledky",
+      "noResultsHint": "Skúste iné kľúčové slová, upravte filtre bezpečného vyhľadávania alebo prepnite kategóriu.",
+      "loadingMore": "Načítavajú sa ďalšie výsledky...",
+      "endOfResults": "Koniec výsledkov vyhľadávania",
+      "tryAgain": "Skúsiť znova",
+      "loadMoreResults": "Načítať ďalšie výsledky"
     }
   }
 }

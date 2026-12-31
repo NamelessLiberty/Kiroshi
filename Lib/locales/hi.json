@@ -1,9 +1,179 @@
 {
   "kiroshi": {
+    "auth": {
+      "title": "Kiroshi में साइन इन करें",
+      "description": "वेब खोजने और अपने एन्क्रिप्ट किए गए इतिहास तक पहुँचने के लिए प्रमाणीकरण आवश्यक है।",
+      "signIn": "Eleuthia से साइन इन करें"
+    },
+    "home": {
+      "searchPlaceholder": "वेब, छवियाँ, वीडियो, कोड, समाचार खोजें..."
+    },
+    "searchInput": {
+      "placeholder": "वेब खोजें...",
+      "clearInput": "इनपुट साफ़ करें",
+      "search": "खोजें"
+    },
+    "resultsHeader": {
+      "homeTitle": "Kiroshi होम",
+      "searchPlaceholder": "वेब खोजें..."
+    },
+    "categoryTabs": {
+      "ariaLabel": "खोज श्रेणियाँ",
+      "general": "सामान्य",
+      "images": "छवियाँ",
+      "videos": "वीडियो",
+      "news": "समाचार",
+      "map": "मानचित्र",
+      "music": "संगीत",
+      "it": "IT",
+      "science": "विज्ञान",
+      "files": "फ़ाइलें",
+      "social_media": "सोशल"
+    },
+    "filterToolbar": {
+      "timeRanges": {
+        "anytime": "किसी भी समय",
+        "day": "पिछला दिन",
+        "week": "पिछला सप्ताह",
+        "month": "पिछला महीना",
+        "year": "पिछला वर्ष"
+      },
+      "languages": {
+        "auto": "स्वतः पहचानें",
+        "enUS": "अंग्रेज़ी (US)",
+        "jaJP": "जापानी (日本語)",
+        "deDE": "जर्मन (Deutsch)",
+        "frFR": "फ़्रेंच (Français)",
+        "esES": "स्पेनिश (Español)",
+        "zhCN": "चीनी (简体中文)",
+        "all": "सभी भाषाएँ"
+      },
+      "safeSearch": {
+        "fallback": "SafeSearch",
+        "off": "SafeSearch: बंद",
+        "moderate": "SafeSearch: मध्यम",
+        "strict": "SafeSearch: सख्त"
+      },
+      "resultsCount": "({count} परिणाम)",
+      "customRange": "कस्टम सीमा...",
+      "dateFrom": "प्रारंभ तिथि",
+      "dateTo": "अंतिम तिथि"
+    },
+    "advancedSearch": {
+      "button": "उन्नत",
+      "title": "उन्नत खोज",
+      "apply": "लागू करें",
+      "allWords": "ये सभी शब्द",
+      "exactPhrase": "सटीक वाक्यांश",
+      "excludeWords": "शब्द बाहर करें",
+      "site": "साइट या डोमेन",
+      "filetype": "फ़ाइल प्रकार",
+      "intitle": "शीर्षक में शब्द",
+      "inurl": "URL में शब्द"
+    },
+    "answersCard": {
+      "quickAnswer": "त्वरित उत्तर",
+      "copyAnswer": "उत्तर कॉपी करें",
+      "copiedToast": "त्वरित उत्तर क्लिपबोर्ड पर कॉपी किया गया"
+    },
+    "infobox": {
+      "knowledgePanel": "ज्ञान पैनल",
+      "reference": "संदर्भ"
+    },
+    "webResults": {
+      "cached": "कैश किया गया"
+    },
+    "imageLightbox": {
+      "copiedToast": "छवि URL क्लिपबोर्ड पर कॉपी किया गया",
+      "imageUnavailable": "छवि उपलब्ध नहीं है",
+      "copyImageLink": "छवि लिंक कॉपी करें",
+      "directImage": "सीधी छवि",
+      "visitWebsite": "वेबसाइट पर जाएँ"
+    },
+    "history": {
+      "title": "खोज और गतिविधि इतिहास",
+      "clearHistory": "इतिहास साफ़ करें",
+      "searchPlaceholder": "खोज क्वेरी और देखी गई साइटें खोजें...",
+      "all": "सभी",
+      "searches": "खोजें",
+      "visitedSites": "देखी गई साइटें",
+      "allCategories": "सभी श्रेणियाँ",
+      "web": "वेब",
+      "images": "छवियाँ",
+      "videos": "वीडियो",
+      "news": "समाचार",
+      "loading": "इतिहास लोड हो रहा है...",
+      "emptyTitle": "अभी तक कोई खोज या गतिविधि इतिहास नहीं है",
+      "emptyDescription": "वेब, छवियों और वीडियो में की गई खोजें और क्लिक किए गए परिणाम 30 दिनों तक यहाँ सुरक्षित रूप से व्यवस्थित रहेंगे।",
+      "startSearching": "खोजना शुरू करें",
+      "noMatches": "वर्तमान फ़िल्टर से कोई इतिहास रिकॉर्ड मेल नहीं खाता।",
+      "today": "आज",
+      "yesterday": "कल",
+      "pastWeek": "पिछले 7 दिन",
+      "older": "पुराना",
+      "visitedSiteFallback": "देखी गई साइट",
+      "fromSearch": "इस खोज से:",
+      "deleteAria": "{name} हटाएँ",
+      "siteFallback": "साइट",
+      "clearDialogTitle": "पूरा इतिहास साफ़ करें?",
+      "clearDialogDescription": "यह आपकी सभी एन्क्रिप्टेड खोज क्वेरी और देखी गई साइट गतिविधि को स्थायी रूप से हटा देगा। इसे पूर्ववत नहीं किया जा सकता।",
+      "cancel": "रद्द करें",
+      "clearEverything": "सब कुछ साफ़ करें",
+      "loadErrorToast": "खोज इतिहास लोड नहीं हो सका",
+      "removedToast": "इतिहास प्रविष्टि हटा दी गई",
+      "deleteErrorToast": "इतिहास आइटम हटाने में विफल",
+      "clearedToast": "सारा इतिहास साफ़ कर दिया गया",
+      "clearErrorToast": "इतिहास साफ़ करने में विफल"
+    },
     "settings": {
-      "title": "Kiroshi सेटिंग्स",
-      "description": "Kiroshi के लिए प्राथमिकताएं कॉन्फ़िगर करें।",
-      "empty": "अभी तक Kiroshi-विशिष्ट कोई सेटिंग कॉन्फ़िगर नहीं की गई है।"
+      "searchHistory": "खोज इतिहास",
+      "recordHistory": "खोज और गतिविधि इतिहास रिकॉर्ड करें (30 दिन)",
+      "clearHistory": "इतिहास साफ़ करें",
+      "cancel": "रद्द करें",
+      "confirmClear": "साफ़ करने की पुष्टि करें",
+      "clearAllHistory": "सारा इतिहास साफ़ करें",
+      "browserSearchEngine": "ब्राउज़र सर्च इंजन",
+      "searchUrlTemplate": "खोज URL टेम्प्लेट",
+      "copied": "कॉपी हो गया",
+      "copy": "कॉपी करें",
+      "authNoteLabel": "प्रमाणीकरण:",
+      "authNoteBefore": "प्रत्येक अनुरोध प्रमाणित होना चाहिए। आपके ब्राउज़र में, आपका Eleuthia लॉगिन सत्र स्वचालित रूप से उपयोग किया जाता है। बाहरी स्क्रिप्ट या API कॉल के लिए, ",
+      "authNoteOr": " या ",
+      "authNoteAfter": " हेडर पास करें।",
+      "historyEnabledToast": "खोज इतिहास सक्षम किया गया",
+      "historyPausedToast": "खोज इतिहास रोका गया",
+      "historyUpdateErrorToast": "इतिहास सेटिंग अपडेट करने में विफल",
+      "historyClearedToast": "खोज इतिहास पूरी तरह से साफ़ कर दिया गया",
+      "historyClearErrorToast": "खोज इतिहास साफ़ करने में विफल",
+      "copiedToast": "क्लिपबोर्ड पर कॉपी किया गया"
+    },
+    "defaults": {
+      "title": "खोज डिफ़ॉल्ट",
+      "defaultCategory": "डिफ़ॉल्ट श्रेणी",
+      "defaultLanguage": "डिफ़ॉल्ट भाषा",
+      "safeSearch": "SafeSearch",
+      "defaultTimeRange": "डिफ़ॉल्ट समय सीमा",
+      "imageProxy": "SearXNG छवि प्रॉक्सी का उपयोग करें",
+      "imageProxyDescription": "बाहरी छवियों और थंबनेल को अपने प्रमाणित SearXNG प्रॉक्सी के माध्यम से रूट करें।",
+      "engines": "सर्च इंजन",
+      "plugins": "SearXNG प्लगइन्स",
+      "reset": "रीसेट करें",
+      "loadErrorToast": "खोज डिफ़ॉल्ट लोड करने में विफल",
+      "savedToast": "खोज डिफ़ॉल्ट सहेजे गए",
+      "saveErrorToast": "खोज डिफ़ॉल्ट सहेजने में विफल"
+    },
+    "sidebar": {
+      "history": "इतिहास"
+    },
+    "search": {
+      "searchNotice": "खोज सूचना",
+      "didYouMean": "क्या आपका मतलब था:",
+      "noResultsTitle": "\"{query}\" के लिए कोई परिणाम नहीं मिला",
+      "noResultsHint": "अलग कीवर्ड आज़माएँ, SafeSearch फ़िल्टर समायोजित करें या श्रेणी बदलें।",
+      "loadingMore": "और परिणाम लोड हो रहे हैं...",
+      "endOfResults": "खोज परिणाम समाप्त हुए",
+      "tryAgain": "पुनः प्रयास करें",
+      "loadMoreResults": "और परिणाम लोड करें"
     }
   }
 }

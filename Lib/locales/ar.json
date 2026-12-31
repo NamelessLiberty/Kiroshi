@@ -1,9 +1,179 @@
 {
   "kiroshi": {
+    "auth": {
+      "title": "تسجيل الدخول إلى Kiroshi",
+      "description": "يلزم تسجيل الدخول للبحث في الويب والوصول إلى سجلك المشفر.",
+      "signIn": "تسجيل الدخول عبر Eleuthia"
+    },
+    "home": {
+      "searchPlaceholder": "ابحث في الويب والصور والفيديوهات والأكواد والأخبار..."
+    },
+    "searchInput": {
+      "placeholder": "ابحث في الويب...",
+      "clearInput": "مسح النص",
+      "search": "بحث"
+    },
+    "resultsHeader": {
+      "homeTitle": "رئيسية Kiroshi",
+      "searchPlaceholder": "ابحث في الويب..."
+    },
+    "categoryTabs": {
+      "ariaLabel": "فئات البحث",
+      "general": "عام",
+      "images": "صور",
+      "videos": "فيديو",
+      "news": "أخبار",
+      "map": "خريطة",
+      "music": "موسيقى",
+      "it": "تقنية",
+      "science": "علوم",
+      "files": "ملفات",
+      "social_media": "اجتماعي"
+    },
+    "filterToolbar": {
+      "timeRanges": {
+        "anytime": "في أي وقت",
+        "day": "آخر يوم",
+        "week": "آخر أسبوع",
+        "month": "آخر شهر",
+        "year": "آخر سنة"
+      },
+      "languages": {
+        "auto": "كشف تلقائي",
+        "enUS": "الإنجليزية (الولايات المتحدة)",
+        "jaJP": "اليابانية (日本語)",
+        "deDE": "الألمانية (Deutsch)",
+        "frFR": "الفرنسية (Français)",
+        "esES": "الإسبانية (Español)",
+        "zhCN": "الصينية (简体中文)",
+        "all": "جميع اللغات"
+      },
+      "safeSearch": {
+        "fallback": "البحث الآمن",
+        "off": "البحث الآمن: متوقف",
+        "moderate": "البحث الآمن: متوسط",
+        "strict": "البحث الآمن: صارم"
+      },
+      "resultsCount": "({count} نتيجة)",
+      "customRange": "نطاق مخصص...",
+      "dateFrom": "من تاريخ",
+      "dateTo": "إلى تاريخ"
+    },
+    "advancedSearch": {
+      "button": "متقدم",
+      "title": "بحث متقدم",
+      "apply": "تطبيق",
+      "allWords": "جميع هذه الكلمات",
+      "exactPhrase": "عبارة مطابقة تمامًا",
+      "excludeWords": "استبعاد كلمات",
+      "site": "الموقع أو النطاق",
+      "filetype": "نوع الملف",
+      "intitle": "كلمات في العنوان",
+      "inurl": "كلمات في الرابط"
+    },
+    "answersCard": {
+      "quickAnswer": "إجابة سريعة",
+      "copyAnswer": "نسخ الإجابة",
+      "copiedToast": "تم نسخ الإجابة السريعة إلى الحافظة"
+    },
+    "infobox": {
+      "knowledgePanel": "لوحة المعرفة",
+      "reference": "مرجع"
+    },
+    "webResults": {
+      "cached": "مخبأة"
+    },
+    "imageLightbox": {
+      "copiedToast": "تم نسخ رابط الصورة إلى الحافظة",
+      "imageUnavailable": "الصورة غير متوفرة",
+      "copyImageLink": "نسخ رابط الصورة",
+      "directImage": "الصورة المباشرة",
+      "visitWebsite": "زيارة الموقع"
+    },
+    "history": {
+      "title": "سجل البحث والنشاط",
+      "clearHistory": "مسح السجل",
+      "searchPlaceholder": "ابحث في الاستعلامات والمواقع التي تمت زيارتها...",
+      "all": "الكل",
+      "searches": "عمليات البحث",
+      "visitedSites": "المواقع المزارة",
+      "allCategories": "جميع الفئات",
+      "web": "ويب",
+      "images": "صور",
+      "videos": "فيديو",
+      "news": "أخبار",
+      "loading": "جارٍ تحميل السجل...",
+      "emptyTitle": "لا يوجد سجل بحث أو نشاط بعد",
+      "emptyDescription": "ستُنظّم عمليات البحث والنتائج التي تنقر عليها عبر الويب والصور والفيديوهات هنا بأمان لمدة 30 يومًا.",
+      "startSearching": "ابدأ البحث",
+      "noMatches": "لا توجد سجلات تطابق عوامل التصفية الحالية.",
+      "today": "اليوم",
+      "yesterday": "أمس",
+      "pastWeek": "آخر 7 أيام",
+      "older": "أقدم",
+      "visitedSiteFallback": "موقع تمت زيارته",
+      "fromSearch": "من بحث:",
+      "deleteAria": "حذف {name}",
+      "siteFallback": "موقع",
+      "clearDialogTitle": "هل تريد مسح السجل بالكامل؟",
+      "clearDialogDescription": "سيؤدي هذا إلى حذف جميع استعلامات البحث المشفرة ونشاط المواقع التي تمت زيارتها نهائيًا. لا يمكن التراجع عن هذا الإجراء.",
+      "cancel": "إلغاء",
+      "clearEverything": "مسح الكل",
+      "loadErrorToast": "تعذر تحميل سجل البحث",
+      "removedToast": "تمت إزالة العنصر من السجل",
+      "deleteErrorToast": "فشل حذف العنصر من السجل",
+      "clearedToast": "تم مسح السجل بالكامل",
+      "clearErrorToast": "فشل مسح السجل"
+    },
     "settings": {
-      "title": "إعدادات Kiroshi",
-      "description": "ضبط تفضيلات Kiroshi.",
-      "empty": "لم يتم ضبط إعدادات خاصة بـ Kiroshi بعد."
+      "searchHistory": "سجل البحث",
+      "recordHistory": "تسجيل البحث والنشاط (30 يومًا)",
+      "clearHistory": "مسح السجل",
+      "cancel": "إلغاء",
+      "confirmClear": "تأكيد المسح",
+      "clearAllHistory": "مسح السجل بالكامل",
+      "browserSearchEngine": "محرك بحث المتصفح",
+      "searchUrlTemplate": "قالب رابط البحث",
+      "copied": "تم النسخ",
+      "copy": "نسخ",
+      "authNoteLabel": "المصادقة:",
+      "authNoteBefore": "يجب أن يكون كل طلب مصادقًا عليه. في متصفحك، تُستخدم جلسة تسجيل الدخول إلى Eleuthia تلقائيًا. للسكربتات الخارجية أو طلبات واجهة برمجة التطبيقات، مرّر ترويسة ",
+      "authNoteOr": " أو ",
+      "authNoteAfter": ".",
+      "historyEnabledToast": "تم تفعيل سجل البحث",
+      "historyPausedToast": "تم إيقاف سجل البحث مؤقتًا",
+      "historyUpdateErrorToast": "فشل تحديث إعداد السجل",
+      "historyClearedToast": "تم مسح سجل البحث بالكامل",
+      "historyClearErrorToast": "فشل مسح سجل البحث",
+      "copiedToast": "تم النسخ إلى الحافظة"
+    },
+    "defaults": {
+      "title": "الإعدادات الافتراضية للبحث",
+      "defaultCategory": "الفئة الافتراضية",
+      "defaultLanguage": "اللغة الافتراضية",
+      "safeSearch": "البحث الآمن",
+      "defaultTimeRange": "النطاق الزمني الافتراضي",
+      "imageProxy": "استخدام وكيل صور SearXNG",
+      "imageProxyDescription": "توجيه الصور الخارجية والصور المصغرة عبر وكيل SearXNG المصادق عليه.",
+      "engines": "محركات البحث",
+      "plugins": "إضافات SearXNG",
+      "reset": "إعادة تعيين",
+      "loadErrorToast": "فشل تحميل الإعدادات الافتراضية للبحث",
+      "savedToast": "تم حفظ الإعدادات الافتراضية للبحث",
+      "saveErrorToast": "فشل حفظ الإعدادات الافتراضية للبحث"
+    },
+    "sidebar": {
+      "history": "السجل"
+    },
+    "search": {
+      "searchNotice": "إشعار بحث",
+      "didYouMean": "هل تقصد:",
+      "noResultsTitle": "لم يتم العثور على نتائج لـ \"{query}\"",
+      "noResultsHint": "جرّب كلمات مفتاحية مختلفة، أو عدّل فلاتر البحث الآمن، أو بدّل الفئة.",
+      "loadingMore": "جارٍ تحميل المزيد من النتائج...",
+      "endOfResults": "نهاية نتائج البحث",
+      "tryAgain": "إعادة المحاولة",
+      "loadMoreResults": "تحميل المزيد من النتائج"
     }
   }
 }

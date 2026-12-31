@@ -1,9 +1,179 @@
 {
   "kiroshi": {
+    "auth": {
+      "title": "Shiga cikin Kiroshi",
+      "description": "Ana buƙatar tantancewa don bincika yanar gizo da samun damar tarihinka da aka ɓoye.",
+      "signIn": "Shiga ta Eleuthia"
+    },
+    "home": {
+      "searchPlaceholder": "Bincika yanar gizo, hotuna, bidiyo, lamba, labarai..."
+    },
+    "searchInput": {
+      "placeholder": "Bincika yanar gizo...",
+      "clearInput": "Share rubutu",
+      "search": "Bincika"
+    },
+    "resultsHeader": {
+      "homeTitle": "Gidan Kiroshi",
+      "searchPlaceholder": "Bincika yanar gizo..."
+    },
+    "categoryTabs": {
+      "ariaLabel": "Rukunonin bincike",
+      "general": "Gabaɗaya",
+      "images": "Hotuna",
+      "videos": "Bidiyo",
+      "news": "Labarai",
+      "map": "Taswira",
+      "music": "Kiɗa",
+      "it": "IT",
+      "science": "Kimiyya",
+      "files": "Fayiloli",
+      "social_media": "Sada zumunta"
+    },
+    "filterToolbar": {
+      "timeRanges": {
+        "anytime": "Kowane lokaci",
+        "day": "Rana da ta wuce",
+        "week": "Mako da ya wuce",
+        "month": "Wata da ya wuce",
+        "year": "Shekara da ta wuce"
+      },
+      "languages": {
+        "auto": "Gano ta atomatik",
+        "enUS": "Turanci (US)",
+        "jaJP": "Jafananci (日本語)",
+        "deDE": "Jamusanci (Deutsch)",
+        "frFR": "Faransanci (Français)",
+        "esES": "Sifaniyanci (Español)",
+        "zhCN": "Sinanci (简体中文)",
+        "all": "Duk harsuna"
+      },
+      "safeSearch": {
+        "fallback": "SafeSearch",
+        "off": "SafeSearch: Kashe",
+        "moderate": "SafeSearch: Matsakaici",
+        "strict": "SafeSearch: Mai tsauri"
+      },
+      "resultsCount": "(sakamako {count})",
+      "customRange": "Keɓaɓɓen lokaci...",
+      "dateFrom": "Daga ranar",
+      "dateTo": "Zuwa ranar"
+    },
+    "advancedSearch": {
+      "button": "Na ci gaba",
+      "title": "Bincike na ci gaba",
+      "apply": "Aiwatar",
+      "allWords": "Duk waɗannan kalmomin",
+      "exactPhrase": "Madaidaiciyar jimla",
+      "excludeWords": "Cire kalmomi",
+      "site": "Shafi ko yanki",
+      "filetype": "Nau'in fayil",
+      "intitle": "Kalmomi a cikin take",
+      "inurl": "Kalmomi a cikin URL"
+    },
+    "answersCard": {
+      "quickAnswer": "Amsa mai sauri",
+      "copyAnswer": "Kwafi amsa",
+      "copiedToast": "An kwafi amsa mai sauri zuwa allon allo"
+    },
+    "infobox": {
+      "knowledgePanel": "Fanelin ilimi",
+      "reference": "Madogara"
+    },
+    "webResults": {
+      "cached": "a ajiya"
+    },
+    "imageLightbox": {
+      "copiedToast": "An kwafi adireshin hoto zuwa allon allo",
+      "imageUnavailable": "Babu hoto",
+      "copyImageLink": "Kwafi hanyar haɗin hoto",
+      "directImage": "Hoto kai tsaye",
+      "visitWebsite": "Ziyarci gidan yanar gizo"
+    },
+    "history": {
+      "title": "Tarihin Bincike da Ayyuka",
+      "clearHistory": "Share tarihi",
+      "searchPlaceholder": "Nemi tambayoyi da shafukan da aka ziyarta...",
+      "all": "Duka",
+      "searches": "Bincike",
+      "visitedSites": "Shafukan da aka ziyarta",
+      "allCategories": "Duk rukunoni",
+      "web": "Yanar gizo",
+      "images": "Hotuna",
+      "videos": "Bidiyo",
+      "news": "Labarai",
+      "loading": "Ana loda tarihi...",
+      "emptyTitle": "Babu tarihin bincike ko ayyuka tukuna",
+      "emptyDescription": "Za a tsara bincike da sakamakon da aka danna a yanar gizo, hotuna da bidiyo cikin aminci a nan har na kwanaki 30.",
+      "startSearching": "Fara bincike",
+      "noMatches": "Babu bayanan tarihi da suka dace da matatun yanzu.",
+      "today": "Yau",
+      "yesterday": "Jiya",
+      "pastWeek": "Kwanaki 7 da suka wuce",
+      "older": "Mafi tsufa",
+      "visitedSiteFallback": "Shafin da aka ziyarta",
+      "fromSearch": "Daga binciken:",
+      "deleteAria": "Goge {name}",
+      "siteFallback": "shafi",
+      "clearDialogTitle": "A share dukkan tarihi?",
+      "clearDialogDescription": "Wannan zai goge duk tambayoyin bincikenka da aka ɓoye da ayyukan shafukan da aka ziyarta har abada. Ba za a iya dawo da wannan ba.",
+      "cancel": "Soke",
+      "clearEverything": "Share komai",
+      "loadErrorToast": "Ba a iya loda tarihin bincike ba",
+      "removedToast": "An cire abin tarihi",
+      "deleteErrorToast": "An kasa goge abin tarihi",
+      "clearedToast": "An share dukkan tarihi",
+      "clearErrorToast": "An kasa share tarihi"
+    },
     "settings": {
-      "title": "Saitunan Kiroshi",
-      "description": "Saita zaɓuɓɓuka don Kiroshi.",
-      "empty": "Ba a saita saitunan Kiroshi na musamman ba tukuna."
+      "searchHistory": "Tarihin Bincike",
+      "recordHistory": "Yi rikodin tarihin bincike da ayyuka (kwanaki 30)",
+      "clearHistory": "Share tarihi",
+      "cancel": "Soke",
+      "confirmClear": "Tabbatar da sharewa",
+      "clearAllHistory": "Share dukkan tarihi",
+      "browserSearchEngine": "Injin bincike na burauza",
+      "searchUrlTemplate": "Samfurin URL na bincike",
+      "copied": "An kwafi",
+      "copy": "Kwafi",
+      "authNoteLabel": "Tantancewa:",
+      "authNoteBefore": "Dole ne a tantance kowace buƙata. A cikin burauzarka, ana amfani da zaman shigarka na Eleuthia ta atomatik. Don rubutun waje ko kiran API, aika header ",
+      "authNoteOr": " ko ",
+      "authNoteAfter": ".",
+      "historyEnabledToast": "An kunna tarihin bincike",
+      "historyPausedToast": "An dakatar da tarihin bincike",
+      "historyUpdateErrorToast": "An kasa sabunta saitin tarihi",
+      "historyClearedToast": "An share tarihin bincike gaba ɗaya",
+      "historyClearErrorToast": "An kasa share tarihin bincike",
+      "copiedToast": "An kwafi zuwa allon allo"
+    },
+    "defaults": {
+      "title": "Saitunan asali na bincike",
+      "defaultCategory": "Rukuni na asali",
+      "defaultLanguage": "Harshe na asali",
+      "safeSearch": "SafeSearch",
+      "defaultTimeRange": "Kewayon lokaci na asali",
+      "imageProxy": "Yi amfani da proksin hoto na SearXNG",
+      "imageProxyDescription": "Karkatar da hotunan waje da ƙananan hotuna ta cikin proksin SearXNG da aka tantance.",
+      "engines": "Injunan bincike",
+      "plugins": "Ƙarin manhajoji na SearXNG",
+      "reset": "Sake saita",
+      "loadErrorToast": "An kasa loda saitunan asali na bincike",
+      "savedToast": "An ajiye saitunan asali na bincike",
+      "saveErrorToast": "An kasa ajiye saitunan asali na bincike"
+    },
+    "sidebar": {
+      "history": "Tarihi"
+    },
+    "search": {
+      "searchNotice": "Sanarwar bincike",
+      "didYouMean": "Kana nufin:",
+      "noResultsTitle": "Ba a sami sakamako don \"{query}\" ba",
+      "noResultsHint": "Gwada wasu kalmomin bincike, gyara matatun SafeSearch, ko canja rukuni.",
+      "loadingMore": "Ana loda ƙarin sakamako...",
+      "endOfResults": "Ƙarshen sakamakon bincike",
+      "tryAgain": "Sake gwadawa",
+      "loadMoreResults": "Loda ƙarin sakamako"
     }
   }
 }

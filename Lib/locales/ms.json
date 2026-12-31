@@ -1,9 +1,179 @@
 {
   "kiroshi": {
+    "auth": {
+      "title": "Log masuk ke Kiroshi",
+      "description": "Pengesahan diperlukan untuk mencari di web dan mengakses sejarah disulitkan anda.",
+      "signIn": "Log masuk dengan Eleuthia"
+    },
+    "home": {
+      "searchPlaceholder": "Cari web, imej, video, kod, berita..."
+    },
+    "searchInput": {
+      "placeholder": "Cari web...",
+      "clearInput": "Kosongkan input",
+      "search": "Cari"
+    },
+    "resultsHeader": {
+      "homeTitle": "Laman Utama Kiroshi",
+      "searchPlaceholder": "Cari web..."
+    },
+    "categoryTabs": {
+      "ariaLabel": "Kategori carian",
+      "general": "Umum",
+      "images": "Imej",
+      "videos": "Video",
+      "news": "Berita",
+      "map": "Peta",
+      "music": "Muzik",
+      "it": "IT",
+      "science": "Sains",
+      "files": "Fail",
+      "social_media": "Sosial"
+    },
+    "filterToolbar": {
+      "timeRanges": {
+        "anytime": "Bila-bila masa",
+        "day": "24 jam lalu",
+        "week": "Minggu lalu",
+        "month": "Bulan lalu",
+        "year": "Tahun lalu"
+      },
+      "languages": {
+        "auto": "Kesan automatik",
+        "enUS": "Inggeris (US)",
+        "jaJP": "Jepun (日本語)",
+        "deDE": "Jerman (Deutsch)",
+        "frFR": "Perancis (Français)",
+        "esES": "Sepanyol (Español)",
+        "zhCN": "Cina (简体中文)",
+        "all": "Semua Bahasa"
+      },
+      "safeSearch": {
+        "fallback": "SafeSearch",
+        "off": "SafeSearch: Dimatikan",
+        "moderate": "SafeSearch: Sederhana",
+        "strict": "SafeSearch: Ketat"
+      },
+      "resultsCount": "({count} hasil)",
+      "customRange": "Julat tersuai...",
+      "dateFrom": "Dari tarikh",
+      "dateTo": "Hingga tarikh"
+    },
+    "advancedSearch": {
+      "button": "Lanjutan",
+      "title": "Carian Lanjutan",
+      "apply": "Gunakan",
+      "allWords": "Semua perkataan ini",
+      "exactPhrase": "Frasa tepat",
+      "excludeWords": "Kecualikan perkataan",
+      "site": "Laman web atau domain",
+      "filetype": "Jenis fail",
+      "intitle": "Perkataan dalam tajuk",
+      "inurl": "Perkataan dalam URL"
+    },
+    "answersCard": {
+      "quickAnswer": "Jawapan Pantas",
+      "copyAnswer": "Salin jawapan",
+      "copiedToast": "Jawapan pantas disalin ke papan keratan"
+    },
+    "infobox": {
+      "knowledgePanel": "Panel Pengetahuan",
+      "reference": "Rujukan"
+    },
+    "webResults": {
+      "cached": "dicache"
+    },
+    "imageLightbox": {
+      "copiedToast": "URL imej disalin ke papan keratan",
+      "imageUnavailable": "Imej tidak tersedia",
+      "copyImageLink": "Salin Pautan Imej",
+      "directImage": "Imej Terus",
+      "visitWebsite": "Lawati Laman Web"
+    },
+    "history": {
+      "title": "Sejarah Carian & Aktiviti",
+      "clearHistory": "Kosongkan Sejarah",
+      "searchPlaceholder": "Cari pertanyaan dan laman yang dilawati...",
+      "all": "Semua",
+      "searches": "Carian",
+      "visitedSites": "Laman Dilawati",
+      "allCategories": "Semua Kategori",
+      "web": "Web",
+      "images": "Imej",
+      "videos": "Video",
+      "news": "Berita",
+      "loading": "Memuatkan sejarah...",
+      "emptyTitle": "Tiada sejarah carian atau aktiviti lagi",
+      "emptyDescription": "Carian dan hasil yang diklik merentas web, imej dan video akan disusun dengan selamat di sini selama 30 hari.",
+      "startSearching": "Mula Mencari",
+      "noMatches": "Tiada rekod sejarah yang sepadan dengan penapis semasa.",
+      "today": "Hari ini",
+      "yesterday": "Semalam",
+      "pastWeek": "7 Hari Lalu",
+      "older": "Lebih lama",
+      "visitedSiteFallback": "Laman yang Dilawati",
+      "fromSearch": "Daripada carian:",
+      "deleteAria": "Padam {name}",
+      "siteFallback": "laman",
+      "clearDialogTitle": "Kosongkan seluruh sejarah?",
+      "clearDialogDescription": "Ini akan memadamkan semua pertanyaan carian disulitkan dan aktiviti laman yang dilawati anda secara kekal. Tindakan ini tidak boleh dibuat asal.",
+      "cancel": "Batal",
+      "clearEverything": "Kosongkan Semuanya",
+      "loadErrorToast": "Tidak dapat memuatkan sejarah carian",
+      "removedToast": "Entri sejarah dipadam",
+      "deleteErrorToast": "Gagal memadam item sejarah",
+      "clearedToast": "Semua sejarah dikosongkan",
+      "clearErrorToast": "Gagal mengosongkan sejarah"
+    },
     "settings": {
-      "title": "Tetapan Kiroshi",
-      "description": "Konfigurasikan keutamaan untuk Kiroshi.",
-      "empty": "Tiada tetapan khusus Kiroshi dikonfigurasikan lagi."
+      "searchHistory": "Sejarah Carian",
+      "recordHistory": "Rekod Sejarah Carian & Aktiviti (30 hari)",
+      "clearHistory": "Kosongkan Sejarah",
+      "cancel": "Batal",
+      "confirmClear": "Sahkan Kosongkan",
+      "clearAllHistory": "Kosongkan Semua Sejarah",
+      "browserSearchEngine": "Enjin Carian Pelayar",
+      "searchUrlTemplate": "Templat URL Carian",
+      "copied": "Disalin",
+      "copy": "Salin",
+      "authNoteLabel": "Pengesahan:",
+      "authNoteBefore": "Setiap permintaan mesti disahkan. Dalam pelayar anda, sesi log masuk Eleuthia anda digunakan secara automatik. Untuk skrip luaran atau panggilan API, sertakan pengepala ",
+      "authNoteOr": " atau ",
+      "authNoteAfter": ".",
+      "historyEnabledToast": "Sejarah carian didayakan",
+      "historyPausedToast": "Sejarah carian dijeda",
+      "historyUpdateErrorToast": "Gagal mengemas kini tetapan sejarah",
+      "historyClearedToast": "Sejarah carian dikosongkan sepenuhnya",
+      "historyClearErrorToast": "Gagal mengosongkan sejarah carian",
+      "copiedToast": "Disalin ke papan keratan"
+    },
+    "defaults": {
+      "title": "Lalai Carian",
+      "defaultCategory": "Kategori Lalai",
+      "defaultLanguage": "Bahasa Lalai",
+      "safeSearch": "SafeSearch",
+      "defaultTimeRange": "Julat Masa Lalai",
+      "imageProxy": "Gunakan Proksi Imej SearXNG",
+      "imageProxyDescription": "Halakan imej dan lakaran kecil luaran melalui proksi SearXNG yang disahkan anda.",
+      "engines": "Enjin Carian",
+      "plugins": "Pemalam SearXNG",
+      "reset": "Tetapkan Semula",
+      "loadErrorToast": "Gagal memuatkan lalai carian",
+      "savedToast": "Lalai carian disimpan",
+      "saveErrorToast": "Gagal menyimpan lalai carian"
+    },
+    "sidebar": {
+      "history": "Sejarah"
+    },
+    "search": {
+      "searchNotice": "Notis Carian",
+      "didYouMean": "Adakah anda bermaksud:",
+      "noResultsTitle": "Tiada hasil ditemui untuk \"{query}\"",
+      "noResultsHint": "Cuba kata kunci lain, laraskan penapis SafeSearch atau tukar kategori.",
+      "loadingMore": "Memuatkan lebih banyak hasil...",
+      "endOfResults": "Tamat hasil carian",
+      "tryAgain": "Cuba Lagi",
+      "loadMoreResults": "Muatkan lebih banyak hasil"
     }
   }
 }

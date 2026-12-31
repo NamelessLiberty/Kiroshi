@@ -17,9 +17,9 @@ import type {
 } from '@prisma/orm-mongo/contract-types';
 
 export type StorageHash =
-  StorageHashBase<'a7d461c515d639c6fb0be1e45b31da090c0faedce0919ef40fa41c1f36250097'>;
+  StorageHashBase<'86680d5f44dbd66603a4cf360378b11a1d74982caefa2b39b3b5aefc2d33a34d'>;
 export type ExecutionHash =
-  ExecutionHashBase<'d868e1dfa7ab4156bb69eb70a9611aefd87fc838c3f852daed145cbf98a1ebee'>;
+  ExecutionHashBase<'78316e6d18f9a4afdacf1bd2eb912303720fbbf4c58f75508607cca509fdf46d'>;
 export type ProfileHash =
   ProfileHashBase<'67feb08173c52ded68d78fc12ab21d028c4bb9a0b90d162f518e67a8bad4c589'>;
 
@@ -46,19 +46,38 @@ export type FieldInputTypes = FieldTypesFromDomain<
 >;
 
 export namespace Models {
-  export type unbound_Items = {
-    createdAt: FieldOutputTypes['unbound']['Items']['createdAt'];
-    id: FieldOutputTypes['unbound']['Items']['id'];
-    name: FieldOutputTypes['unbound']['Items']['name'];
-    ownerId: FieldOutputTypes['unbound']['Items']['ownerId'];
-    updatedAt: FieldOutputTypes['unbound']['Items']['updatedAt'];
+  export type unbound_KiroshiUserSettings = {
+    createdAt: FieldOutputTypes['unbound']['KiroshiUserSettings']['createdAt'];
+    defaultCategory: FieldOutputTypes['unbound']['KiroshiUserSettings']['defaultCategory'];
+    defaultLanguage: FieldOutputTypes['unbound']['KiroshiUserSettings']['defaultLanguage'];
+    defaultSafeSearch: FieldOutputTypes['unbound']['KiroshiUserSettings']['defaultSafeSearch'];
+    defaultTimeRange: FieldOutputTypes['unbound']['KiroshiUserSettings']['defaultTimeRange'];
+    disabledEngines: FieldOutputTypes['unbound']['KiroshiUserSettings']['disabledEngines'];
+    disabledPlugins: FieldOutputTypes['unbound']['KiroshiUserSettings']['disabledPlugins'];
+    enabledEngines: FieldOutputTypes['unbound']['KiroshiUserSettings']['enabledEngines'];
+    enabledPlugins: FieldOutputTypes['unbound']['KiroshiUserSettings']['enabledPlugins'];
+    historyEnabled: FieldOutputTypes['unbound']['KiroshiUserSettings']['historyEnabled'];
+    id: FieldOutputTypes['unbound']['KiroshiUserSettings']['id'];
+    imageProxyEnabled: FieldOutputTypes['unbound']['KiroshiUserSettings']['imageProxyEnabled'];
+    updatedAt: FieldOutputTypes['unbound']['KiroshiUserSettings']['updatedAt'];
+    userId: FieldOutputTypes['unbound']['KiroshiUserSettings']['userId'];
+    readonly [RelationKeys]?: never;
+  };
+  export type unbound_SearchHistory = {
+    category: FieldOutputTypes['unbound']['SearchHistory']['category'];
+    createdAt: FieldOutputTypes['unbound']['SearchHistory']['createdAt'];
+    encryptedPayload: FieldOutputTypes['unbound']['SearchHistory']['encryptedPayload'];
+    id: FieldOutputTypes['unbound']['SearchHistory']['id'];
+    type: FieldOutputTypes['unbound']['SearchHistory']['type'];
+    userId: FieldOutputTypes['unbound']['SearchHistory']['userId'];
     readonly [RelationKeys]?: never;
   };
 }
 
 export declare const models: {
   unbound: {
-    Items: Models.unbound_Items;
+    KiroshiUserSettings: Models.unbound_KiroshiUserSettings;
+    SearchHistory: Models.unbound_SearchHistory;
   };
 };
 
@@ -72,12 +91,13 @@ type ContractBase = Omit<
         readonly kind: 'mongo-database';
         readonly entries: {
           readonly collection: {
-            readonly items: {
+            readonly kiroshi_user_settings: {
               readonly indexes: readonly [
                 {
-                  readonly keys: readonly [{ readonly direction: 1; readonly field: 'ownerId' }];
+                  readonly keys: readonly [{ readonly direction: 1; readonly field: 'userId' }];
                   readonly kind: 'mongo-index';
-                  readonly name: 'ownerId_1';
+                  readonly name: 'userId_1';
+                  readonly unique: true;
                 },
               ];
               readonly kind: 'mongo-collection';
@@ -88,11 +108,126 @@ type ContractBase = Omit<
                   readonly properties: {
                     readonly _id: { readonly bsonType: 'string' };
                     readonly createdAt: { readonly bsonType: 'date' };
-                    readonly name: { readonly bsonType: 'string' };
-                    readonly ownerId: { readonly bsonType: 'string' };
+                    readonly defaultCategory: { readonly bsonType: 'string' };
+                    readonly defaultLanguage: { readonly bsonType: 'string' };
+                    readonly defaultSafeSearch: { readonly bsonType: 'string' };
+                    readonly defaultTimeRange: { readonly bsonType: 'string' };
+                    readonly disabledEngines: {
+                      readonly bsonType: readonly [
+                        'object',
+                        'array',
+                        'string',
+                        'double',
+                        'int',
+                        'long',
+                        'bool',
+                        'null',
+                      ];
+                    };
+                    readonly disabledPlugins: {
+                      readonly bsonType: readonly [
+                        'object',
+                        'array',
+                        'string',
+                        'double',
+                        'int',
+                        'long',
+                        'bool',
+                        'null',
+                      ];
+                    };
+                    readonly enabledEngines: {
+                      readonly bsonType: readonly [
+                        'object',
+                        'array',
+                        'string',
+                        'double',
+                        'int',
+                        'long',
+                        'bool',
+                        'null',
+                      ];
+                    };
+                    readonly enabledPlugins: {
+                      readonly bsonType: readonly [
+                        'object',
+                        'array',
+                        'string',
+                        'double',
+                        'int',
+                        'long',
+                        'bool',
+                        'null',
+                      ];
+                    };
+                    readonly historyEnabled: { readonly bsonType: 'bool' };
+                    readonly imageProxyEnabled: { readonly bsonType: 'bool' };
                     readonly updatedAt: { readonly bsonType: 'date' };
+                    readonly userId: { readonly bsonType: 'string' };
                   };
-                  readonly required: readonly ['_id', 'createdAt', 'name', 'ownerId', 'updatedAt'];
+                  readonly required: readonly [
+                    '_id',
+                    'createdAt',
+                    'defaultCategory',
+                    'defaultLanguage',
+                    'defaultSafeSearch',
+                    'defaultTimeRange',
+                    'disabledEngines',
+                    'disabledPlugins',
+                    'enabledEngines',
+                    'enabledPlugins',
+                    'historyEnabled',
+                    'imageProxyEnabled',
+                    'updatedAt',
+                    'userId',
+                  ];
+                };
+                readonly kind: 'mongo-validator';
+                readonly validationAction: 'error';
+                readonly validationLevel: 'strict';
+              };
+            };
+            readonly search_history: {
+              readonly indexes: readonly [
+                {
+                  readonly keys: readonly [
+                    { readonly direction: 1; readonly field: 'userId' },
+                    { readonly direction: 1; readonly field: 'createdAt' },
+                  ];
+                  readonly kind: 'mongo-index';
+                  readonly name: 'userId_1_createdAt_1';
+                },
+                {
+                  readonly keys: readonly [
+                    { readonly direction: 1; readonly field: 'userId' },
+                    { readonly direction: 1; readonly field: 'type' },
+                    { readonly direction: 1; readonly field: 'createdAt' },
+                  ];
+                  readonly kind: 'mongo-index';
+                  readonly name: 'userId_1_type_1_createdAt_1';
+                },
+              ];
+              readonly kind: 'mongo-collection';
+              readonly validator: {
+                readonly jsonSchema: {
+                  readonly additionalProperties: false;
+                  readonly bsonType: 'object';
+                  readonly properties: {
+                    readonly _id: { readonly bsonType: 'string' };
+                    readonly category: { readonly bsonType: 'string' };
+                    readonly createdAt: { readonly bsonType: 'date' };
+                    readonly encryptedPayload: { readonly bsonType: 'string' };
+                    readonly type: { readonly bsonType: 'string' };
+                    readonly userId: { readonly bsonType: 'string' };
+                  };
+                  readonly required: readonly [
+                    '_id',
+                    'category',
+                    'createdAt',
+                    'encryptedPayload',
+                    'type',
+                    'userId',
+                  ];
                 };
                 readonly kind: 'mongo-validator';
                 readonly validationAction: 'error';
@@ -110,44 +245,136 @@ type ContractBase = Omit<
   readonly target: 'mongo';
   readonly targetFamily: 'mongo';
   readonly roots: {
-    readonly items: { readonly namespace: 'unbound' & NamespaceId; readonly model: 'Items' };
+    readonly kiroshi_user_settings: {
+      readonly namespace: 'unbound' & NamespaceId;
+      readonly model: 'KiroshiUserSettings';
+    };
+    readonly search_history: {
+      readonly namespace: 'unbound' & NamespaceId;
+      readonly model: 'SearchHistory';
+    };
   };
   readonly domain: {
     readonly namespaces: {
       readonly unbound: {
         readonly models: {
-          readonly Items: {
+          readonly KiroshiUserSettings: {
             readonly fields: {
               readonly createdAt: {
                 readonly nullable: false;
                 readonly type: { readonly kind: 'scalar'; readonly codecId: 'mongo/date@1' };
               };
+              readonly defaultCategory: {
+                readonly nullable: false;
+                readonly type: { readonly kind: 'scalar'; readonly codecId: 'mongo/string@1' };
+              };
+              readonly defaultLanguage: {
+                readonly nullable: false;
+                readonly type: { readonly kind: 'scalar'; readonly codecId: 'mongo/string@1' };
+              };
+              readonly defaultSafeSearch: {
+                readonly nullable: false;
+                readonly type: { readonly kind: 'scalar'; readonly codecId: 'mongo/string@1' };
+              };
+              readonly defaultTimeRange: {
+                readonly nullable: false;
+                readonly type: { readonly kind: 'scalar'; readonly codecId: 'mongo/string@1' };
+              };
+              readonly disabledEngines: {
+                readonly nullable: false;
+                readonly type: { readonly kind: 'scalar'; readonly codecId: 'mongo/json@1' };
+              };
+              readonly disabledPlugins: {
+                readonly nullable: false;
+                readonly type: { readonly kind: 'scalar'; readonly codecId: 'mongo/json@1' };
+              };
+              readonly enabledEngines: {
+                readonly nullable: false;
+                readonly type: { readonly kind: 'scalar'; readonly codecId: 'mongo/json@1' };
+              };
+              readonly enabledPlugins: {
+                readonly nullable: false;
+                readonly type: { readonly kind: 'scalar'; readonly codecId: 'mongo/json@1' };
+              };
+              readonly historyEnabled: {
+                readonly nullable: false;
+                readonly type: { readonly kind: 'scalar'; readonly codecId: 'mongo/bool@1' };
+              };
               readonly id: {
                 readonly nullable: false;
                 readonly type: { readonly kind: 'scalar'; readonly codecId: 'mongo/string@1' };
               };
-              readonly name: {
+              readonly imageProxyEnabled: {
                 readonly nullable: false;
-                readonly type: { readonly kind: 'scalar'; readonly codecId: 'mongo/string@1' };
-              };
-              readonly ownerId: {
-                readonly nullable: false;
-                readonly type: { readonly kind: 'scalar'; readonly codecId: 'mongo/string@1' };
+                readonly type: { readonly kind: 'scalar'; readonly codecId: 'mongo/bool@1' };
               };
               readonly updatedAt: {
                 readonly nullable: false;
                 readonly type: { readonly kind: 'scalar'; readonly codecId: 'mongo/date@1' };
               };
+              readonly userId: {
+                readonly nullable: false;
+                readonly type: { readonly kind: 'scalar'; readonly codecId: 'mongo/string@1' };
+              };
             };
             readonly relations: Record<string, never>;
             readonly storage: {
-              readonly collection: 'items';
+              readonly collection: 'kiroshi_user_settings';
               readonly fields: {
                 readonly createdAt: { readonly field: 'createdAt' };
+                readonly defaultCategory: { readonly field: 'defaultCategory' };
+                readonly defaultLanguage: { readonly field: 'defaultLanguage' };
+                readonly defaultSafeSearch: { readonly field: 'defaultSafeSearch' };
+                readonly defaultTimeRange: { readonly field: 'defaultTimeRange' };
+                readonly disabledEngines: { readonly field: 'disabledEngines' };
+                readonly disabledPlugins: { readonly field: 'disabledPlugins' };
+                readonly enabledEngines: { readonly field: 'enabledEngines' };
+                readonly enabledPlugins: { readonly field: 'enabledPlugins' };
+                readonly historyEnabled: { readonly field: 'historyEnabled' };
                 readonly id: { readonly field: '_id' };
-                readonly name: { readonly field: 'name' };
-                readonly ownerId: { readonly field: 'ownerId' };
+                readonly imageProxyEnabled: { readonly field: 'imageProxyEnabled' };
                 readonly updatedAt: { readonly field: 'updatedAt' };
+                readonly userId: { readonly field: 'userId' };
+              };
+            };
+          };
+          readonly SearchHistory: {
+            readonly fields: {
+              readonly category: {
+                readonly nullable: false;
+                readonly type: { readonly kind: 'scalar'; readonly codecId: 'mongo/string@1' };
+              };
+              readonly createdAt: {
+                readonly nullable: false;
+                readonly type: { readonly kind: 'scalar'; readonly codecId: 'mongo/date@1' };
+              };
+              readonly encryptedPayload: {
+                readonly nullable: false;
+                readonly type: { readonly kind: 'scalar'; readonly codecId: 'mongo/string@1' };
+              };
+              readonly id: {
+                readonly nullable: false;
+                readonly type: { readonly kind: 'scalar'; readonly codecId: 'mongo/string@1' };
+              };
+              readonly type: {
+                readonly nullable: false;
+                readonly type: { readonly kind: 'scalar'; readonly codecId: 'mongo/string@1' };
+              };
+              readonly userId: {
+                readonly nullable: false;
+                readonly type: { readonly kind: 'scalar'; readonly codecId: 'mongo/string@1' };
+              };
+            };
+            readonly relations: Record<string, never>;
+            readonly storage: {
+              readonly collection: 'search_history';
+              readonly fields: {
+                readonly category: { readonly field: 'category' };
+                readonly createdAt: { readonly field: 'createdAt' };
+                readonly encryptedPayload: { readonly field: 'encryptedPayload' };
+                readonly id: { readonly field: '_id' };
+                readonly type: { readonly field: 'type' };
+                readonly userId: { readonly field: 'userId' };
               };
             };
           };
@@ -164,7 +391,7 @@ type ContractBase = Omit<
         {
           readonly onCreate: { readonly id: 'timestampNow'; readonly kind: 'generator' };
           readonly ref: {
-            readonly entry: 'items';
+            readonly entry: 'kiroshi_user_settings';
             readonly field: 'createdAt';
             readonly namespace: 'unbound';
           };
@@ -172,8 +399,16 @@ type ContractBase = Omit<
         {
           readonly onUpdate: { readonly id: 'timestampNow'; readonly kind: 'generator' };
           readonly ref: {
-            readonly entry: 'items';
+            readonly entry: 'kiroshi_user_settings';
             readonly field: 'updatedAt';
+            readonly namespace: 'unbound';
+          };
+        },
+        {
+          readonly onCreate: { readonly id: 'timestampNow'; readonly kind: 'generator' };
+          readonly ref: {
+            readonly entry: 'search_history';
+            readonly field: 'createdAt';
             readonly namespace: 'unbound';
           };
         },

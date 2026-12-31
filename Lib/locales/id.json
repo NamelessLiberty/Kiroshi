@@ -1,9 +1,179 @@
 {
   "kiroshi": {
+    "auth": {
+      "title": "Masuk ke Kiroshi",
+      "description": "Autentikasi diperlukan untuk mencari di web dan mengakses riwayat terenkripsi Anda.",
+      "signIn": "Masuk dengan Eleuthia"
+    },
+    "home": {
+      "searchPlaceholder": "Cari di web, gambar, video, kode, berita..."
+    },
+    "searchInput": {
+      "placeholder": "Cari di web...",
+      "clearInput": "Hapus input",
+      "search": "Cari"
+    },
+    "resultsHeader": {
+      "homeTitle": "Beranda Kiroshi",
+      "searchPlaceholder": "Cari di web..."
+    },
+    "categoryTabs": {
+      "ariaLabel": "Kategori pencarian",
+      "general": "Umum",
+      "images": "Gambar",
+      "videos": "Video",
+      "news": "Berita",
+      "map": "Peta",
+      "music": "Musik",
+      "it": "IT",
+      "science": "Sains",
+      "files": "File",
+      "social_media": "Sosial"
+    },
+    "filterToolbar": {
+      "timeRanges": {
+        "anytime": "Kapan saja",
+        "day": "24 jam terakhir",
+        "week": "Seminggu terakhir",
+        "month": "Sebulan terakhir",
+        "year": "Setahun terakhir"
+      },
+      "languages": {
+        "auto": "Deteksi otomatis",
+        "enUS": "Inggris (US)",
+        "jaJP": "Jepang (日本語)",
+        "deDE": "Jerman (Deutsch)",
+        "frFR": "Prancis (Français)",
+        "esES": "Spanyol (Español)",
+        "zhCN": "Mandarin (简体中文)",
+        "all": "Semua Bahasa"
+      },
+      "safeSearch": {
+        "fallback": "SafeSearch",
+        "off": "SafeSearch: Nonaktif",
+        "moderate": "SafeSearch: Sedang",
+        "strict": "SafeSearch: Ketat"
+      },
+      "resultsCount": "({count} hasil)",
+      "customRange": "Rentang kustom...",
+      "dateFrom": "Dari tanggal",
+      "dateTo": "Sampai tanggal"
+    },
+    "advancedSearch": {
+      "button": "Lanjutan",
+      "title": "Pencarian Lanjutan",
+      "apply": "Terapkan",
+      "allWords": "Semua kata ini",
+      "exactPhrase": "Frasa persis",
+      "excludeWords": "Kecualikan kata",
+      "site": "Situs atau domain",
+      "filetype": "Jenis file",
+      "intitle": "Kata dalam judul",
+      "inurl": "Kata dalam URL"
+    },
+    "answersCard": {
+      "quickAnswer": "Jawaban Cepat",
+      "copyAnswer": "Salin jawaban",
+      "copiedToast": "Jawaban cepat disalin ke papan klip"
+    },
+    "infobox": {
+      "knowledgePanel": "Panel Pengetahuan",
+      "reference": "Referensi"
+    },
+    "webResults": {
+      "cached": "tembolok"
+    },
+    "imageLightbox": {
+      "copiedToast": "URL gambar disalin ke papan klip",
+      "imageUnavailable": "Gambar tidak tersedia",
+      "copyImageLink": "Salin Tautan Gambar",
+      "directImage": "Gambar Langsung",
+      "visitWebsite": "Kunjungi Situs Web"
+    },
+    "history": {
+      "title": "Riwayat Pencarian & Aktivitas",
+      "clearHistory": "Hapus Riwayat",
+      "searchPlaceholder": "Cari kueri dan situs yang dikunjungi...",
+      "all": "Semua",
+      "searches": "Pencarian",
+      "visitedSites": "Situs Dikunjungi",
+      "allCategories": "Semua Kategori",
+      "web": "Web",
+      "images": "Gambar",
+      "videos": "Video",
+      "news": "Berita",
+      "loading": "Memuat riwayat...",
+      "emptyTitle": "Belum ada riwayat pencarian atau aktivitas",
+      "emptyDescription": "Pencarian dan hasil yang diklik dari web, gambar, dan video akan disusun secara aman di sini selama 30 hari.",
+      "startSearching": "Mulai Mencari",
+      "noMatches": "Tidak ada catatan riwayat yang cocok dengan filter saat ini.",
+      "today": "Hari ini",
+      "yesterday": "Kemarin",
+      "pastWeek": "7 Hari Terakhir",
+      "older": "Lebih lama",
+      "visitedSiteFallback": "Situs yang Dikunjungi",
+      "fromSearch": "Dari pencarian:",
+      "deleteAria": "Hapus {name}",
+      "siteFallback": "situs",
+      "clearDialogTitle": "Hapus seluruh riwayat?",
+      "clearDialogDescription": "Ini akan menghapus secara permanen semua kueri pencarian terenkripsi dan aktivitas situs yang Anda kunjungi. Tindakan ini tidak dapat dibatalkan.",
+      "cancel": "Batal",
+      "clearEverything": "Hapus Semuanya",
+      "loadErrorToast": "Tidak dapat memuat riwayat pencarian",
+      "removedToast": "Entri riwayat dihapus",
+      "deleteErrorToast": "Gagal menghapus item riwayat",
+      "clearedToast": "Semua riwayat dihapus",
+      "clearErrorToast": "Gagal menghapus riwayat"
+    },
     "settings": {
-      "title": "Pengaturan Kiroshi",
-      "description": "Konfigurasikan preferensi untuk Kiroshi.",
-      "empty": "Belum ada pengaturan khusus Kiroshi yang dikonfigurasi."
+      "searchHistory": "Riwayat Pencarian",
+      "recordHistory": "Rekam Riwayat Pencarian & Aktivitas (30 hari)",
+      "clearHistory": "Hapus Riwayat",
+      "cancel": "Batal",
+      "confirmClear": "Konfirmasi Hapus",
+      "clearAllHistory": "Hapus Semua Riwayat",
+      "browserSearchEngine": "Mesin Pencari Peramban",
+      "searchUrlTemplate": "Templat URL Pencarian",
+      "copied": "Disalin",
+      "copy": "Salin",
+      "authNoteLabel": "Autentikasi:",
+      "authNoteBefore": "Setiap permintaan harus terautentikasi. Di peramban Anda, sesi masuk Eleuthia digunakan secara otomatis. Untuk skrip eksternal atau panggilan API, sertakan header ",
+      "authNoteOr": " atau ",
+      "authNoteAfter": ".",
+      "historyEnabledToast": "Riwayat pencarian diaktifkan",
+      "historyPausedToast": "Riwayat pencarian dijeda",
+      "historyUpdateErrorToast": "Gagal memperbarui pengaturan riwayat",
+      "historyClearedToast": "Riwayat pencarian berhasil dihapus seluruhnya",
+      "historyClearErrorToast": "Gagal menghapus riwayat pencarian",
+      "copiedToast": "Disalin ke papan klip"
+    },
+    "defaults": {
+      "title": "Default Pencarian",
+      "defaultCategory": "Kategori Default",
+      "defaultLanguage": "Bahasa Default",
+      "safeSearch": "SafeSearch",
+      "defaultTimeRange": "Rentang Waktu Default",
+      "imageProxy": "Gunakan Proksi Gambar SearXNG",
+      "imageProxyDescription": "Arahkan gambar dan gambar mini eksternal melalui proksi SearXNG terautentikasi Anda.",
+      "engines": "Mesin Pencari",
+      "plugins": "Plugin SearXNG",
+      "reset": "Atur Ulang",
+      "loadErrorToast": "Gagal memuat default pencarian",
+      "savedToast": "Default pencarian disimpan",
+      "saveErrorToast": "Gagal menyimpan default pencarian"
+    },
+    "sidebar": {
+      "history": "Riwayat"
+    },
+    "search": {
+      "searchNotice": "Pemberitahuan Pencarian",
+      "didYouMean": "Mungkin maksud Anda:",
+      "noResultsTitle": "Tidak ada hasil yang ditemukan untuk \"{query}\"",
+      "noResultsHint": "Coba kata kunci lain, sesuaikan filter SafeSearch, atau ganti kategori.",
+      "loadingMore": "Memuat lebih banyak hasil...",
+      "endOfResults": "Akhir hasil pencarian",
+      "tryAgain": "Coba Lagi",
+      "loadMoreResults": "Muat lebih banyak hasil"
     }
   }
 }

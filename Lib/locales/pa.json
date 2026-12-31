@@ -1,9 +1,179 @@
 {
   "kiroshi": {
+    "auth": {
+      "title": "Kiroshi ਵਿੱਚ ਸਾਈਨ ਇਨ ਕਰੋ",
+      "description": "ਵੈੱਬ 'ਤੇ ਖੋਜ ਕਰਨ ਅਤੇ ਆਪਣੇ ਏਨਕ੍ਰਿਪਟਡ ਇਤਿਹਾਸ ਤੱਕ ਪਹੁੰਚ ਕਰਨ ਲਈ ਪ੍ਰਮਾਣੀਕਰਨ ਜ਼ਰੂਰੀ ਹੈ।",
+      "signIn": "Eleuthia ਨਾਲ ਸਾਈਨ ਇਨ ਕਰੋ"
+    },
+    "home": {
+      "searchPlaceholder": "ਵੈੱਬ, ਚਿੱਤਰ, ਵੀਡੀਓ, ਕੋਡ, ਖ਼ਬਰਾਂ ਖੋਜੋ..."
+    },
+    "searchInput": {
+      "placeholder": "ਵੈੱਬ ਖੋਜੋ...",
+      "clearInput": "ਇਨਪੁੱਟ ਸਾਫ਼ ਕਰੋ",
+      "search": "ਖੋਜੋ"
+    },
+    "resultsHeader": {
+      "homeTitle": "Kiroshi ਹੋਮ",
+      "searchPlaceholder": "ਵੈੱਬ ਖੋਜੋ..."
+    },
+    "categoryTabs": {
+      "ariaLabel": "ਖੋਜ ਸ਼੍ਰੇਣੀਆਂ",
+      "general": "ਆਮ",
+      "images": "ਚਿੱਤਰ",
+      "videos": "ਵੀਡੀਓ",
+      "news": "ਖ਼ਬਰਾਂ",
+      "map": "ਨਕਸ਼ਾ",
+      "music": "ਸੰਗੀਤ",
+      "it": "ਆਈਟੀ",
+      "science": "ਵਿਗਿਆਨ",
+      "files": "ਫਾਈਲਾਂ",
+      "social_media": "ਸੋਸ਼ਲ"
+    },
+    "filterToolbar": {
+      "timeRanges": {
+        "anytime": "ਕਿਸੇ ਵੀ ਸਮੇਂ",
+        "day": "ਪਿਛਲਾ ਦਿਨ",
+        "week": "ਪਿਛਲਾ ਹਫ਼ਤਾ",
+        "month": "ਪਿਛਲਾ ਮਹੀਨਾ",
+        "year": "ਪਿਛਲਾ ਸਾਲ"
+      },
+      "languages": {
+        "auto": "ਆਟੋ-ਖੋਜ",
+        "enUS": "ਅੰਗਰੇਜ਼ੀ (US)",
+        "jaJP": "ਜਾਪਾਨੀ (日本語)",
+        "deDE": "ਜਰਮਨ (Deutsch)",
+        "frFR": "ਫਰੈਂਚ (Français)",
+        "esES": "ਸਪੈਨਿਸ਼ (Español)",
+        "zhCN": "ਚੀਨੀ (简体中文)",
+        "all": "ਸਾਰੀਆਂ ਭਾਸ਼ਾਵਾਂ"
+      },
+      "safeSearch": {
+        "fallback": "ਸੇਫਸਰਚ",
+        "off": "ਸੇਫਸਰਚ: ਬੰਦ",
+        "moderate": "ਸੇਫਸਰਚ: ਮੱਧਮ",
+        "strict": "ਸੇਫਸਰਚ: ਸਖ਼ਤ"
+      },
+      "resultsCount": "({count} ਨਤੀਜੇ)",
+      "customRange": "ਕਸਟਮ ਸੀਮਾ...",
+      "dateFrom": "ਤਾਰੀਖ਼ ਤੋਂ",
+      "dateTo": "ਤਾਰੀਖ਼ ਤੱਕ"
+    },
+    "advancedSearch": {
+      "button": "ਉੱਨਤ",
+      "title": "ਉੱਨਤ ਖੋਜ",
+      "apply": "ਲਾਗੂ ਕਰੋ",
+      "allWords": "ਇਹ ਸਾਰੇ ਸ਼ਬਦ",
+      "exactPhrase": "ਸਹੀ ਵਾਕੰਸ਼",
+      "excludeWords": "ਸ਼ਬਦ ਬਾਹਰ ਰੱਖੋ",
+      "site": "ਸਾਈਟ ਜਾਂ ਡੋਮੇਨ",
+      "filetype": "ਫਾਈਲ ਦੀ ਕਿਸਮ",
+      "intitle": "ਸਿਰਲੇਖ ਵਿੱਚ ਸ਼ਬਦ",
+      "inurl": "URL ਵਿੱਚ ਸ਼ਬਦ"
+    },
+    "answersCard": {
+      "quickAnswer": "ਤੇਜ਼ ਜਵਾਬ",
+      "copyAnswer": "ਜਵਾਬ ਕਾਪੀ ਕਰੋ",
+      "copiedToast": "ਤੇਜ਼ ਜਵਾਬ ਕਲਿੱਪਬੋਰਡ ਵਿੱਚ ਕਾਪੀ ਕੀਤਾ ਗਿਆ"
+    },
+    "infobox": {
+      "knowledgePanel": "ਗਿਆਨ ਪੈਨਲ",
+      "reference": "ਹਵਾਲਾ"
+    },
+    "webResults": {
+      "cached": "ਕੈਸ਼ ਕੀਤਾ"
+    },
+    "imageLightbox": {
+      "copiedToast": "ਚਿੱਤਰ URL ਕਲਿੱਪਬੋਰਡ ਵਿੱਚ ਕਾਪੀ ਕੀਤਾ ਗਿਆ",
+      "imageUnavailable": "ਚਿੱਤਰ ਉਪਲਬਧ ਨਹੀਂ ਹੈ",
+      "copyImageLink": "ਚਿੱਤਰ ਲਿੰਕ ਕਾਪੀ ਕਰੋ",
+      "directImage": "ਸਿੱਧਾ ਚਿੱਤਰ",
+      "visitWebsite": "ਵੈੱਬਸਾਈਟ 'ਤੇ ਜਾਓ"
+    },
+    "history": {
+      "title": "ਖੋਜ ਅਤੇ ਗਤੀਵਿਧੀ ਇਤਿਹਾਸ",
+      "clearHistory": "ਇਤਿਹਾਸ ਸਾਫ਼ ਕਰੋ",
+      "searchPlaceholder": "ਖੋਜਾਂ ਅਤੇ ਵੇਖੀਆਂ ਗਈਆਂ ਸਾਈਟਾਂ ਲੱਭੋ...",
+      "all": "ਸਭ",
+      "searches": "ਖੋਜਾਂ",
+      "visitedSites": "ਵੇਖੀਆਂ ਗਈਆਂ ਸਾਈਟਾਂ",
+      "allCategories": "ਸਾਰੀਆਂ ਸ਼੍ਰੇਣੀਆਂ",
+      "web": "ਵੈੱਬ",
+      "images": "ਚਿੱਤਰ",
+      "videos": "ਵੀਡੀਓ",
+      "news": "ਖ਼ਬਰਾਂ",
+      "loading": "ਇਤਿਹਾਸ ਲੋਡ ਹੋ ਰਿਹਾ ਹੈ...",
+      "emptyTitle": "ਅਜੇ ਕੋਈ ਖੋਜ ਜਾਂ ਗਤੀਵਿਧੀ ਇਤਿਹਾਸ ਨਹੀਂ ਹੈ",
+      "emptyDescription": "ਵੈੱਬ, ਚਿੱਤਰਾਂ ਅਤੇ ਵੀਡੀਓ ਦੇ ਖੋਜ ਅਤੇ ਕਲਿੱਕ ਕੀਤੇ ਨਤੀਜੇ 30 ਦਿਨਾਂ ਲਈ ਇੱਥੇ ਸੁਰੱਖਿਅਤ ਢੰਗ ਨਾਲ ਰੱਖੇ ਜਾਣਗੇ।",
+      "startSearching": "ਖੋਜ ਸ਼ੁਰੂ ਕਰੋ",
+      "noMatches": "ਮੌਜੂਦਾ ਫਿਲਟਰਾਂ ਨਾਲ ਕੋਈ ਇਤਿਹਾਸ ਰਿਕਾਰਡ ਮੇਲ ਨਹੀਂ ਖਾਂਦਾ।",
+      "today": "ਅੱਜ",
+      "yesterday": "ਕੱਲ੍ਹ",
+      "pastWeek": "ਪਿਛਲੇ 7 ਦਿਨ",
+      "older": "ਪੁਰਾਣੇ",
+      "visitedSiteFallback": "ਵੇਖੀ ਗਈ ਸਾਈਟ",
+      "fromSearch": "ਖੋਜ ਤੋਂ:",
+      "deleteAria": "{name} ਮਿਟਾਓ",
+      "siteFallback": "ਸਾਈਟ",
+      "clearDialogTitle": "ਕੀ ਸਾਰਾ ਇਤਿਹਾਸ ਸਾਫ਼ ਕਰਨਾ ਹੈ?",
+      "clearDialogDescription": "ਇਹ ਤੁਹਾਡੀਆਂ ਸਾਰੀਆਂ ਏਨਕ੍ਰਿਪਟਡ ਖੋਜਾਂ ਅਤੇ ਵੇਖੀਆਂ ਗਈਆਂ ਸਾਈਟਾਂ ਦੀ ਗਤੀਵਿਧੀ ਨੂੰ ਪੱਕੇ ਤੌਰ 'ਤੇ ਮਿਟਾ ਦੇਵੇਗਾ। ਇਸਨੂੰ ਵਾਪਸ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਦਾ।",
+      "cancel": "ਰੱਦ ਕਰੋ",
+      "clearEverything": "ਸਭ ਕੁਝ ਸਾਫ਼ ਕਰੋ",
+      "loadErrorToast": "ਖੋਜ ਇਤਿਹਾਸ ਲੋਡ ਨਹੀਂ ਹੋ ਸਕਿਆ",
+      "removedToast": "ਇਤਿਹਾਸ ਐਂਟਰੀ ਹਟਾਈ ਗਈ",
+      "deleteErrorToast": "ਇਤਿਹਾਸ ਆਈਟਮ ਮਿਟਾਉਣ ਵਿੱਚ ਅਸਫਲ",
+      "clearedToast": "ਸਾਰਾ ਇਤਿਹਾਸ ਸਾਫ਼ ਕੀਤਾ ਗਿਆ",
+      "clearErrorToast": "ਇਤਿਹਾਸ ਸਾਫ਼ ਕਰਨ ਵਿੱਚ ਅਸਫਲ"
+    },
     "settings": {
-      "title": "Kiroshi ਸੈਟਿੰਗਾਂ",
-      "description": "Kiroshi ਲਈ ਤਰਜੀਹਾਂ ਕੌਂਫਿਗਰ ਕਰੋ।",
-      "empty": "ਅਜੇ ਤੱਕ ਕੋਈ Kiroshi-ਵਿਸ਼ੇਸ਼ ਸੈਟਿੰਗਾਂ ਕੌਂਫਿਗਰ ਨਹੀਂ ਕੀਤੀਆਂ ਗਈਆਂ।"
+      "searchHistory": "ਖੋਜ ਇਤਿਹਾਸ",
+      "recordHistory": "ਖੋਜ ਅਤੇ ਗਤੀਵਿਧੀ ਇਤਿਹਾਸ ਰਿਕਾਰਡ ਕਰੋ (30 ਦਿਨ)",
+      "clearHistory": "ਇਤਿਹਾਸ ਸਾਫ਼ ਕਰੋ",
+      "cancel": "ਰੱਦ ਕਰੋ",
+      "confirmClear": "ਸਾਫ਼ ਕਰਨ ਦੀ ਪੁਸ਼ਟੀ ਕਰੋ",
+      "clearAllHistory": "ਸਾਰਾ ਇਤਿਹਾਸ ਸਾਫ਼ ਕਰੋ",
+      "browserSearchEngine": "ਬ੍ਰਾਊਜ਼ਰ ਖੋਜ ਇੰਜਣ",
+      "searchUrlTemplate": "ਖੋਜ URL ਟੈਂਪਲੇਟ",
+      "copied": "ਕਾਪੀ ਕੀਤਾ ਗਿਆ",
+      "copy": "ਕਾਪੀ ਕਰੋ",
+      "authNoteLabel": "ਪ੍ਰਮਾਣੀਕਰਨ:",
+      "authNoteBefore": "ਹਰ ਬੇਨਤੀ ਦਾ ਪ੍ਰਮਾਣਿਤ ਹੋਣਾ ਜ਼ਰੂਰੀ ਹੈ। ਤੁਹਾਡੇ ਬ੍ਰਾਊਜ਼ਰ ਵਿੱਚ, ਤੁਹਾਡਾ Eleuthia ਲੌਗਇਨ ਸੈਸ਼ਨ ਆਪਣੇ-ਆਪ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ। ਬਾਹਰੀ ਸਕ੍ਰਿਪਟਾਂ ਜਾਂ API ਕਾਲਾਂ ਲਈ ",
+      "authNoteOr": " ਜਾਂ ",
+      "authNoteAfter": " ਹੈਡਰ ਭੇਜੋ।",
+      "historyEnabledToast": "ਖੋਜ ਇਤਿਹਾਸ ਚਾਲੂ ਕੀਤਾ ਗਿਆ",
+      "historyPausedToast": "ਖੋਜ ਇਤਿਹਾਸ ਰੋਕਿਆ ਗਿਆ",
+      "historyUpdateErrorToast": "ਇਤਿਹਾਸ ਸੈਟਿੰਗ ਅੱਪਡੇਟ ਕਰਨ ਵਿੱਚ ਅਸਫਲ",
+      "historyClearedToast": "ਖੋਜ ਇਤਿਹਾਸ ਪੂਰੀ ਤਰ੍ਹਾਂ ਸਾਫ਼ ਕੀਤਾ ਗਿਆ",
+      "historyClearErrorToast": "ਖੋਜ ਇਤਿਹਾਸ ਸਾਫ਼ ਕਰਨ ਵਿੱਚ ਅਸਫਲ",
+      "copiedToast": "ਕਲਿੱਪਬੋਰਡ ਵਿੱਚ ਕਾਪੀ ਕੀਤਾ ਗਿਆ"
+    },
+    "defaults": {
+      "title": "ਖੋਜ ਡਿਫੌਲਟ",
+      "defaultCategory": "ਡਿਫੌਲਟ ਸ਼੍ਰੇਣੀ",
+      "defaultLanguage": "ਡਿਫੌਲਟ ਭਾਸ਼ਾ",
+      "safeSearch": "ਸੇਫਸਰਚ",
+      "defaultTimeRange": "ਡਿਫੌਲਟ ਸਮਾਂ ਸੀਮਾ",
+      "imageProxy": "SearXNG ਚਿੱਤਰ ਪ੍ਰੌਕਸੀ ਵਰਤੋ",
+      "imageProxyDescription": "ਬਾਹਰੀ ਚਿੱਤਰਾਂ ਅਤੇ ਥੰਬਨੇਲਾਂ ਨੂੰ ਆਪਣੇ ਪ੍ਰਮਾਣਿਤ SearXNG ਪ੍ਰੌਕਸੀ ਰਾਹੀਂ ਭੇਜੋ।",
+      "engines": "ਖੋਜ ਇੰਜਣ",
+      "plugins": "SearXNG ਪਲੱਗਇਨ",
+      "reset": "ਰੀਸੈਟ ਕਰੋ",
+      "loadErrorToast": "ਖੋਜ ਡਿਫੌਲਟ ਲੋਡ ਕਰਨ ਵਿੱਚ ਅਸਫਲ",
+      "savedToast": "ਖੋਜ ਡਿਫੌਲਟ ਸੰਭਾਲੇ ਗਏ",
+      "saveErrorToast": "ਖੋਜ ਡਿਫੌਲਟ ਸੰਭਾਲਣ ਵਿੱਚ ਅਸਫਲ"
+    },
+    "sidebar": {
+      "history": "ਇਤਿਹਾਸ"
+    },
+    "search": {
+      "searchNotice": "ਖੋਜ ਸੂਚਨਾ",
+      "didYouMean": "ਕੀ ਤੁਹਾਡਾ ਮਤਲਬ ਸੀ:",
+      "noResultsTitle": "\"{query}\" ਲਈ ਕੋਈ ਨਤੀਜੇ ਨਹੀਂ ਮਿਲੇ",
+      "noResultsHint": "ਵੱਖਰੇ ਕੀਵਰਡ ਅਜ਼ਮਾਓ, ਸੇਫਸਰਚ ਫਿਲਟਰ ਬਦਲੋ, ਜਾਂ ਸ਼੍ਰੇਣੀ ਬਦਲੋ।",
+      "loadingMore": "ਹੋਰ ਨਤੀਜੇ ਲੋਡ ਹੋ ਰਹੇ ਹਨ...",
+      "endOfResults": "ਖੋਜ ਨਤੀਜਿਆਂ ਦਾ ਅੰਤ",
+      "tryAgain": "ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ",
+      "loadMoreResults": "ਹੋਰ ਨਤੀਜੇ ਲੋਡ ਕਰੋ"
     }
   }
 }

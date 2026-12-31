@@ -1,9 +1,179 @@
 {
   "kiroshi": {
+    "auth": {
+      "title": "Kiroshi میں سائن ان کریں",
+      "description": "ویب تلاش کرنے اور اپنی خفیہ کردہ سرگزشت تک رسائی کے لیے توثیق ضروری ہے۔",
+      "signIn": "Eleuthia کے ساتھ سائن ان کریں"
+    },
+    "home": {
+      "searchPlaceholder": "ویب، تصاویر، ویڈیوز، کوڈ، خبریں تلاش کریں..."
+    },
+    "searchInput": {
+      "placeholder": "ویب تلاش کریں...",
+      "clearInput": "ان پٹ صاف کریں",
+      "search": "تلاش کریں"
+    },
+    "resultsHeader": {
+      "homeTitle": "Kiroshi ہوم",
+      "searchPlaceholder": "ویب تلاش کریں..."
+    },
+    "categoryTabs": {
+      "ariaLabel": "تلاش کی اقسام",
+      "general": "عمومی",
+      "images": "تصاویر",
+      "videos": "ویڈیوز",
+      "news": "خبریں",
+      "map": "نقشہ",
+      "music": "موسیقی",
+      "it": "IT",
+      "science": "سائنس",
+      "files": "فائلیں",
+      "social_media": "سوشل"
+    },
+    "filterToolbar": {
+      "timeRanges": {
+        "anytime": "کسی بھی وقت",
+        "day": "گزشتہ دن",
+        "week": "گزشتہ ہفتہ",
+        "month": "گزشتہ مہینہ",
+        "year": "گزشتہ سال"
+      },
+      "languages": {
+        "auto": "خودکار شناخت",
+        "enUS": "انگریزی (US)",
+        "jaJP": "جاپانی (日本語)",
+        "deDE": "جرمن (Deutsch)",
+        "frFR": "فرانسیسی (Français)",
+        "esES": "ہسپانوی (Español)",
+        "zhCN": "چینی (简体中文)",
+        "all": "تمام زبانیں"
+      },
+      "safeSearch": {
+        "fallback": "محفوظ تلاش",
+        "off": "محفوظ تلاش: بند",
+        "moderate": "محفوظ تلاش: معتدل",
+        "strict": "محفوظ تلاش: سخت"
+      },
+      "resultsCount": "({count} نتائج)",
+      "customRange": "حسبِ ضرورت دورانیہ...",
+      "dateFrom": "شروع کی تاریخ",
+      "dateTo": "آخری تاریخ"
+    },
+    "advancedSearch": {
+      "button": "ایڈوانسڈ",
+      "title": "ایڈوانسڈ تلاش",
+      "apply": "لاگو کریں",
+      "allWords": "یہ تمام الفاظ",
+      "exactPhrase": "عین مطابق جملہ",
+      "excludeWords": "الفاظ خارج کریں",
+      "site": "سائٹ یا ڈومین",
+      "filetype": "فائل کی قسم",
+      "intitle": "عنوان میں الفاظ",
+      "inurl": "URL میں الفاظ"
+    },
+    "answersCard": {
+      "quickAnswer": "فوری جواب",
+      "copyAnswer": "جواب کاپی کریں",
+      "copiedToast": "فوری جواب کلپ بورڈ پر کاپی ہو گیا"
+    },
+    "infobox": {
+      "knowledgePanel": "معلوماتی پینل",
+      "reference": "حوالہ"
+    },
+    "webResults": {
+      "cached": "کیش شدہ"
+    },
+    "imageLightbox": {
+      "copiedToast": "تصویر کا URL کلپ بورڈ پر کاپی ہو گیا",
+      "imageUnavailable": "تصویر دستیاب نہیں ہے",
+      "copyImageLink": "تصویر کا لنک کاپی کریں",
+      "directImage": "براہِ راست تصویر",
+      "visitWebsite": "ویب سائٹ دیکھیں"
+    },
+    "history": {
+      "title": "تلاش اور سرگرمی کی سرگزشت",
+      "clearHistory": "سرگزشت صاف کریں",
+      "searchPlaceholder": "تلاش کی اصطلاحات اور دیکھی گئی سائٹس تلاش کریں...",
+      "all": "سب",
+      "searches": "تلاشیں",
+      "visitedSites": "دیکھی گئی سائٹس",
+      "allCategories": "تمام اقسام",
+      "web": "ویب",
+      "images": "تصاویر",
+      "videos": "ویڈیوز",
+      "news": "خبریں",
+      "loading": "سرگزشت لوڈ ہو رہی ہے...",
+      "emptyTitle": "ابھی تک کوئی تلاش یا سرگرمی کی سرگزشت نہیں",
+      "emptyDescription": "ویب، تصاویر اور ویڈیوز میں تلاشیں اور کلک کردہ نتائج یہاں 30 دن تک محفوظ طریقے سے منظم رہیں گے۔",
+      "startSearching": "تلاش شروع کریں",
+      "noMatches": "موجودہ فلٹرز سے مطابقت رکھنے والا کوئی ریکارڈ نہیں ملا۔",
+      "today": "آج",
+      "yesterday": "کل",
+      "pastWeek": "گزشتہ 7 دن",
+      "older": "پرانا",
+      "visitedSiteFallback": "دیکھی گئی سائٹ",
+      "fromSearch": "تلاش سے:",
+      "deleteAria": "{name} حذف کریں",
+      "siteFallback": "سائٹ",
+      "clearDialogTitle": "پوری سرگزشت صاف کریں؟",
+      "clearDialogDescription": "اس سے آپ کی تمام خفیہ کردہ تلاش کی اصطلاحات اور دیکھی گئی سائٹس کی سرگرمی مستقل طور پر حذف ہو جائے گی۔ اسے واپس نہیں کیا جا سکتا۔",
+      "cancel": "منسوخ کریں",
+      "clearEverything": "سب کچھ صاف کریں",
+      "loadErrorToast": "تلاش کی سرگزشت لوڈ نہیں ہو سکی",
+      "removedToast": "سرگزشت کا اندراج ہٹا دیا گیا",
+      "deleteErrorToast": "سرگزشت کا آئٹم حذف کرنے میں ناکامی ہوئی",
+      "clearedToast": "تمام سرگزشت صاف کر دی گئی",
+      "clearErrorToast": "سرگزشت صاف کرنے میں ناکامی ہوئی"
+    },
     "settings": {
-      "title": "Kiroshi کی ترتیبات",
-      "description": "Kiroshi کے لیے ترجیحات ترتیب دیں۔",
-      "empty": "ابھی تک Kiroshi کے لیے کوئی مخصوص ترتیبات ترتیب نہیں دی گئیں۔"
+      "searchHistory": "تلاش کی سرگزشت",
+      "recordHistory": "تلاش اور سرگرمی کی سرگزشت ریکارڈ کریں (30 دن)",
+      "clearHistory": "سرگزشت صاف کریں",
+      "cancel": "منسوخ کریں",
+      "confirmClear": "صفائی کی تصدیق کریں",
+      "clearAllHistory": "تمام سرگزشت صاف کریں",
+      "browserSearchEngine": "براؤزر سرچ انجن",
+      "searchUrlTemplate": "تلاش URL ٹیمپلیٹ",
+      "copied": "کاپی ہو گیا",
+      "copy": "کاپی کریں",
+      "authNoteLabel": "توثیق:",
+      "authNoteBefore": "ہر درخواست کی توثیق ضروری ہے۔ آپ کے براؤزر میں Eleuthia لاگ ان سیشن خودکار طور پر استعمال ہوتا ہے۔ بیرونی اسکرپٹس یا API کالز کے لیے ",
+      "authNoteOr": " یا ",
+      "authNoteAfter": " ہیڈر بھیجیں۔",
+      "historyEnabledToast": "تلاش کی سرگزشت فعال کر دی گئی",
+      "historyPausedToast": "تلاش کی سرگزشت روک دی گئی",
+      "historyUpdateErrorToast": "سرگزشت کی ترتیب اپ ڈیٹ کرنے میں ناکامی ہوئی",
+      "historyClearedToast": "تلاش کی سرگزشت مکمل طور پر صاف کر دی گئی",
+      "historyClearErrorToast": "تلاش کی سرگزشت صاف کرنے میں ناکامی ہوئی",
+      "copiedToast": "کلپ بورڈ پر کاپی ہو گیا"
+    },
+    "defaults": {
+      "title": "تلاش کی طے شدہ ترتیبات",
+      "defaultCategory": "طے شدہ زمرہ",
+      "defaultLanguage": "طے شدہ زبان",
+      "safeSearch": "محفوظ تلاش",
+      "defaultTimeRange": "طے شدہ وقت کی حد",
+      "imageProxy": "SearXNG امیج پراکسی استعمال کریں",
+      "imageProxyDescription": "بیرونی تصاویر اور تھمب نیلز کو اپنی توثیق شدہ SearXNG پراکسی کے ذریعے گزاریں۔",
+      "engines": "سرچ انجن",
+      "plugins": "SearXNG پلگ انز",
+      "reset": "ری سیٹ کریں",
+      "loadErrorToast": "تلاش کی طے شدہ ترتیبات لوڈ کرنے میں ناکامی ہوئی",
+      "savedToast": "تلاش کی طے شدہ ترتیبات محفوظ ہو گئیں",
+      "saveErrorToast": "تلاش کی طے شدہ ترتیبات محفوظ کرنے میں ناکامی ہوئی"
+    },
+    "sidebar": {
+      "history": "سرگزشت"
+    },
+    "search": {
+      "searchNotice": "تلاش کا نوٹس",
+      "didYouMean": "کیا آپ کا مطلب یہ تھا:",
+      "noResultsTitle": "\"{query}\" کے لیے کوئی نتائج نہیں ملے",
+      "noResultsHint": "مختلف کلیدی الفاظ آزمائیں، محفوظ تلاش کے فلٹرز تبدیل کریں، یا اقسام بدلیں۔",
+      "loadingMore": "مزید نتائج لوڈ ہو رہے ہیں...",
+      "endOfResults": "تلاش کے نتائج کا اختتام",
+      "tryAgain": "دوبارہ کوشش کریں",
+      "loadMoreResults": "مزید نتائج لوڈ کریں"
     }
   }
 }

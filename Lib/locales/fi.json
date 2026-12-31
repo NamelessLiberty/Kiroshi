@@ -1,9 +1,179 @@
 {
   "kiroshi": {
+    "auth": {
+      "title": "Kirjaudu sisään Kiroshiin",
+      "description": "Todennus vaaditaan verkon hakemiseen ja salatun historian käyttämiseen.",
+      "signIn": "Kirjaudu sisään Eleuthialla"
+    },
+    "home": {
+      "searchPlaceholder": "Hae verkosta, kuvista, videoista, koodista, uutisista..."
+    },
+    "searchInput": {
+      "placeholder": "Hae verkosta...",
+      "clearInput": "Tyhjennä kenttä",
+      "search": "Hae"
+    },
+    "resultsHeader": {
+      "homeTitle": "Kiroshin etusivu",
+      "searchPlaceholder": "Hae verkosta..."
+    },
+    "categoryTabs": {
+      "ariaLabel": "Hakuluokat",
+      "general": "Yleiset",
+      "images": "Kuvat",
+      "videos": "Videot",
+      "news": "Uutiset",
+      "map": "Kartta",
+      "music": "Musiikki",
+      "it": "IT",
+      "science": "Tiede",
+      "files": "Tiedostot",
+      "social_media": "Sosiaalinen"
+    },
+    "filterToolbar": {
+      "timeRanges": {
+        "anytime": "Milloin tahansa",
+        "day": "Viimeinen päivä",
+        "week": "Viimeinen viikko",
+        "month": "Viimeinen kuukausi",
+        "year": "Viimeinen vuosi"
+      },
+      "languages": {
+        "auto": "Automaattinen tunnistus",
+        "enUS": "Englanti (US)",
+        "jaJP": "Japani (日本語)",
+        "deDE": "Saksa (Deutsch)",
+        "frFR": "Ranska (Français)",
+        "esES": "Espanja (Español)",
+        "zhCN": "Kiina (简体中文)",
+        "all": "Kaikki kielet"
+      },
+      "safeSearch": {
+        "fallback": "SafeSearch",
+        "off": "SafeSearch: Pois",
+        "moderate": "SafeSearch: Kohtalainen",
+        "strict": "SafeSearch: Tiukka"
+      },
+      "resultsCount": "({count} tulosta)",
+      "customRange": "Mukautettu aikaväli...",
+      "dateFrom": "Alkamispäivä",
+      "dateTo": "Päättymispäivä"
+    },
+    "advancedSearch": {
+      "button": "Tarkennettu",
+      "title": "Tarkennettu haku",
+      "apply": "Käytä",
+      "allWords": "Kaikki nämä sanat",
+      "exactPhrase": "Tarkka fraasi",
+      "excludeWords": "Sulje pois sanat",
+      "site": "Sivusto tai verkkotunnus",
+      "filetype": "Tiedostotyyppi",
+      "intitle": "Sanat otsikossa",
+      "inurl": "Sanat URL-osoitteessa"
+    },
+    "answersCard": {
+      "quickAnswer": "Pikavastaus",
+      "copyAnswer": "Kopioi vastaus",
+      "copiedToast": "Pikavastaus kopioitu leikepöydälle"
+    },
+    "infobox": {
+      "knowledgePanel": "Tietopaneeli",
+      "reference": "Viite"
+    },
+    "webResults": {
+      "cached": "välimuistissa"
+    },
+    "imageLightbox": {
+      "copiedToast": "Kuvan URL-osoite kopioitu leikepöydälle",
+      "imageUnavailable": "Kuva ei ole saatavilla",
+      "copyImageLink": "Kopioi kuvalinkki",
+      "directImage": "Suora kuva",
+      "visitWebsite": "Avaa sivusto"
+    },
+    "history": {
+      "title": "Haku- ja toimintahistoria",
+      "clearHistory": "Tyhjennä historia",
+      "searchPlaceholder": "Hae kyselyistä ja vierailluista sivustoista...",
+      "all": "Kaikki",
+      "searches": "Haut",
+      "visitedSites": "Vieraillut sivustot",
+      "allCategories": "Kaikki luokat",
+      "web": "Verkko",
+      "images": "Kuvat",
+      "videos": "Videot",
+      "news": "Uutiset",
+      "loading": "Ladataan historiaa...",
+      "emptyTitle": "Ei haku- tai toimintahistoriaa vielä",
+      "emptyDescription": "Verkon, kuvien ja videoiden haut sekä klikatut tulokset järjestetään tänne turvallisesti 30 päivän ajaksi.",
+      "startSearching": "Aloita haku",
+      "noMatches": "Mikään historiatieto ei vastaa nykyisiä suodattimia.",
+      "today": "Tänään",
+      "yesterday": "Eilen",
+      "pastWeek": "Viimeiset 7 päivää",
+      "older": "Vanhemmat",
+      "visitedSiteFallback": "Vierailtu sivusto",
+      "fromSearch": "Hausta:",
+      "deleteAria": "Poista {name}",
+      "siteFallback": "sivusto",
+      "clearDialogTitle": "Tyhjennetäänkö koko historia?",
+      "clearDialogDescription": "Tämä poistaa pysyvästi kaikki salatut hakukyselysi ja vieraillut sivustot. Tätä toimintoa ei voi kumota.",
+      "cancel": "Peruuta",
+      "clearEverything": "Tyhjennä kaikki",
+      "loadErrorToast": "Hakuhistoriaa ei voitu ladata",
+      "removedToast": "Historiatieto poistettu",
+      "deleteErrorToast": "Historiatiedon poistaminen epäonnistui",
+      "clearedToast": "Koko historia tyhjennetty",
+      "clearErrorToast": "Historian tyhjentäminen epäonnistui"
+    },
     "settings": {
-      "title": "Sovelluksen Kiroshi asetukset",
-      "description": "Määritä sovelluksen Kiroshi asetukset.",
-      "empty": "Sovellukselle Kiroshi ei ole vielä määritetty omia asetuksia."
+      "searchHistory": "Hakuhistoria",
+      "recordHistory": "Tallenna haku- ja toimintahistoria (30 päivää)",
+      "clearHistory": "Tyhjennä historia",
+      "cancel": "Peruuta",
+      "confirmClear": "Vahvista tyhjennys",
+      "clearAllHistory": "Tyhjennä koko historia",
+      "browserSearchEngine": "Selaimen hakukone",
+      "searchUrlTemplate": "Haun URL-malli",
+      "copied": "Kopioitu",
+      "copy": "Kopioi",
+      "authNoteLabel": "Todennus:",
+      "authNoteBefore": "Jokainen pyyntö on todennettava. Selaimessasi Eleuthia-kirjautumisistuntoa käytetään automaattisesti. Ulkoisia skriptejä tai API-kutsuja varten välitä otsake ",
+      "authNoteOr": " tai ",
+      "authNoteAfter": ".",
+      "historyEnabledToast": "Hakuhistoria otettu käyttöön",
+      "historyPausedToast": "Hakuhistoria keskeytetty",
+      "historyUpdateErrorToast": "Historia-asetuksen päivittäminen epäonnistui",
+      "historyClearedToast": "Hakuhistoria tyhjennetty kokonaan",
+      "historyClearErrorToast": "Hakuhistorian tyhjentäminen epäonnistui",
+      "copiedToast": "Kopioitu leikepöydälle"
+    },
+    "defaults": {
+      "title": "Haun oletusasetukset",
+      "defaultCategory": "Oletusluokka",
+      "defaultLanguage": "Oletuskieli",
+      "safeSearch": "SafeSearch",
+      "defaultTimeRange": "Oletusaikaväli",
+      "imageProxy": "Käytä SearXNG-kuvavälityspalvelinta",
+      "imageProxyDescription": "Ohjaa ulkoiset kuvat ja pikkukuvat todennetun SearXNG-välityspalvelimen kautta.",
+      "engines": "Hakukoneet",
+      "plugins": "SearXNG-laajennukset",
+      "reset": "Palauta",
+      "loadErrorToast": "Haun oletusasetusten lataaminen epäonnistui",
+      "savedToast": "Haun oletusasetukset tallennettu",
+      "saveErrorToast": "Haun oletusasetusten tallentaminen epäonnistui"
+    },
+    "sidebar": {
+      "history": "Historia"
+    },
+    "search": {
+      "searchNotice": "Hakuilmoitus",
+      "didYouMean": "Tarkoititko:",
+      "noResultsTitle": "Ei tuloksia haulle \"{query}\"",
+      "noResultsHint": "Kokeile eri hakusanoja, säädä SafeSearch-suodattimia tai vaihda luokkaa.",
+      "loadingMore": "Ladataan lisää tuloksia...",
+      "endOfResults": "Hakutulokset päättyivät",
+      "tryAgain": "Yritä uudelleen",
+      "loadMoreResults": "Lataa lisää tuloksia"
     }
   }
 }

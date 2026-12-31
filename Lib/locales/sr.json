@@ -1,9 +1,179 @@
 {
   "kiroshi": {
+    "auth": {
+      "title": "Prijavi se u Kiroshi",
+      "description": "Autentifikacija je potrebna za pretraživanje veba i pristup vašoj šifrovanoj istoriji.",
+      "signIn": "Prijavi se putem Eleuthia"
+    },
+    "home": {
+      "searchPlaceholder": "Pretražite veb, slike, video zapise, kod, vesti..."
+    },
+    "searchInput": {
+      "placeholder": "Pretražite veb...",
+      "clearInput": "Očisti unos",
+      "search": "Pretraži"
+    },
+    "resultsHeader": {
+      "homeTitle": "Kiroshi početna",
+      "searchPlaceholder": "Pretražite veb..."
+    },
+    "categoryTabs": {
+      "ariaLabel": "Kategorije pretrage",
+      "general": "Opšte",
+      "images": "Slike",
+      "videos": "Video",
+      "news": "Vesti",
+      "map": "Mapa",
+      "music": "Muzika",
+      "it": "IT",
+      "science": "Nauka",
+      "files": "Datoteke",
+      "social_media": "Društvene mreže"
+    },
+    "filterToolbar": {
+      "timeRanges": {
+        "anytime": "Bilo kada",
+        "day": "Poslednji dan",
+        "week": "Poslednja nedelja",
+        "month": "Poslednji mesec",
+        "year": "Poslednja godina"
+      },
+      "languages": {
+        "auto": "Automatsko prepoznavanje",
+        "enUS": "Engleski (US)",
+        "jaJP": "Japanski (日本語)",
+        "deDE": "Nemački (Deutsch)",
+        "frFR": "Francuski (Français)",
+        "esES": "Španski (Español)",
+        "zhCN": "Kineski (简体中文)",
+        "all": "Svi jezici"
+      },
+      "safeSearch": {
+        "fallback": "Bezbedna pretraga",
+        "off": "Bezbedna pretraga: Isključena",
+        "moderate": "Bezbedna pretraga: Umerena",
+        "strict": "Bezbedna pretraga: Stroga"
+      },
+      "resultsCount": "({count} rezultata)",
+      "customRange": "Prilagođeni opseg...",
+      "dateFrom": "Od datuma",
+      "dateTo": "Do datuma"
+    },
+    "advancedSearch": {
+      "button": "Napredno",
+      "title": "Napredna pretraga",
+      "apply": "Primeni",
+      "allWords": "Sve ove reči",
+      "exactPhrase": "Tačna fraza",
+      "excludeWords": "Isključi reči",
+      "site": "Sajt ili domen",
+      "filetype": "Tip datoteke",
+      "intitle": "Reči u naslovu",
+      "inurl": "Reči u URL-u"
+    },
+    "answersCard": {
+      "quickAnswer": "Brzi odgovor",
+      "copyAnswer": "Kopiraj odgovor",
+      "copiedToast": "Brzi odgovor je kopiran u privremenu memoriju"
+    },
+    "infobox": {
+      "knowledgePanel": "Panel znanja",
+      "reference": "Referenca"
+    },
+    "webResults": {
+      "cached": "keširano"
+    },
+    "imageLightbox": {
+      "copiedToast": "URL slike je kopiran u privremenu memoriju",
+      "imageUnavailable": "Slika nije dostupna",
+      "copyImageLink": "Kopiraj link slike",
+      "directImage": "Direktna slika",
+      "visitWebsite": "Poseti veb-sajt"
+    },
+    "history": {
+      "title": "Istorija pretrage i aktivnosti",
+      "clearHistory": "Obriši istoriju",
+      "searchPlaceholder": "Pretražite upite i posećene sajtove...",
+      "all": "Sve",
+      "searches": "Pretrage",
+      "visitedSites": "Posećeni sajtovi",
+      "allCategories": "Sve kategorije",
+      "web": "Veb",
+      "images": "Slike",
+      "videos": "Video",
+      "news": "Vesti",
+      "loading": "Učitavanje istorije...",
+      "emptyTitle": "Još nema istorije pretrage ni aktivnosti",
+      "emptyDescription": "Pretrage i kliknuti rezultati na vebu, slikama i video zapisima biće bezbedno organizovani ovde 30 dana.",
+      "startSearching": "Započni pretragu",
+      "noMatches": "Nijedan zapis istorije ne odgovara trenutnim filterima.",
+      "today": "Danas",
+      "yesterday": "Juče",
+      "pastWeek": "Poslednjih 7 dana",
+      "older": "Starije",
+      "visitedSiteFallback": "Posećeni sajt",
+      "fromSearch": "Iz pretrage:",
+      "deleteAria": "Obriši {name}",
+      "siteFallback": "sajt",
+      "clearDialogTitle": "Obrisati celu istoriju?",
+      "clearDialogDescription": "Ovo će trajno obrisati sve vaše šifrovane upite pretrage i aktivnost na posećenim sajtovima. Ova radnja se ne može poništiti.",
+      "cancel": "Otkaži",
+      "clearEverything": "Obriši sve",
+      "loadErrorToast": "Nije moguće učitati istoriju pretrage",
+      "removedToast": "Stavka istorije je uklonjena",
+      "deleteErrorToast": "Brisanje stavke istorije nije uspelo",
+      "clearedToast": "Sva istorija je obrisana",
+      "clearErrorToast": "Brisanje istorije nije uspelo"
+    },
     "settings": {
-      "title": "Podešavanja za Kiroshi",
-      "description": "Konfigurišite podešavanja za Kiroshi.",
-      "empty": "Još uvek nisu konfigurisana specifična podešavanja za Kiroshi."
+      "searchHistory": "Istorija pretrage",
+      "recordHistory": "Beleži istoriju pretrage i aktivnosti (30 dana)",
+      "clearHistory": "Obriši istoriju",
+      "cancel": "Otkaži",
+      "confirmClear": "Potvrdi brisanje",
+      "clearAllHistory": "Obriši svu istoriju",
+      "browserSearchEngine": "Pretraživač u pregledaču",
+      "searchUrlTemplate": "Šablon URL-a za pretragu",
+      "copied": "Kopirano",
+      "copy": "Kopiraj",
+      "authNoteLabel": "Autentifikacija:",
+      "authNoteBefore": "Svaki zahtev mora biti autentifikovan. U pregledaču se automatski koristi vaša Eleuthia sesija prijave. Za eksterne skripte ili API pozive prosledite zaglavlje ",
+      "authNoteOr": " ili ",
+      "authNoteAfter": ".",
+      "historyEnabledToast": "Istorija pretrage je uključena",
+      "historyPausedToast": "Istorija pretrage je pauzirana",
+      "historyUpdateErrorToast": "Ažuriranje podešavanja istorije nije uspelo",
+      "historyClearedToast": "Istorija pretrage je potpuno obrisana",
+      "historyClearErrorToast": "Brisanje istorije pretrage nije uspelo",
+      "copiedToast": "Kopirano u privremenu memoriju"
+    },
+    "defaults": {
+      "title": "Podrazumevana podešavanja pretrage",
+      "defaultCategory": "Podrazumevana kategorija",
+      "defaultLanguage": "Podrazumevani jezik",
+      "safeSearch": "Bezbedna pretraga",
+      "defaultTimeRange": "Podrazumevani vremenski opseg",
+      "imageProxy": "Koristi SearXNG proksi za slike",
+      "imageProxyDescription": "Preusmeravaj eksterne slike i sličice kroz vaš autentifikovani SearXNG proksi.",
+      "engines": "Pretraživači",
+      "plugins": "SearXNG dodaci",
+      "reset": "Resetuj",
+      "loadErrorToast": "Učitavanje podrazumevanih podešavanja pretrage nije uspelo",
+      "savedToast": "Podrazumevana podešavanja pretrage su sačuvana",
+      "saveErrorToast": "Čuvanje podrazumevanih podešavanja pretrage nije uspelo"
+    },
+    "sidebar": {
+      "history": "Istorija"
+    },
+    "search": {
+      "searchNotice": "Obaveštenje o pretrazi",
+      "didYouMean": "Da li ste mislili:",
+      "noResultsTitle": "Nema rezultata za \"{query}\"",
+      "noResultsHint": "Pokušajte sa drugim ključnim rečima, prilagodite filtere bezbedne pretrage ili promenite kategoriju.",
+      "loadingMore": "Učitavanje još rezultata...",
+      "endOfResults": "Kraj rezultata pretrage",
+      "tryAgain": "Pokušaj ponovo",
+      "loadMoreResults": "Učitaj još rezultata"
     }
   }
 }

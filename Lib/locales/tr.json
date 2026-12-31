@@ -1,9 +1,179 @@
 {
   "kiroshi": {
+    "auth": {
+      "title": "Kiroshi'ye giriş yap",
+      "description": "Web'de arama yapmak ve şifrelenmiş geçmişinize erişmek için kimlik doğrulaması gereklidir.",
+      "signIn": "Eleuthia ile giriş yap"
+    },
+    "home": {
+      "searchPlaceholder": "Web, görseller, videolar, kod, haberler ara..."
+    },
+    "searchInput": {
+      "placeholder": "Web'de ara...",
+      "clearInput": "Girişi temizle",
+      "search": "Ara"
+    },
+    "resultsHeader": {
+      "homeTitle": "Kiroshi Ana Sayfa",
+      "searchPlaceholder": "Web'de ara..."
+    },
+    "categoryTabs": {
+      "ariaLabel": "Arama kategorileri",
+      "general": "Genel",
+      "images": "Görseller",
+      "videos": "Videolar",
+      "news": "Haberler",
+      "map": "Harita",
+      "music": "Müzik",
+      "it": "BT",
+      "science": "Bilim",
+      "files": "Dosyalar",
+      "social_media": "Sosyal"
+    },
+    "filterToolbar": {
+      "timeRanges": {
+        "anytime": "Her zaman",
+        "day": "Son gün",
+        "week": "Son hafta",
+        "month": "Son ay",
+        "year": "Son yıl"
+      },
+      "languages": {
+        "auto": "Otomatik algıla",
+        "enUS": "İngilizce (US)",
+        "jaJP": "Japonca (日本語)",
+        "deDE": "Almanca (Deutsch)",
+        "frFR": "Fransızca (Français)",
+        "esES": "İspanyolca (Español)",
+        "zhCN": "Çince (简体中文)",
+        "all": "Tüm Diller"
+      },
+      "safeSearch": {
+        "fallback": "Güvenli Arama",
+        "off": "Güvenli Arama: Kapalı",
+        "moderate": "Güvenli Arama: Orta",
+        "strict": "Güvenli Arama: Katı"
+      },
+      "resultsCount": "({count} sonuç)",
+      "customRange": "Özel aralık...",
+      "dateFrom": "Başlangıç tarihi",
+      "dateTo": "Bitiş tarihi"
+    },
+    "advancedSearch": {
+      "button": "Gelişmiş",
+      "title": "Gelişmiş Arama",
+      "apply": "Uygula",
+      "allWords": "Bu kelimelerin tümü",
+      "exactPhrase": "Tam ifade",
+      "excludeWords": "Hariç tutulacak kelimeler",
+      "site": "Site veya alan adı",
+      "filetype": "Dosya türü",
+      "intitle": "Başlıktaki kelimeler",
+      "inurl": "URL'deki kelimeler"
+    },
+    "answersCard": {
+      "quickAnswer": "Hızlı Yanıt",
+      "copyAnswer": "Yanıtı kopyala",
+      "copiedToast": "Hızlı yanıt panoya kopyalandı"
+    },
+    "infobox": {
+      "knowledgePanel": "Bilgi Paneli",
+      "reference": "Kaynak"
+    },
+    "webResults": {
+      "cached": "önbellekte"
+    },
+    "imageLightbox": {
+      "copiedToast": "Görsel URL'si panoya kopyalandı",
+      "imageUnavailable": "Görsel kullanılamıyor",
+      "copyImageLink": "Görsel Bağlantısını Kopyala",
+      "directImage": "Doğrudan Görsel",
+      "visitWebsite": "Web Sitesini Ziyaret Et"
+    },
+    "history": {
+      "title": "Arama ve Etkinlik Geçmişi",
+      "clearHistory": "Geçmişi Temizle",
+      "searchPlaceholder": "Arama sorgularında ve ziyaret edilen sitelerde ara...",
+      "all": "Tümü",
+      "searches": "Aramalar",
+      "visitedSites": "Ziyaret Edilen Siteler",
+      "allCategories": "Tüm Kategoriler",
+      "web": "Web",
+      "images": "Görseller",
+      "videos": "Videolar",
+      "news": "Haberler",
+      "loading": "Geçmiş yükleniyor...",
+      "emptyTitle": "Henüz arama veya etkinlik geçmişi yok",
+      "emptyDescription": "Web, görseller ve videolardaki aramalar ve tıklanan sonuçlar 30 gün boyunca burada güvenli bir şekilde düzenlenir.",
+      "startSearching": "Aramaya Başla",
+      "noMatches": "Mevcut filtrelere uyan geçmiş kaydı bulunamadı.",
+      "today": "Bugün",
+      "yesterday": "Dün",
+      "pastWeek": "Son 7 Gün",
+      "older": "Daha Eski",
+      "visitedSiteFallback": "Ziyaret Edilen Site",
+      "fromSearch": "Aramadan:",
+      "deleteAria": "{name} öğesini sil",
+      "siteFallback": "site",
+      "clearDialogTitle": "Tüm geçmiş temizlensin mi?",
+      "clearDialogDescription": "Bu işlem şifrelenmiş tüm arama sorgularınızı ve ziyaret edilen site etkinliklerinizi kalıcı olarak siler. Bu işlem geri alınamaz.",
+      "cancel": "İptal",
+      "clearEverything": "Her Şeyi Temizle",
+      "loadErrorToast": "Arama geçmişi yüklenemedi",
+      "removedToast": "Geçmiş kaydı kaldırıldı",
+      "deleteErrorToast": "Geçmiş öğesi silinemedi",
+      "clearedToast": "Tüm geçmiş temizlendi",
+      "clearErrorToast": "Geçmiş temizlenemedi"
+    },
     "settings": {
-      "title": "Kiroshi Ayarları",
-      "description": "Kiroshi için tercihleri yapılandırın.",
-      "empty": "Henüz Kiroshi uygulamasına özgü ayar yapılandırılmadı."
+      "searchHistory": "Arama Geçmişi",
+      "recordHistory": "Arama ve Etkinlik Geçmişini Kaydet (30 gün)",
+      "clearHistory": "Geçmişi Temizle",
+      "cancel": "İptal",
+      "confirmClear": "Temizlemeyi Onayla",
+      "clearAllHistory": "Tüm Geçmişi Temizle",
+      "browserSearchEngine": "Tarayıcı Arama Motoru",
+      "searchUrlTemplate": "Arama URL Şablonu",
+      "copied": "Kopyalandı",
+      "copy": "Kopyala",
+      "authNoteLabel": "Kimlik doğrulama:",
+      "authNoteBefore": "Her istek kimlik doğrulaması gerektirir. Tarayıcınızda Eleuthia oturumunuz otomatik olarak kullanılır. Harici betikler veya API çağrıları için ",
+      "authNoteOr": " veya ",
+      "authNoteAfter": " başlığını iletin.",
+      "historyEnabledToast": "Arama geçmişi etkinleştirildi",
+      "historyPausedToast": "Arama geçmişi duraklatıldı",
+      "historyUpdateErrorToast": "Geçmiş ayarı güncellenemedi",
+      "historyClearedToast": "Arama geçmişi tamamen temizlendi",
+      "historyClearErrorToast": "Arama geçmişi temizlenemedi",
+      "copiedToast": "Panoya kopyalandı"
+    },
+    "defaults": {
+      "title": "Arama Varsayılanları",
+      "defaultCategory": "Varsayılan Kategori",
+      "defaultLanguage": "Varsayılan Dil",
+      "safeSearch": "Güvenli Arama",
+      "defaultTimeRange": "Varsayılan Zaman Aralığı",
+      "imageProxy": "SearXNG Görsel Proxy Kullan",
+      "imageProxyDescription": "Harici görselleri ve küçük resimleri kimlik doğrulamalı SearXNG proxy'niz üzerinden yönlendirin.",
+      "engines": "Arama Motorları",
+      "plugins": "SearXNG Eklentileri",
+      "reset": "Sıfırla",
+      "loadErrorToast": "Arama varsayılanları yüklenemedi",
+      "savedToast": "Arama varsayılanları kaydedildi",
+      "saveErrorToast": "Arama varsayılanları kaydedilemedi"
+    },
+    "sidebar": {
+      "history": "Geçmiş"
+    },
+    "search": {
+      "searchNotice": "Arama Bildirimi",
+      "didYouMean": "Şunu mu demek istediniz:",
+      "noResultsTitle": "\"{query}\" için sonuç bulunamadı",
+      "noResultsHint": "Farklı anahtar kelimeler deneyin, Güvenli Arama filtrelerini ayarlayın veya kategorileri değiştirin.",
+      "loadingMore": "Daha fazla sonuç yükleniyor...",
+      "endOfResults": "Arama sonuçlarının sonu",
+      "tryAgain": "Tekrar Dene",
+      "loadMoreResults": "Daha fazla sonuç yükle"
     }
   }
 }

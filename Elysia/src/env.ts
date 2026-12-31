@@ -1,5 +1,5 @@
 import { inAotBuild } from "elysia"
-import { createBaseEnv, envUrl } from "@namelessliberty/shared/env"
+import { createBaseEnv, envString, envUrl } from "@namelessliberty/shared/env"
 import {
     parseDevPortRange,
     parseSeedsList,
@@ -17,6 +17,7 @@ export const env = createBaseEnv({
     skipValidation: inAotBuild(),
     extra: {
         SEARXNG_URL: envUrl({ optional: true }),
+        ENCRYPTION_KEY: envString({ optional: true }),
     },
 })
 

@@ -1,9 +1,179 @@
 {
   "kiroshi": {
+    "auth": {
+      "title": "سجّل دخولك على Kiroshi",
+      "description": "لازم تسجّل دخول عشان تدور عالويب وتوصل لسجلك المشفر.",
+      "signIn": "سجّل دخول عن طريق Eleuthia"
+    },
+    "home": {
+      "searchPlaceholder": "دوّر في الويب والصور والفيديوهات والكود والأخبار..."
+    },
+    "searchInput": {
+      "placeholder": "دوّر في الويب...",
+      "clearInput": "امسح الكلام",
+      "search": "بحث"
+    },
+    "resultsHeader": {
+      "homeTitle": "رئيسية Kiroshi",
+      "searchPlaceholder": "دوّر في الويب..."
+    },
+    "categoryTabs": {
+      "ariaLabel": "فئات البحث",
+      "general": "عام",
+      "images": "صور",
+      "videos": "فيديوهات",
+      "news": "أخبار",
+      "map": "خريطة",
+      "music": "موسيقى",
+      "it": "تكنولوجيا",
+      "science": "علوم",
+      "files": "ملفات",
+      "social_media": "سوشيال"
+    },
+    "filterToolbar": {
+      "timeRanges": {
+        "anytime": "في أي وقت",
+        "day": "آخر يوم",
+        "week": "آخر أسبوع",
+        "month": "آخر شهر",
+        "year": "آخر سنة"
+      },
+      "languages": {
+        "auto": "تعرّف تلقائي",
+        "enUS": "إنجليزي (أمريكا)",
+        "jaJP": "ياباني (日本語)",
+        "deDE": "ألماني (Deutsch)",
+        "frFR": "فرنساوي (Français)",
+        "esES": "إسباني (Español)",
+        "zhCN": "صيني (简体中文)",
+        "all": "كل اللغات"
+      },
+      "safeSearch": {
+        "fallback": "البحث الآمن",
+        "off": "البحث الآمن: مقفول",
+        "moderate": "البحث الآمن: متوسط",
+        "strict": "البحث الآمن: صارم"
+      },
+      "resultsCount": "({count} نتيجة)",
+      "customRange": "فترة مخصصة...",
+      "dateFrom": "من تاريخ",
+      "dateTo": "لتاريخ"
+    },
+    "advancedSearch": {
+      "button": "متقدم",
+      "title": "بحث متقدم",
+      "apply": "تطبيق",
+      "allWords": "كل الكلمات دي",
+      "exactPhrase": "العبارة بالظبط",
+      "excludeWords": "استبعد كلمات",
+      "site": "الموقع أو النطاق",
+      "filetype": "نوع الملف",
+      "intitle": "كلمات في العنوان",
+      "inurl": "كلمات في الرابط"
+    },
+    "answersCard": {
+      "quickAnswer": "إجابة سريعة",
+      "copyAnswer": "انسخ الإجابة",
+      "copiedToast": "الإجابة السريعة اتنسخت في الحافظة"
+    },
+    "infobox": {
+      "knowledgePanel": "لوحة المعلومات",
+      "reference": "مرجع"
+    },
+    "webResults": {
+      "cached": "نسخة محفوظة"
+    },
+    "imageLightbox": {
+      "copiedToast": "رابط الصورة اتنسخ في الحافظة",
+      "imageUnavailable": "الصورة مش متاحة",
+      "copyImageLink": "انسخ رابط الصورة",
+      "directImage": "الصورة مباشرة",
+      "visitWebsite": "زور الموقع"
+    },
+    "history": {
+      "title": "سجل البحث والنشاط",
+      "clearHistory": "امسح السجل",
+      "searchPlaceholder": "دوّر في عمليات البحث والمواقع اللي زرتها...",
+      "all": "الكل",
+      "searches": "عمليات البحث",
+      "visitedSites": "المواقع اللي زرتها",
+      "allCategories": "كل الفئات",
+      "web": "ويب",
+      "images": "صور",
+      "videos": "فيديوهات",
+      "news": "أخبار",
+      "loading": "بيحمّل السجل...",
+      "emptyTitle": "مفيش سجل بحث أو نشاط لسه",
+      "emptyDescription": "عمليات البحث والنتائج اللي هتدوس عليها في الويب والصور والفيديوهات هتترتب هنا بأمان لمدة 30 يوم.",
+      "startSearching": "ابدأ البحث",
+      "noMatches": "مفيش سجلات مطابقة للفلاتر الحالية.",
+      "today": "النهارده",
+      "yesterday": "امبارح",
+      "pastWeek": "آخر 7 أيام",
+      "older": "أقدم",
+      "visitedSiteFallback": "موقع زرته",
+      "fromSearch": "من بحث:",
+      "deleteAria": "امسح {name}",
+      "siteFallback": "الموقع",
+      "clearDialogTitle": "تمسح السجل كله؟",
+      "clearDialogDescription": "ده هيمسح كل عمليات بحثك المشفرة ونشاط المواقع اللي زرتها نهائي. ومش هتقدر ترجعها تاني.",
+      "cancel": "إلغاء",
+      "clearEverything": "امسح كل حاجة",
+      "loadErrorToast": "معرفناش نحمّل سجل البحث",
+      "removedToast": "العنصر اتمسح من السجل",
+      "deleteErrorToast": "منفعش نمسح العنصر من السجل",
+      "clearedToast": "السجل كله اتمسح",
+      "clearErrorToast": "منفعش نمسح السجل"
+    },
     "settings": {
-      "title": "إعدادات Kiroshi",
-      "description": "اضبط تفضيلات Kiroshi.",
-      "empty": "مفيش إعدادات خاصة بـ Kiroshi مضبوطة لحد دلوقتي."
+      "searchHistory": "سجل البحث",
+      "recordHistory": "سجّل البحث والنشاط (30 يوم)",
+      "clearHistory": "امسح السجل",
+      "cancel": "إلغاء",
+      "confirmClear": "تأكيد المسح",
+      "clearAllHistory": "امسح السجل كله",
+      "browserSearchEngine": "محرك بحث المتصفح",
+      "searchUrlTemplate": "قالب رابط البحث",
+      "copied": "اتنسخ",
+      "copy": "انسخ",
+      "authNoteLabel": "التوثيق:",
+      "authNoteBefore": "كل طلب لازم يكون موثّق. في متصفحك، جلسة دخول Eleuthia بتتستخدم تلقائي. للسكربتات الخارجية أو طلبات الـ API، ابعت ترويسة ",
+      "authNoteOr": " أو ",
+      "authNoteAfter": ".",
+      "historyEnabledToast": "سجل البحث اتفعل",
+      "historyPausedToast": "سجل البحث اتوقف مؤقتًا",
+      "historyUpdateErrorToast": "منفعش نحدّث إعداد السجل",
+      "historyClearedToast": "سجل البحث اتمسح تمامًا",
+      "historyClearErrorToast": "منفعش نمسح سجل البحث",
+      "copiedToast": "اتنسخ في الحافظة"
+    },
+    "defaults": {
+      "title": "إعدادات البحث الافتراضية",
+      "defaultCategory": "الفئة الافتراضية",
+      "defaultLanguage": "اللغة الافتراضية",
+      "safeSearch": "البحث الآمن",
+      "defaultTimeRange": "المدة الافتراضية",
+      "imageProxy": "استخدم بروكسي صور SearXNG",
+      "imageProxyDescription": "عدّي الصور الخارجية والصور المصغرة على بروكسي SearXNG الموثّق بتاعك.",
+      "engines": "محركات البحث",
+      "plugins": "إضافات SearXNG",
+      "reset": "إعادة ضبط",
+      "loadErrorToast": "معرفناش نحمّل إعدادات البحث الافتراضية",
+      "savedToast": "إعدادات البحث الافتراضية اتحفظت",
+      "saveErrorToast": "منفعش نحفظ إعدادات البحث الافتراضية"
+    },
+    "sidebar": {
+      "history": "السجل"
+    },
+    "search": {
+      "searchNotice": "تنبيه بحث",
+      "didYouMean": "قصدك:",
+      "noResultsTitle": "مفيش نتائج لـ \"{query}\"",
+      "noResultsHint": "جرّب كلمات تانية، عدّل فلاتر البحث الآمن، أو غيّر الفئة.",
+      "loadingMore": "بيحمّل نتائج أكتر...",
+      "endOfResults": "نهاية نتائج البحث",
+      "tryAgain": "جرّب تاني",
+      "loadMoreResults": "حمّل نتائج أكتر"
     }
   }
 }
