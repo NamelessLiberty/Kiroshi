@@ -10,13 +10,24 @@ services:
       - "127.0.0.1:8080:8080"
     volumes:
       - searxng_data:/etc/searxng
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://127.0.0.1:8080/ >/dev/null 2>&1 || nc -z 127.0.0.1 8080"]
+      interval: 30s
+      timeout: 5s
+      retries: 5
     restart: unless-stopped
+    networks:
+      - namelessliberty
 
   kiroshi:
     container_name: kiroshi
     build:
       context: .
       dockerfile: Dockerfile
+      additional_contexts:
+        shared: ../packages/shared
+        eleuthia-lib: ../Eleuthia/Lib
+        hephaestus: ../Hephaestus
     env_file:
       - Elysia/.env
     volumes:
@@ -27,4 +38,17 @@ services:
       - "127.0.0.1:11006:11006"
     depends_on:
       - searxng
+    healthcheck:
+      test: ["CMD", "bun", "-e", "const r = await fetch('http://127.0.0.1:11006/ready'); if (!r.ok) process.exit(1);"]
+      interval: 30s
+      timeout: 5s
+      retries: 5
+      start_period: 15s
     restart: unless-stopped
+    networks:
+      - namelessliberty
+
+networks:
+  namelessliberty:
+    name: namelessliberty
+    driver: bridge
