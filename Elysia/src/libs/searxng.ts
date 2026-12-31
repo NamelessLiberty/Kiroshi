@@ -102,10 +102,75 @@ function getSearxngBaseUrl(): string {
 export function isAllowedHttpUrl(raw: string): boolean {
     try {
         const parsed = new URL(raw)
-        return parsed.protocol === "http:" || parsed.protocol === "https:"
+        return (parsed.protocol === "http:" || parsed.protocol === "https:") && parsed.hostname.length > 0
     } catch {
         return false
     }
+}
+
+const GOOGLE_REDIRECT_CACHE_TTL_SECONDS = 86_400
+const GOOGLE_REDIRECT_TIMEOUT_MS = 3_000
+const BROKEN_GOOGLE_REDIRECT_RE = /^(?:https?:\/\/\/?url\/?\?|\/url\?)/i
+
+function extractGoogleRedirectQuery(rawUrl: string): string | null {
+    const trimmed = rawUrl.trim()
+    if (!BROKEN_GOOGLE_REDIRECT_RE.test(trimmed)) return null
+    const qIdx = trimmed.indexOf("?")
+    if (qIdx < 0) return null
+    const query = trimmed.slice(qIdx)
+    const params = new URLSearchParams(query)
+    if (!params.get("q")) return null
+    return query
+}
+
+async function resolveGoogleRedirectUrl(rawUrl: string, fetcher: typeof fetch): Promise<string | null> {
+    const query = extractGoogleRedirectQuery(rawUrl)
+    if (!query) return null
+
+    const params = new URLSearchParams(query)
+    const directQ = params.get("q") ?? ""
+    if (isAllowedHttpUrl(directQ)) return directQ
+
+    const cacheId = params.get("usg") || directQ
+    const cacheKey = `kiroshi:gurl:${cacheId}`
+    const cached = await readCache<string>(cacheKey)
+    if (cached && isAllowedHttpUrl(cached)) return cached
+
+    // Hardcoded Google origin only (no SSRF); never follow redirects beyond the single Location header.
+    const target = `https://www.google.com/url${query}`
+    try {
+        const res = await fetcher(target, {
+            method: "GET",
+            redirect: "manual",
+            headers: {
+                "User-Agent": "NamelessLiberty-Kiroshi/1.0",
+            },
+            signal: AbortSignal.timeout(GOOGLE_REDIRECT_TIMEOUT_MS),
+        })
+        const location = res.headers.get("location")
+        if (location && isAllowedHttpUrl(location)) {
+            await writeCache(cacheKey, location, GOOGLE_REDIRECT_CACHE_TTL_SECONDS)
+            return location
+        }
+    } catch {
+        // Fall through to null so broken redirect URLs are never returned
+    }
+    return null
+}
+
+async function repairAndFilterResultUrls(results: NormalizedSearchResult[], fetcher: typeof fetch): Promise<NormalizedSearchResult[]> {
+    const out = await Promise.all(
+        results.map(async (item) => {
+            if (!item.url) return null
+            if (BROKEN_GOOGLE_REDIRECT_RE.test(item.url.trim())) {
+                const resolved = await resolveGoogleRedirectUrl(item.url, fetcher)
+                if (!resolved) return null
+                return { ...item, url: resolved }
+            }
+            return isAllowedHttpUrl(item.url) ? item : null
+        }),
+    )
+    return out.filter((item): item is NormalizedSearchResult => item !== null)
 }
 
 export function normalizeCategoryParam(category?: string): string {
@@ -274,7 +339,7 @@ export async function performSearxSearch(
 
     const durationMs = Math.round(performance.now() - startTime)
     const rawResults = Array.isArray(json.results) ? json.results : []
-    const results = normalizeResults(rawResults)
+    const results = await repairAndFilterResultUrls(normalizeResults(rawResults), fetcher)
     const rawInfoboxes = Array.isArray(json.infoboxes) ? json.infoboxes : []
 
     const infoboxes: NormalizedInfobox[] = rawInfoboxes.map((ib) => ({

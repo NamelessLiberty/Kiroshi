@@ -58,7 +58,7 @@ engines:
   - name: brave
     disabled: true
   - name: google
-    disabled: false
+    disabled: true
   - name: google images
     disabled: false
 
