@@ -1,3 +1,4 @@
+import { fetchWithAuthRefresh } from "@NamelessLiberty/eleuthia-lib/auth-fetch"
 import { APP_ID, TARGET_APP_HEADER, createAppTreaty } from "./treaty"
 import type { KiroshiClickPayload, KiroshiSettings, SearchResponse, SearxConfig } from "./types"
 
@@ -13,7 +14,7 @@ export function getKiroshiTreaty() {
 }
 
 async function kiroshiFetch<T>(path: string, init?: RequestInit): Promise<T> {
-  const res = await fetch(`/elysia${path}`, {
+  const res = await fetchWithAuthRefresh(`/elysia${path}`, {
     ...init,
     headers: {
       ...KIROSHI_HEADERS,
